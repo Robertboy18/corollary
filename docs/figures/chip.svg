@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 424" width="960" height="424" role="img" aria-labelledby="t d">
+<title id="t">Block diagram of Corollary</title>
+<desc id="d">Over SPI the host has registers for programs, configuration, FIFOs, interrupt flags and the inversion of pins. 3 state machines share a program memory of 32 words of 16 bits, 8 interrupt flags, the output registers and the input synchronizer. Each machine has a transmit and a receive FIFO of 4 words of 32 bits and a CRC unit. The output registers drive GPIO 0 to 14, and the levels of GPIO 0 to 7 and 15 to 19 come in through the synchronizer.</desc>
+<style>
+.card{fill:#fff}.box{fill:#f3f3f3;stroke:#c2c2c2}.key{fill:#e9f2fc;stroke:#257de0}.slot{fill:#fff;stroke:#c2c2c2}.edge{fill:none;stroke:#c2c2c2;stroke-width:1.5}
+.wire{fill:none;stroke:#666;stroke-width:1.3}.tip{fill:#666}.bus{fill:none;stroke:#dedede;stroke-width:9}.chip{fill:none;stroke:#257de0;stroke-width:2}.thin{stroke-width:1.3}.zoom{fill:#257de0;fill-opacity:.05;stroke:#c2c2c2}
+.bar{fill:#257de0}.axis{fill:none;stroke:#c2c2c2}
+text{font:12px system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#191919}
+.name{font-size:13px;font-weight:600}.small{font-size:11px}.soft{fill:#666}.mid{text-anchor:middle}.end{text-anchor:end}
+.data{fill:#e9f2fc;stroke:#257de0;stroke-width:2;stroke-linejoin:round}
+.code{font-family:"DejaVu Sans Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.5px}.big{font-size:15px}
+@media (prefers-color-scheme:dark){
+.card{fill:#191919}.box{fill:#262626;stroke:#474747}.key{fill:#1c2b3b;stroke:#338ced}.slot{fill:#191919;stroke:#474747}.edge{stroke:#474747}
+.wire{stroke:#9c9c9c}.tip{fill:#9c9c9c}.bus{stroke:#363636}.chip{stroke:#338ced}.zoom{fill:#338ced;fill-opacity:.07;stroke:#474747}.data{fill:#1c2b3b;stroke:#338ced}
+.bar{fill:#338ced}.axis{stroke:#474747}text{fill:#efefef}.soft{fill:#9c9c9c}}
+</style>
+<rect class="card" width="960" height="424" rx="6"/>
+<rect class="edge" x="176" y="14" width="604" height="396" rx="10"/>
+<text class="soft" x="192" y="36">Corollary, 8x4 tiles, 25 MHz</text>
+<rect class="box" x="16" y="130" width="76" height="200" rx="4"/>
+<text class="mid name" x="54" y="222">host</text>
+<text class="mid small soft" x="54" y="239">e.g. on the</text>
+<text class="mid small soft" x="54" y="253">demo board</text>
+<rect class="box" x="192" y="54" width="82" height="340" rx="4"/>
+<text class="mid name" x="233" y="192">SPI port</text>
+<text class="mid small soft" x="233" y="210">registers for</text>
+<text class="mid small soft" x="233" y="225">programs,</text>
+<text class="mid small soft" x="233" y="240">configuration,</text>
+<text class="mid small soft" x="233" y="255">FIFOs, flags</text>
+<text class="mid small soft" x="233" y="270">and inversion</text>
+<path class="wire" d="M92 160L186 160"/>
+<path class="tip" d="M192 160L185 164L185 156Z"/>
+<text class="mid small" x="134" y="155">SCK</text>
+<text class="mid small soft" x="134" y="173">ui_in[0]</text>
+<path class="wire" d="M92 206L186 206"/>
+<path class="tip" d="M192 206L185 210L185 202Z"/>
+<text class="mid small" x="134" y="201">MOSI</text>
+<text class="mid small soft" x="134" y="219">ui_in[1]</text>
+<path class="wire" d="M92 252L186 252"/>
+<path class="tip" d="M192 252L185 256L185 248Z"/>
+<text class="mid small" x="134" y="247">CS_n</text>
+<text class="mid small soft" x="134" y="265">ui_in[2]</text>
+<path class="wire" d="M192 298L98 298"/>
+<path class="tip" d="M92 298L99 294L99 302Z"/>
+<text class="mid small" x="134" y="293">MISO</text>
+<text class="mid small soft" x="134" y="311">uo_out[0]</text>
+<path class="bus" d="M409 80V362"/>
+<rect class="box" x="310" y="54" width="262" height="44" rx="4"/>
+<text class="mid name" x="441" y="73">program memory, shared</text>
+<text class="mid small soft" x="441" y="89">32 words of 16 bits</text>
+<path class="wire" d="M274 76L304 76"/>
+<path class="tip" d="M310 76L303 80L303 72Z"/>
+<text class="small soft" x="419" y="111">instructions</text>
+<rect class="key" x="432" y="116" width="140" height="84" rx="4"/>
+<text class="mid name" x="502" y="137">state machine 0</text>
+<text class="mid small soft" x="502" y="154">X, Y, ISR, OSR, divider</text>
+<rect class="slot" x="452" y="166" width="100" height="24" rx="3"/>
+<text class="mid small" x="502" y="182">CRC unit, 32 bits</text>
+<path class="wire" d="M409 158L426 158"/>
+<path class="tip" d="M432 158L425 162L425 154Z"/>
+<rect class="slot" x="310" y="122" width="78" height="26" rx="3"/>
+<text class="small" x="316" y="139">TX</text>
+<rect class="box" x="336" y="128" width="12" height="14" rx="0"/>
+<rect class="box" x="348" y="128" width="12" height="14" rx="0"/>
+<rect class="box" x="360" y="128" width="12" height="14" rx="0"/>
+<rect class="box" x="372" y="128" width="12" height="14" rx="0"/>
+<path class="wire" d="M274 135L304 135"/>
+<path class="tip" d="M310 135L303 139L303 131Z"/>
+<path class="wire" d="M388 135L426 135"/>
+<path class="tip" d="M432 135L425 139L425 131Z"/>
+<rect class="slot" x="310" y="166" width="78" height="26" rx="3"/>
+<text class="small" x="316" y="183">RX</text>
+<rect class="box" x="336" y="172" width="12" height="14" rx="0"/>
+<rect class="box" x="348" y="172" width="12" height="14" rx="0"/>
+<rect class="box" x="360" y="172" width="12" height="14" rx="0"/>
+<rect class="box" x="372" y="172" width="12" height="14" rx="0"/>
+<path class="wire" d="M310 179L280 179"/>
+<path class="tip" d="M274 179L281 175L281 183Z"/>
+<path class="wire" d="M432 179L394 179"/>
+<path class="tip" d="M388 179L395 175L395 183Z"/>
+<path class="wire" d="M578 158L612 158"/>
+<path class="tip" d="M618 158L611 162L611 154Z"/>
+<path class="tip" d="M572 158L579 162L579 154Z"/>
+<rect class="key" x="432" y="211" width="140" height="84" rx="4"/>
+<text class="mid name" x="502" y="232">state machine 1</text>
+<text class="mid small soft" x="502" y="249">X, Y, ISR, OSR, divider</text>
+<rect class="slot" x="452" y="261" width="100" height="24" rx="3"/>
+<text class="mid small" x="502" y="277">CRC unit, 32 bits</text>
+<path class="wire" d="M409 253L426 253"/>
+<path class="tip" d="M432 253L425 257L425 249Z"/>
+<rect class="slot" x="310" y="217" width="78" height="26" rx="3"/>
+<text class="small" x="316" y="234">TX</text>
+<rect class="box" x="336" y="223" width="12" height="14" rx="0"/>
+<rect class="box" x="348" y="223" width="12" height="14" rx="0"/>
+<rect class="box" x="360" y="223" width="12" height="14" rx="0"/>
+<rect class="box" x="372" y="223" width="12" height="14" rx="0"/>
+<path class="wire" d="M274 230L304 230"/>
+<path class="tip" d="M310 230L303 234L303 226Z"/>
+<path class="wire" d="M388 230L426 230"/>
+<path class="tip" d="M432 230L425 234L425 226Z"/>
+<rect class="slot" x="310" y="261" width="78" height="26" rx="3"/>
+<text class="small" x="316" y="278">RX</text>
+<rect class="box" x="336" y="267" width="12" height="14" rx="0"/>
+<rect class="box" x="348" y="267" width="12" height="14" rx="0"/>
+<rect class="box" x="360" y="267" width="12" height="14" rx="0"/>
+<rect class="box" x="372" y="267" width="12" height="14" rx="0"/>
+<path class="wire" d="M310 274L280 274"/>
+<path class="tip" d="M274 274L281 270L281 278Z"/>
+<path class="wire" d="M432 274L394 274"/>
+<path class="tip" d="M388 274L395 270L395 278Z"/>
+<path class="wire" d="M578 253L612 253"/>
+<path class="tip" d="M618 253L611 257L611 249Z"/>
+<path class="tip" d="M572 253L579 257L579 249Z"/>
+<rect class="key" x="432" y="306" width="140" height="84" rx="4"/>
+<text class="mid name" x="502" y="327">state machine 2</text>
+<text class="mid small soft" x="502" y="344">X, Y, ISR, OSR, divider</text>
+<rect class="slot" x="452" y="356" width="100" height="24" rx="3"/>
+<text class="mid small" x="502" y="372">CRC unit, 32 bits</text>
+<path class="wire" d="M409 348L426 348"/>
+<path class="tip" d="M432 348L425 352L425 344Z"/>
+<rect class="slot" x="310" y="312" width="78" height="26" rx="3"/>
+<text class="small" x="316" y="329">TX</text>
+<rect class="box" x="336" y="318" width="12" height="14" rx="0"/>
+<rect class="box" x="348" y="318" width="12" height="14" rx="0"/>
+<rect class="box" x="360" y="318" width="12" height="14" rx="0"/>
+<rect class="box" x="372" y="318" width="12" height="14" rx="0"/>
+<path class="wire" d="M274 325L304 325"/>
+<path class="tip" d="M310 325L303 329L303 321Z"/>
+<path class="wire" d="M388 325L426 325"/>
+<path class="tip" d="M432 325L425 329L425 321Z"/>
+<rect class="slot" x="310" y="356" width="78" height="26" rx="3"/>
+<text class="small" x="316" y="373">RX</text>
+<rect class="box" x="336" y="362" width="12" height="14" rx="0"/>
+<rect class="box" x="348" y="362" width="12" height="14" rx="0"/>
+<rect class="box" x="360" y="362" width="12" height="14" rx="0"/>
+<rect class="box" x="372" y="362" width="12" height="14" rx="0"/>
+<path class="wire" d="M310 369L280 369"/>
+<path class="tip" d="M274 369L281 365L281 373Z"/>
+<path class="wire" d="M432 369L394 369"/>
+<path class="tip" d="M388 369L395 365L395 373Z"/>
+<path class="wire" d="M578 348L612 348"/>
+<path class="tip" d="M618 348L611 352L611 344Z"/>
+<path class="tip" d="M572 348L579 352L579 344Z"/>
+<text class="mid small soft" x="349" y="404">FIFOs, 4 words of 32 bits</text>
+<rect class="box" x="618" y="54" width="146" height="340" rx="4"/>
+<text class="mid name" x="691" y="82">8 interrupt flags</text>
+<path class="axis" d="M630 100H752"/>
+<text class="mid name" x="691" y="168">output registers</text>
+<text class="mid small soft" x="691" y="185">level, direction,</text>
+<text class="mid small soft" x="691" y="200">inversion</text>
+<path class="axis" d="M630 268H752"/>
+<text class="mid name" x="691" y="318">input synchronizer</text>
+<text class="mid small soft" x="691" y="335">two flip-flops,</text>
+<text class="mid small soft" x="691" y="350">inversion</text>
+<path class="axis" d="M826 226V306"/>
+<path class="wire" d="M764 142L816 142"/>
+<path class="tip" d="M822 142L815 146L815 138Z"/>
+<text x="834" y="140">GPIO 8 to 14</text>
+<text class="small soft" x="834" y="156">uo_out[1..7], out</text>
+<path class="wire" d="M764 232L816 232"/>
+<path class="tip" d="M822 232L815 236L815 228Z"/>
+<path class="wire" d="M822 300L770 300"/>
+<path class="tip" d="M764 300L771 296L771 304Z"/>
+<text x="834" y="266">GPIO 0 to 7</text>
+<text class="small soft" x="834" y="282">uio[0..7], both ways</text>
+<path class="wire" d="M822 362L770 362"/>
+<path class="tip" d="M764 362L771 358L771 366Z"/>
+<text x="834" y="360">GPIO 15 to 19</text>
+<text class="small soft" x="834" y="376">ui_in[3..7], in</text>
+</svg>

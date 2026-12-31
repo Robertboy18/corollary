@@ -1,0 +1,4 @@
+# On-off keyed radio packet, Manchester coded: preamble of eight ones, then 24 bits x..a, then carrier off. A one is carrier on, then off.
+# No fixed standard: 1024 bit/s as in Oregon Scientific weather sensors (433.92 MHz); cell is half a bit, 488.3 us.
+cell 12207
+out   0 tx __-_-_-_-_-_-_-_-_xXwWvVuUtTsSrRqQpPoOnNmMlLkKjJiIhHgGfFeEdDcCbBaA____________

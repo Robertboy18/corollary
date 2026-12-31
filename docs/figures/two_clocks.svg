@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 386" width="960" height="386" role="img" aria-labelledby="t d">
+<title id="t">How far the clocks of two chips may differ</title>
+<desc id="d">For 11 drawings, how much slower or faster the sender&#x27;s clock may be than the listener&#x27;s. In Lean it is proved that every bit arrives, if the listener is switched on at least one of its clocks before the sender, and the sender before its first edge: up to 5.8 % for tx_5n1 and up to 0.5 % for ws2812. In a simulation with two clocks no word is wrong in 660 rounds inside of these ranges, and the first wrong word comes outside of them: at 7.2 % with a slower sender and 10.3 % with a faster one for tx_5n1, and at 0.6 % and 0.8 % for ws2812.</desc>
+<style>
+.card{fill:#fff}.box{fill:#f3f3f3;stroke:#c2c2c2}.key{fill:#e9f2fc;stroke:#257de0}.slot{fill:#fff;stroke:#c2c2c2}.edge{fill:none;stroke:#c2c2c2;stroke-width:1.5}
+.wire{fill:none;stroke:#666;stroke-width:1.3}.tip{fill:#666}.bus{fill:none;stroke:#dedede;stroke-width:9}.chip{fill:none;stroke:#257de0;stroke-width:2}.thin{stroke-width:1.3}.zoom{fill:#257de0;fill-opacity:.05;stroke:#c2c2c2}
+.bar{fill:#257de0}.axis{fill:none;stroke:#c2c2c2}
+text{font:12px system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#191919}
+.name{font-size:13px;font-weight:600}.small{font-size:11px}.soft{fill:#666}.mid{text-anchor:middle}.end{text-anchor:end}
+.data{fill:#e9f2fc;stroke:#257de0;stroke-width:2;stroke-linejoin:round}
+.code{font-family:"DejaVu Sans Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.5px}.big{font-size:15px}
+@media (prefers-color-scheme:dark){
+.card{fill:#191919}.box{fill:#262626;stroke:#474747}.key{fill:#1c2b3b;stroke:#338ced}.slot{fill:#191919;stroke:#474747}.edge{stroke:#474747}
+.wire{stroke:#9c9c9c}.tip{fill:#9c9c9c}.bus{stroke:#363636}.chip{stroke:#338ced}.zoom{fill:#338ced;fill-opacity:.07;stroke:#474747}.data{fill:#1c2b3b;stroke:#338ced}
+.bar{fill:#338ced}.axis{stroke:#474747}text{fill:#efefef}.soft{fill:#9c9c9c}}
+</style>
+<rect class="card" width="960" height="386" rx="6"/>
+<rect class="bar" x="24" y="20" width="26" height="10" rx="3"/>
+<text x="58" y="29">proved in Lean: every bit arrives, whatever the clocks do in this range</text>
+<rect class="tip" x="496" y="16" width="2" height="18" rx="0"/>
+<text x="506" y="29">simulated with two clocks: the first wrong word</text>
+<text class="end small soft" x="936" y="62">proved</text>
+<path class="axis" d="M330 68V338"/>
+<text class="mid small soft" x="330" y="354">-10 %</text>
+<path class="axis" d="M465 68V338"/>
+<text class="mid small soft" x="465" y="354">-5 %</text>
+<path class="axis" d="M600 68V338"/>
+<text class="mid small soft" x="600" y="354">the same speed</text>
+<path class="axis" d="M735 68V338"/>
+<text class="mid small soft" x="735" y="354">+5 %</text>
+<path class="axis" d="M870 68V338"/>
+<text class="mid small soft" x="870" y="354">+10 %</text>
+<text class="mid small soft" x="600" y="372">the speed of the sender's clock, compared with the listener's</text>
+<text class="code" x="24" y="87">tx_5n1</text>
+<text class="soft" x="120" y="87">UART, 5 bits</text>
+<rect class="bar" x="443.4" y="78" width="313.2" height="10" rx="3"/>
+<rect class="tip" x="404.6" y="74" width="2" height="18" rx="0"/>
+<rect class="tip" x="877.1" y="74" width="2" height="18" rx="0"/>
+<text class="end" x="936" y="87">5.8 %</text>
+<text class="code" x="24" y="111">uart_115200</text>
+<text class="soft" x="120" y="111">UART, 8 bits</text>
+<rect class="bar" x="459.6" y="102" width="280.8" height="10" rx="3"/>
+<rect class="tip" x="439.7" y="98" width="2" height="18" rx="0"/>
+<rect class="tip" x="758.3" y="98" width="2" height="18" rx="0"/>
+<text class="end" x="936" y="111">5.2 %</text>
+<text class="code" x="24" y="135">tx_6n2</text>
+<text class="soft" x="120" y="135">UART, 6 bits</text>
+<rect class="bar" x="465" y="126" width="270" height="10" rx="3"/>
+<rect class="tip" x="437" y="122" width="2" height="18" rx="0"/>
+<rect class="tip" x="812.3" y="122" width="2" height="18" rx="0"/>
+<text class="end" x="936" y="135">5 %</text>
+<text class="code" x="24" y="159">txrx_6n1</text>
+<text class="soft" x="120" y="159">UART, 6 bits</text>
+<rect class="bar" x="465" y="150" width="270" height="10" rx="3"/>
+<rect class="tip" x="428.9" y="146" width="2" height="18" rx="0"/>
+<rect class="tip" x="833.9" y="146" width="2" height="18" rx="0"/>
+<text class="end" x="936" y="159">5 %</text>
+<text class="code" x="24" y="183">tx_7e1</text>
+<text class="soft" x="120" y="183">UART with parity, 8 bits</text>
+<rect class="bar" x="492" y="174" width="216" height="10" rx="3"/>
+<rect class="tip" x="477.5" y="170" width="2" height="18" rx="0"/>
+<rect class="tip" x="761" y="170" width="2" height="18" rx="0"/>
+<text class="end" x="936" y="183">4 %</text>
+<text class="code" x="24" y="207">tx_9n1</text>
+<text class="soft" x="120" y="207">UART, 9 bits</text>
+<rect class="bar" x="492" y="198" width="216" height="10" rx="3"/>
+<rect class="tip" x="485.6" y="194" width="2" height="18" rx="0"/>
+<rect class="tip" x="747.5" y="194" width="2" height="18" rx="0"/>
+<text class="end" x="936" y="207">4 %</text>
+<text class="code" x="24" y="231">uart_tx</text>
+<text class="soft" x="120" y="231">UART, 8 bits</text>
+<rect class="bar" x="492" y="222" width="216" height="10" rx="3"/>
+<rect class="tip" x="469.4" y="218" width="2" height="18" rx="0"/>
+<rect class="tip" x="763.7" y="218" width="2" height="18" rx="0"/>
+<text class="end" x="936" y="231">4 %</text>
+<text class="code" x="24" y="255">manchester</text>
+<text class="soft" x="120" y="255">Manchester, 8 bits</text>
+<rect class="bar" x="564.9" y="246" width="70.2" height="10" rx="3"/>
+<rect class="tip" x="561.2" y="242" width="2" height="18" rx="0"/>
+<rect class="tip" x="674.6" y="242" width="2" height="18" rx="0"/>
+<text class="end" x="936" y="255">1.3 %</text>
+<text class="code" x="24" y="279">dshot600</text>
+<text class="soft" x="120" y="279">DShot600, 16 bits</text>
+<rect class="bar" x="570.3" y="270" width="59.4" height="10" rx="3"/>
+<rect class="tip" x="566.6" y="266" width="2" height="18" rx="0"/>
+<rect class="tip" x="631.4" y="266" width="2" height="18" rx="0"/>
+<text class="end" x="936" y="279">1.1 %</text>
+<text class="code" x="24" y="303">lin_header</text>
+<text class="soft" x="120" y="303">LIN, 8 bits</text>
+<rect class="bar" x="570.3" y="294" width="59.4" height="10" rx="3"/>
+<rect class="tip" x="566.6" y="290" width="2" height="18" rx="0"/>
+<rect class="tip" x="642.2" y="290" width="2" height="18" rx="0"/>
+<text class="end" x="936" y="303">1.1 %</text>
+<text class="code" x="24" y="327">ws2812</text>
+<text class="soft" x="120" y="327">WS2812, 24 bits</text>
+<rect class="bar" x="586.5" y="318" width="27" height="10" rx="3"/>
+<rect class="tip" x="582.8" y="314" width="2" height="18" rx="0"/>
+<rect class="tip" x="620.6" y="314" width="2" height="18" rx="0"/>
+<text class="end" x="936" y="327">0.5 %</text>
+</svg>

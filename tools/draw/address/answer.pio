@@ -1,0 +1,26 @@
+; At 8 clocks per bit, reply only to our address. Send the low byte of the next host word.
+;
+; IN base is RX, SET and OUT base are TX, both one pin.  IN shifts to the left and OUT to the right, no autopush
+; and no autopull.  Before the start: TX is high and an output, and Y is the address with its first bit on the
+; left, so 0x48 is 0b00010010.
+
+.program answer
+.wrap_target
+start:
+    wait 0 pin 0            ; the start bit
+    set x, 7        [9]
+read:
+    in pins, 1              ; one look at each bit, in the fourth of its eight clocks
+    jmp x-- read    [6]
+    mov x, isr
+    mov isr, null
+    jmp x!=y start          ; not for us
+    pull
+    set x, 7
+    set pins, 0     [7]
+send:
+    out pins, 1
+    jmp x-- send    [6]
+    set pins, 1     [6]
+    out null, 32
+.wrap

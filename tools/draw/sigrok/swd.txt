@@ -1,0 +1,6 @@
+# SWD: read DPIDR (request 10100101), turnaround, acknowledge (a b c), 32 bits, low bit first (bit 0 is always 1, bits 17 to 19 are 0), parity (5), turnaround, eight idle clocks.
+# SWCLK 3.125 MHz, 4 clocks for each half.  The target takes the line when SWCLK rises and also changes it then, so its bits are valid in the low half before the next rise (ARM ADIv5.2).
+cell 4
+out   0 swclk    ___-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-__
+out   1 swdio    __--__--____--__--............................................................................__________________
+in    1 swdio_in ????????????????????a?b?c?-?d?e?f?g?h?i?j?k?l?m?n?o?p?q?r?s?_?_?_?t?u?v?w?x?y?z?0?1?2?3?4?5?????????????????????

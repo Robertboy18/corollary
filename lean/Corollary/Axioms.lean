@@ -1,0 +1,194 @@
+import Corollary.Asm
+import Corollary.Axioms.Check
+import Corollary.Chip
+import Corollary.Config
+import Corollary.ISA
+import Corollary.Lanes.Check
+import Corollary.Lanes.Chip
+import Corollary.Lanes.Env
+import Corollary.Lanes.Machine
+import Corollary.Lanes.Pack
+import Corollary.Lanes.Slave
+import Corollary.Lanes.Target
+import Corollary.Lanes.Thread
+import Corollary.Lanes.Trace
+import Corollary.Programs
+import Corollary.Programs.Can
+import Corollary.Programs.Crc
+import Corollary.Programs.Edges
+import Corollary.Programs.Emitted
+import Corollary.Programs.I2c
+import Corollary.Programs.I2cSniff
+import Corollary.Programs.Jtag
+import Corollary.Programs.Nec
+import Corollary.Programs.Ps2
+import Corollary.Programs.Spi
+import Corollary.Programs.Swd
+import Corollary.Programs.Uart
+import Corollary.Programs.Usb
+import Corollary.Programs.Ws2812
+import Corollary.Proofs.Asm
+import Corollary.Proofs.Can
+import Corollary.Proofs.Crc
+import Corollary.Proofs.CrcUse
+import Corollary.Proofs.Drives
+import Corollary.Proofs.Edges
+import Corollary.Proofs.Harness
+import Corollary.Proofs.I2c
+import Corollary.Proofs.I2cFast
+import Corollary.Proofs.I2cRates
+import Corollary.Proofs.I2cSniff
+import Corollary.Proofs.I2cTiming
+import Corollary.Proofs.Isa
+import Corollary.Proofs.Jtag
+import Corollary.Proofs.Nec
+import Corollary.Proofs.NecFast
+import Corollary.Proofs.NecNominal
+import Corollary.Proofs.NecShipped
+import Corollary.Proofs.NecSlow
+import Corollary.Proofs.Pioasm
+import Corollary.Proofs.Ps2
+import Corollary.Proofs.Regression
+import Corollary.Proofs.Relocate
+import Corollary.Proofs.Spi
+import Corollary.Proofs.Swd
+import Corollary.Proofs.Uart
+import Corollary.Proofs.UartStream
+import Corollary.Proofs.Usb
+import Corollary.Proofs.Ws2812
+import Corollary.SM
+import Corollary.Scenario
+import Corollary.Scenarios.Can
+import Corollary.Scenarios.Crc
+import Corollary.Scenarios.Edges
+import Corollary.Scenarios.Fuzz
+import Corollary.Scenarios.HostRegs
+import Corollary.Scenarios.I2c
+import Corollary.Scenarios.Jtag
+import Corollary.Scenarios.Nec
+import Corollary.Scenarios.Ps2
+import Corollary.Scenarios.Regression
+import Corollary.Scenarios.Spi
+import Corollary.Scenarios.Swd
+import Corollary.Scenarios.Uart
+import Corollary.Scenarios.Usb
+import Corollary.Scenarios.Ws2812
+import Corollary.Tick
+
+/-!
+# Which axioms do we rely on?
+
+In the `Corollary` library we allow only `propext`, `Classical.choice` and `Quot.sound`.
+The build fails on any other axiom. That catches `native_decide` and uses of `bv_decide`
+that rely on compiled code to check a certificate.
+
+It runs whenever this file is built. The walk covers every theorem of every module under
+`Corollary`, so a new theorem is checked without anybody adding it to a list, and an `axiom` in one
+of these modules is an error even if nothing uses it. The theorems in the list at the end also have
+to exist, so none of the results that our pages name can disappear quietly.
+
+`checkImports` fails if a file under `Corollary/` isn't imported here, since then nobody would look
+at it. One catch: Lake doesn't build this file again when you add a file that nothing imports, so a
+warm local build can miss it. A clean build (as in CI) and `lake env lean Corollary/Axioms.lean`
+never do.
+
+`lean/KernelProofs.lean` runs the same check on its own theorems. The check covers what is declared
+above it, so it always comes last in a file.
+-/
+
+namespace Corollary.Axioms
+
+open Lean Elab Command
+
+/-! ## Does the check work?
+
+A check that never fails is worth nothing, so here we give it a planted axiom, a theorem by
+`native_decide`, a theorem that uses each of them, and a required theorem that doesn't exist. It has
+to complain about all of them, in exactly these words. After that it has to accept a theorem that
+the kernel has checked. All of this happens in a `sandbox`, so none of it ends up in the library. -/
+
+/--
+error: axiom check failed under Corollary.Axioms.Tests:
+  Corollary.Axioms.chipRun depends on the axiom Corollary.Axioms.chipRun._native.native_decide.ax_1_1
+  the axiom Corollary.Axioms.planted is declared in Corollary.Axioms
+  Corollary.Axioms.usesChipRun depends on the axiom Corollary.Axioms.chipRun._native.native_decide.ax_1_1
+  Corollary.Axioms.usesPlanted depends on the axiom Corollary.Axioms.planted
+  the axiom Corollary.Axioms.chipRun._native.native_decide.ax_1_1 is declared in Corollary.Axioms
+  Corollary.Axioms.gone is required, but it is not a theorem checked here
+-/
+#guard_msgs in
+sandbox
+  axiom planted : (1 : Nat) = 1
+  theorem usesPlanted : (1 : Nat) = 1 := planted
+  theorem chipRun : (ChipState.step {} 0 none).2 = none := by native_decide
+  theorem usesChipRun : (ChipState.step {} 0 none).2 = none ∧ True := ⟨chipRun, trivial⟩
+  run_cmd check `Corollary.Axioms.Tests [`Corollary.Axioms.chipRun, `Corollary.Axioms.gone]
+end_sandbox
+
+/--
+info: axiom check under Corollary.Axioms.Tests: 2 theorems in 1 modules (1 more generated by Lean) depend on no axiom other than propext, Classical.choice and Quot.sound.
+-/
+#guard_msgs in
+sandbox
+  theorem chipRun : (ChipState.step {} 0 none).2 = none := by decide +kernel
+  theorem plain (a b : Nat) : a + b = b + a := Nat.add_comm a b
+  run_cmd check `Corollary.Axioms.Tests [`Corollary.Axioms.chipRun]
+end_sandbox
+
+end Corollary.Axioms
+
+open Corollary.Axioms in
+run_cmd checkImports `Corollary
+
+open Corollary.Axioms in
+run_cmd check `Corollary [
+    ``Corollary.encode_decode, ``Corollary.decode_encode, ``Corollary.encode_injective,
+    ``Corollary.decode_injective, ``Corollary.ShiftCtrl.ofWord_toWord,
+    ``Corollary.ExecCtrl.ofWord_toWord, ``Corollary.PinCtrl.ofWord_toWord,
+    ``Corollary.clkdivOfWord_toWord, ``Corollary.Proofs.UartTx.cert,
+    ``Corollary.Proofs.uart_tx_stream, ``Corollary.Proofs.uart_tx_frame,
+    ``Corollary.Proofs.uart_tx_paced, ``Corollary.Programs.crc15_check_vector,
+    ``Corollary.Programs.crc16_check_vector, ``Corollary.Programs.crc16_residual,
+    ``Corollary.Proofs.can_tx_frame, ``Corollary.Proofs.can_rx_decodes,
+    ``Corollary.Proofs.can_ack_seen, ``Corollary.Proofs.can_no_ack,
+    ``Corollary.Proofs.can_codec_ids, ``Corollary.Proofs.crc_unit_crc32,
+    ``Corollary.Proofs.crc_unit_crc16_usb, ``Corollary.Proofs.crc_unit_crc16_modbus,
+    ``Corollary.Proofs.crc_unit_crc5_usb, ``Corollary.Proofs.crc_unit_crc15_can,
+    ``Corollary.Proofs.crc_unit_crc8_smbus, ``Corollary.Proofs.crc_unit_crc7_mmc,
+    ``Corollary.Proofs.crc_unit_matches_usb, ``Corollary.Proofs.crc_unit_matches_can,
+    ``Corollary.Proofs.i2c_pec_write, ``Corollary.Proofs.i2c_pec_read,
+    ``Corollary.Proofs.uart_rx_modbus, ``Corollary.Proofs.edges_reports,
+    ``Corollary.Proofs.i2c_write_delivers, ``Corollary.Proofs.i2c_read_receives,
+    ``Corollary.Proofs.i2c_fast_write_delivers_div2, ``Corollary.Proofs.i2c_fast_read_receives_div2,
+    ``Corollary.Proofs.i2c_fast_timing_div2, ``Corollary.Proofs.i2c_fast_timing_div8,
+    ``Corollary.Proofs.i2c_write_delivers_div2, ``Corollary.Proofs.i2c_read_receives_div2,
+    ``Corollary.Proofs.i2c_write_delivers_div3, ``Corollary.Proofs.i2c_read_receives_div3,
+    ``Corollary.Proofs.i2c_write_delivers_div8, ``Corollary.Proofs.i2c_read_receives_div8,
+    ``Corollary.Proofs.i2c_sniff_write, ``Corollary.Proofs.i2c_sniff_read,
+    ``Corollary.Proofs.i2c_sniff_restart, ``Corollary.Proofs.i2c_timing_div3,
+    ``Corollary.Proofs.i2c_timing_div8_short, ``Corollary.Proofs.i2c_timing_div8,
+    ``Corollary.Proofs.jtag_loopback, ``Corollary.Proofs.jtag_tdi_bits,
+    ``Corollary.Proofs.jtag_tms_bits, ``Corollary.Proofs.jtag_tdi_bits_div1,
+    ``Corollary.Proofs.jtag_tms_bits_div1, ``Corollary.Proofs.jtag_loopback_div1_fails,
+    ``Corollary.Proofs.nec_rx_decodes_shipped, ``Corollary.Proofs.ps2_rx_frame_div1,
+    ``Corollary.Proofs.spi_selected_div1, ``Corollary.Proofs.swd_write_wire_div1,
+    ``Corollary.Proofs.swd_read_wire_div1, ``Corollary.Proofs.uart_rx_decodes_div1,
+    ``Corollary.Proofs.ws2812_drives_div1, ``Corollary.Proofs.ws2812_drives_div3,
+    ``Corollary.Proofs.nec_rx_decodes, ``Corollary.Proofs.nec_rx_decodes_fast,
+    ``Corollary.Proofs.nec_rx_decodes_slow, ``Corollary.Proofs.nec_rx_no_margin,
+    ``Corollary.Proofs.ps2_rx_frame, ``Corollary.Proofs.spi_loopback_word_div3,
+    ``Corollary.Proofs.spi_loopback_div1_fails, ``Corollary.Proofs.spi_modes_mosi_bits,
+    ``Corollary.Proofs.spi_modes_loopback, ``Corollary.Proofs.spi_link_exchange,
+    ``Corollary.Proofs.spi_link_miso, ``Corollary.Proofs.swd_write_delivers,
+    ``Corollary.Proofs.swd_write_delivers_div1, ``Corollary.Proofs.swd_read_returns,
+    ``Corollary.Proofs.swd_read_returns_div1, ``Corollary.Proofs.swd_request_fields,
+    ``Corollary.Proofs.swd_write_wire, ``Corollary.Proofs.swd_read_wire,
+    ``Corollary.Proofs.uart_tx_frame_div1, ``Corollary.Proofs.uart_tx_frame_div3,
+    ``Corollary.Proofs.uart_rx_decodes_nominal, ``Corollary.Proofs.uart_rx_decodes_fast,
+    ``Corollary.Proofs.uart_rx_decodes_slow, ``Corollary.Proofs.uart_rx_rejects_bad_stop,
+    ``Corollary.Proofs.uart_full_duplex, ``Corollary.Proofs.usb_tx_bus,
+    ``Corollary.Proofs.usb_loopback, ``Corollary.Proofs.usb_rx_nominal,
+    ``Corollary.Proofs.usb_rx_fast, ``Corollary.Proofs.usb_rx_slow,
+    ``Corollary.Proofs.usb_rx_margin_fast, ``Corollary.Proofs.usb_rx_margin_slow,
+    ``Corollary.Proofs.usb_rx_stuffing, ``Corollary.Proofs.ws2812_waveform_div1,
+    ``Corollary.Proofs.ws2812_waveform_div3]

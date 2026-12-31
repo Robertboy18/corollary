@@ -1,0 +1,5 @@
+# Maple bus, a request of the Dreamcast without parameters: start pattern, length 00, sender, recipient, command and checksum (host), high bit first, end pattern, then the lines are free.
+# A bit is taken when SDCKA falls (from SDCKB), the next when SDCKB falls (from SDCKA).  480 ns per bit in three steps of 4 clocks, about 2 Mbit/s like the console.
+cell 4
+out   0 sdcka .._________--____--____--____--____--__44--__22--__00--__yy--__ww--__uu--__ss--__qq--__oo--__mm--__kk--__ii--__gg--__ee--__cc--__aa-_-_--..
+out   1 sdckb ..-_-_-_-_--__--____--____--____--__55--__33--__11--__zz--__xx--__vv--__tt--__rr--__pp--__nn--__ll--__jj--__hh--__ff--__dd--__bb--______-..

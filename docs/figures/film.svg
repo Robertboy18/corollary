@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 530" width="960" height="530" role="img" aria-labelledby="t d">
+<title id="t">Draw a waveform, and the chip plays it, with a proof</title>
+<desc id="d">The file lin_header.txt has the header of a LIN frame as one line of text, --_____________-_-_-_-_-_-_abcdefgh----. A character is 8 clocks, and the first one 9. A tool finds a program of 13 instructions for it, and a theorem in Lean says that with this program the pins of the Verilog show the drawing for each of the 256 values of its letters, if the other inputs are high. Below it are the waveforms for 0x3C, 0x7D, 0x50: the drawing with the bits of these bytes in it, as the theorem says. A second chip, with the program for the other end of the same drawing, has each byte in bits 31 to 24 of the word that it receives, and that is another theorem.</desc>
+<style>
+.card{fill:#fff}.box{fill:#f3f3f3;stroke:#c2c2c2}.key{fill:#e9f2fc;stroke:#257de0}.slot{fill:#fff;stroke:#c2c2c2}.edge{fill:none;stroke:#c2c2c2;stroke-width:1.5}
+.wire{fill:none;stroke:#666;stroke-width:1.3}.tip{fill:#666}.bus{fill:none;stroke:#dedede;stroke-width:9}.chip{fill:none;stroke:#257de0;stroke-width:2}.thin{stroke-width:1.3}.zoom{fill:#257de0;fill-opacity:.05;stroke:#c2c2c2}
+.bar{fill:#257de0}.axis{fill:none;stroke:#c2c2c2}
+text{font:12px system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#191919}
+.name{font-size:13px;font-weight:600}.small{font-size:11px}.soft{fill:#666}.mid{text-anchor:middle}.end{text-anchor:end}
+.data{fill:#e9f2fc;stroke:#257de0;stroke-width:2;stroke-linejoin:round}
+.code{font-family:"DejaVu Sans Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.5px}.big{font-size:15px}
+@media (prefers-color-scheme:dark){
+.card{fill:#191919}.box{fill:#262626;stroke:#474747}.key{fill:#1c2b3b;stroke:#338ced}.slot{fill:#191919;stroke:#474747}.edge{stroke:#474747}
+.wire{stroke:#9c9c9c}.tip{fill:#9c9c9c}.bus{stroke:#363636}.chip{stroke:#338ced}.zoom{fill:#338ced;fill-opacity:.07;stroke:#474747}.data{fill:#1c2b3b;stroke:#338ced}
+.bar{fill:#338ced}.axis{stroke:#474747}text{fill:#efefef}.soft{fill:#9c9c9c}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+@keyframes lit0{0.00%,6.67%{fill-opacity:1}10.00%{fill-opacity:.62}12.50%,100.00%{fill-opacity:1}}.lit0{animation:lit0 12s linear 3}
+@keyframes lit1{0.00%,6.67%{fill-opacity:1}10.00%,10.83%{fill-opacity:.62}13.33%,100.00%{fill-opacity:1}}.lit1{animation:lit1 12s linear 3}
+@keyframes lit2{0.00%,6.67%{fill-opacity:1}10.00%,11.58%{fill-opacity:.62}14.08%,100.00%{fill-opacity:1}}.lit2{animation:lit2 12s linear 3}
+@keyframes lit3{0.00%,6.67%{fill-opacity:1}10.00%,12.33%{fill-opacity:.62}14.83%,100.00%{fill-opacity:1}}.lit3{animation:lit3 12s linear 3}
+@keyframes lit4{0.00%,6.67%{fill-opacity:1}10.00%,13.08%{fill-opacity:.62}15.58%,100.00%{fill-opacity:1}}.lit4{animation:lit4 12s linear 3}
+@keyframes lit5{0.00%,6.67%{fill-opacity:1}10.00%,13.83%{fill-opacity:.62}16.33%,100.00%{fill-opacity:1}}.lit5{animation:lit5 12s linear 3}
+@keyframes lit6{0.00%,6.67%{fill-opacity:1}10.00%,14.58%{fill-opacity:.62}17.08%,100.00%{fill-opacity:1}}.lit6{animation:lit6 12s linear 3}
+@keyframes lit7{0.00%,6.67%{fill-opacity:1}10.00%,15.33%{fill-opacity:.62}17.83%,100.00%{fill-opacity:1}}.lit7{animation:lit7 12s linear 3}
+@keyframes lit8{0.00%,6.67%{fill-opacity:1}10.00%,16.08%{fill-opacity:.62}18.58%,100.00%{fill-opacity:1}}.lit8{animation:lit8 12s linear 3}
+@keyframes lit9{0.00%,6.67%{fill-opacity:1}10.00%,16.83%{fill-opacity:.62}19.33%,100.00%{fill-opacity:1}}.lit9{animation:lit9 12s linear 3}
+@keyframes lit10{0.00%,6.67%{fill-opacity:1}10.00%,17.58%{fill-opacity:.62}20.08%,100.00%{fill-opacity:1}}.lit10{animation:lit10 12s linear 3}
+@keyframes lit11{0.00%,6.67%{fill-opacity:1}10.00%,18.33%{fill-opacity:.62}20.83%,100.00%{fill-opacity:1}}.lit11{animation:lit11 12s linear 3}
+@keyframes lit12{0.00%,6.67%{fill-opacity:1}10.00%,19.08%{fill-opacity:.62}21.58%,100.00%{fill-opacity:1}}.lit12{animation:lit12 12s linear 3}
+@keyframes lit13{0.00%,6.67%{fill-opacity:1}10.00%,19.83%{fill-opacity:.62}22.33%,100.00%{fill-opacity:1}}.lit13{animation:lit13 12s linear 3}
+@keyframes lit14{0.00%,6.67%{fill-opacity:1}10.00%,20.58%{fill-opacity:.62}23.08%,100.00%{fill-opacity:1}}.lit14{animation:lit14 12s linear 3}
+@keyframes lit15{0.00%,19.17%{fill-opacity:1}22.50%{fill-opacity:.62}25.00%,100.00%{fill-opacity:1}}.lit15{animation:lit15 12s linear 3}
+@keyframes lit16{0.00%,19.17%{fill-opacity:1}22.50%,23.33%{fill-opacity:.62}25.83%,100.00%{fill-opacity:1}}.lit16{animation:lit16 12s linear 3}
+@keyframes lit17{0.00%,19.17%{fill-opacity:1}22.50%,24.17%{fill-opacity:.62}26.67%,100.00%{fill-opacity:1}}.lit17{animation:lit17 12s linear 3}
+@keyframes lit18{0.00%,19.17%{fill-opacity:1}22.50%,25.00%{fill-opacity:.62}27.50%,100.00%{fill-opacity:1}}.lit18{animation:lit18 12s linear 3}
+@keyframes lit19{0.00%,19.17%{fill-opacity:1}22.50%,25.83%{fill-opacity:.62}28.33%,100.00%{fill-opacity:1}}.lit19{animation:lit19 12s linear 3}
+@keyframes lit20{0.00%,19.17%{fill-opacity:1}22.50%,26.67%{fill-opacity:.62}29.17%,100.00%{fill-opacity:1}}.lit20{animation:lit20 12s linear 3}
+@keyframes lit21{0.00%,19.17%{fill-opacity:1}22.50%,27.50%{fill-opacity:.62}30.00%,100.00%{fill-opacity:1}}.lit21{animation:lit21 12s linear 3}
+@keyframes lit22{0.00%,19.17%{fill-opacity:1}22.50%,28.33%{fill-opacity:.62}30.83%,100.00%{fill-opacity:1}}.lit22{animation:lit22 12s linear 3}
+@keyframes lit23{0.00%,19.17%{fill-opacity:1}22.50%,29.17%{fill-opacity:.62}31.67%,100.00%{fill-opacity:1}}.lit23{animation:lit23 12s linear 3}
+@keyframes lit24{0.00%,19.17%{fill-opacity:1}22.50%,30.00%{fill-opacity:.62}32.50%,100.00%{fill-opacity:1}}.lit24{animation:lit24 12s linear 3}
+@keyframes lit25{0.00%,19.17%{fill-opacity:1}22.50%,30.83%{fill-opacity:.62}33.33%,100.00%{fill-opacity:1}}.lit25{animation:lit25 12s linear 3}
+@keyframes lit26{0.00%,19.17%{fill-opacity:1}22.50%,31.67%{fill-opacity:.62}34.17%,100.00%{fill-opacity:1}}.lit26{animation:lit26 12s linear 3}
+@keyframes lit27{0.00%,19.17%{fill-opacity:1}22.50%,32.50%{fill-opacity:.62}35.00%,100.00%{fill-opacity:1}}.lit27{animation:lit27 12s linear 3}
+@keyframes lit28{0.00%,32.50%{fill-opacity:1}35.83%{fill-opacity:.62}38.33%,100.00%{fill-opacity:1}}.lit28{animation:lit28 12s linear 3}
+@keyframes lit29{0.00%,32.50%{fill-opacity:1}35.83%,37.67%{fill-opacity:.62}40.17%,100.00%{fill-opacity:1}}.lit29{animation:lit29 12s linear 3}
+@keyframes lit30{0.00%,32.50%{fill-opacity:1}35.83%,39.50%{fill-opacity:.62}42.00%,100.00%{fill-opacity:1}}.lit30{animation:lit30 12s linear 3}
+@keyframes lit31{0.00%,32.50%{fill-opacity:1}35.83%,41.33%{fill-opacity:.62}43.83%,100.00%{fill-opacity:1}}.lit31{animation:lit31 12s linear 3}
+@keyframes lit32{0.00%,32.50%{fill-opacity:1}35.83%,43.33%{fill-opacity:.62}45.83%,100.00%{fill-opacity:1}}.lit32{animation:lit32 12s linear 3}
+@keyframes lit33{0.00%,32.50%{fill-opacity:1}35.83%,45.42%{fill-opacity:.62}47.92%,100.00%{fill-opacity:1}}.lit33{animation:lit33 12s linear 3}
+@keyframes lit34{0.00%,45.83%{fill-opacity:1}49.17%{fill-opacity:.62}51.67%,100.00%{fill-opacity:1}}.lit34{animation:lit34 12s linear 3}
+@keyframes pale35{0.00%,45.83%{stroke-opacity:0;}49.17%,60.83%{stroke-opacity:0.5;}63.33%,100.00%{stroke-opacity:0;}}.pale35{stroke-opacity:0;animation:pale35 12s linear 3}
+@keyframes line36{0.00%,45.83%{stroke-opacity:1;stroke-dashoffset:0}49.17%{stroke-opacity:0;stroke-dashoffset:0;animation-timing-function:step-end}50.00%{stroke-opacity:1;stroke-dashoffset:1010}60.83%,100.00%{stroke-opacity:1;stroke-dashoffset:0}}.line36{stroke-dasharray:1010;animation:line36 12s linear 3}
+@keyframes lit37{0.00%,45.83%{fill-opacity:1}49.17%,60.83%{fill-opacity:.62}63.33%,100.00%{fill-opacity:1}}.lit37{animation:lit37 12s linear 3}
+@keyframes lit38{0.00%,45.83%{fill-opacity:1}49.17%,61.67%{fill-opacity:.62}64.17%,100.00%{fill-opacity:1}}.lit38{animation:lit38 12s linear 3}
+@keyframes pale39{0.00%,45.83%{stroke-opacity:0;}49.17%,73.33%{stroke-opacity:0.5;}75.83%,100.00%{stroke-opacity:0;}}.pale39{stroke-opacity:0;animation:pale39 12s linear 3}
+@keyframes line40{0.00%,45.83%{stroke-opacity:1;stroke-dashoffset:0}49.17%{stroke-opacity:0;stroke-dashoffset:0;animation-timing-function:step-end}62.50%{stroke-opacity:1;stroke-dashoffset:1050}73.33%,100.00%{stroke-opacity:1;stroke-dashoffset:0}}.line40{stroke-dasharray:1050;animation:line40 12s linear 3}
+@keyframes lit41{0.00%,45.83%{fill-opacity:1}49.17%,73.33%{fill-opacity:.62}75.83%,100.00%{fill-opacity:1}}.lit41{animation:lit41 12s linear 3}
+@keyframes lit42{0.00%,45.83%{fill-opacity:1}49.17%,74.17%{fill-opacity:.62}76.67%,100.00%{fill-opacity:1}}.lit42{animation:lit42 12s linear 3}
+@keyframes pale43{0.00%,45.83%{stroke-opacity:0;}49.17%,85.83%{stroke-opacity:0.5;}88.33%,100.00%{stroke-opacity:0;}}.pale43{stroke-opacity:0;animation:pale43 12s linear 3}
+@keyframes line44{0.00%,45.83%{stroke-opacity:1;stroke-dashoffset:0}49.17%{stroke-opacity:0;stroke-dashoffset:0;animation-timing-function:step-end}75.00%{stroke-opacity:1;stroke-dashoffset:1050}85.83%,100.00%{stroke-opacity:1;stroke-dashoffset:0}}.line44{stroke-dasharray:1050;animation:line44 12s linear 3}
+@keyframes lit45{0.00%,45.83%{fill-opacity:1}49.17%,85.83%{fill-opacity:.62}88.33%,100.00%{fill-opacity:1}}.lit45{animation:lit45 12s linear 3}
+</style>
+<rect class="card" width="960" height="530" rx="6"/>
+<text class="name" x="24" y="32">1. Draw a waveform</text>
+<text class="small soft" x="24" y="51">A character is 8 clocks, the first one 9,</text>
+<text class="small soft" x="24" y="66">- is high, _ is low, and a letter</text>
+<text class="small soft" x="24" y="81">is a bit from the host.</text>
+<rect class="slot" x="330" y="14" width="606" height="66" rx="4"/>
+<text class="code big lit0" x="346" y="40">cell 8</text>
+<text class="code big" x="346" y="64" xml:space="preserve"><tspan class="lit1">out 1 lin </tspan><tspan class="lit2">--_</tspan><tspan class="lit3">___</tspan><tspan class="lit4">___</tspan><tspan class="lit5">___</tspan><tspan class="lit6">___</tspan><tspan class="lit7">-_-</tspan><tspan class="lit8">_-_</tspan><tspan class="lit9">-_-</tspan><tspan class="lit10">_-_</tspan><tspan class="lit11">abc</tspan><tspan class="lit12">def</tspan><tspan class="lit13">gh-</tspan><tspan class="lit14">---</tspan></text>
+<rect class="box" x="24" y="96" width="384" height="238" rx="4"/>
+<text class="name" x="40" y="119">2. A tool finds a program</text>
+<text class="code end" x="392" y="119">draw prove</text>
+<text class="code lit15" x="40" y="143" xml:space="preserve">00 8fa0              pull [15]</text>
+<text class="code lit16" x="40" y="157.6" xml:space="preserve">01 e000              set pins, 0</text>
+<text class="code lit17" x="40" y="172.2" xml:space="preserve">02 ff45              set y, 5 [31]</text>
+<text class="code lit18" x="40" y="186.8" xml:space="preserve">03 e021              set x, 1</text>
+<text class="code lit19" x="40" y="201.4" xml:space="preserve">04 1f44  wait4:      jmp x-- wait4 [31]</text>
+<text class="code lit20" x="40" y="216" xml:space="preserve">05 a542  loop5:      nop [5]</text>
+<text class="code lit21" x="40" y="230.6" xml:space="preserve">06 e701              set pins, 1 [7]</text>
+<text class="code lit22" x="40" y="245.2" xml:space="preserve">07 e000              set pins, 0</text>
+<text class="code lit23" x="40" y="259.8" xml:space="preserve">08 0085              jmp y-- loop5</text>
+<text class="code lit24" x="40" y="274.4" xml:space="preserve">09 e547              set y, 7 [5]</text>
+<text class="code lit25" x="40" y="289" xml:space="preserve">10 6601  loop10:     out pins, 1 [6]</text>
+<text class="code lit26" x="40" y="303.6" xml:space="preserve">11 008a              jmp y-- loop10</text>
+<text class="code lit27" x="40" y="318.2" xml:space="preserve">12 e001              set pins, 1</text>
+<path class="wire" d="M410 215L440 215"/>
+<path class="tip" d="M446 215L439 219L439 211Z"/>
+<rect class="key" x="448" y="96" width="488" height="238" rx="4"/>
+<text class="name" x="464" y="119">3. Lean proves that the chip plays it</text>
+<text class="lit28" x="464" y="150">From reset, with this program loaded over the SPI pins,</text>
+<text class="lit29" x="464" y="170">the pins of the Verilog show the drawing,</text>
+<text class="lit30" x="464" y="190">for each of the 256 values of its letters, if the other inputs are high.</text>
+<text class="lit31" x="464" y="222">Nobody has to trust the tool that found the program.</text>
+<text class="code lit32" x="464" y="266">theorem on_pins : Says source [choice] fun l =&gt;</text>
+<text class="code lit32" x="492" y="283">∀ x ∈ l, x.OnPins (loadW 0 image)</text>
+<text class="name lit33" x="464" y="314">accepted by Lean</text>
+<text class="name" x="24" y="366">4. The chip plays it</text>
+<text class="small soft" x="24" y="383">a byte from the host</text>
+<text class="small soft" x="24" y="516">The waveforms are the drawing with the bits of these bytes in it, as the theorem says.</text>
+<text class="name end" x="936" y="366">5. A second chip listens</text>
+<text class="small soft end" x="936" y="383">received byte, RX[31:24]</text>
+<text class="small soft end" x="936" y="516">That every bit arrives is another theorem.</text>
+<text class="code mid soft" x="604.2" y="392">a</text>
+<text class="code mid soft" x="621.8" y="392">b</text>
+<text class="code mid soft" x="639.4" y="392">c</text>
+<text class="code mid soft" x="657" y="392">d</text>
+<text class="code mid soft" x="674.6" y="392">e</text>
+<text class="code mid soft" x="692.2" y="392">f</text>
+<text class="code mid soft" x="709.8" y="392">g</text>
+<text class="code mid soft" x="727.4" y="392">h</text>
+<text class="code big lit34" x="24" y="415">0x3C</text>
+<path class="wire" d="M70 410L100 410"/>
+<path class="tip" d="M106 410L99 414L99 406Z"/>
+<path class="chip pale35" d="M118 400L137.8 400L137.8 400L155.4 400L155.4 420L173 420L173 420L190.6 420L190.6 420L208.2 420L208.2 420L225.8 420L225.8 420L243.4 420L243.4 420L261 420L261 420L278.6 420L278.6 420L296.2 420L296.2 420L313.8 420L313.8 420L331.4 420L331.4 420L349 420L349 420L366.6 420L366.6 420L384.2 420L384.2 400L401.8 400L401.8 420L419.4 420L419.4 400L437 400L437 420L454.6 420L454.6 400L472.2 400L472.2 420L489.8 420L489.8 400L507.4 400L507.4 420L525 420L525 400L542.6 400L542.6 420L560.2 420L560.2 400L577.8 400L577.8 420L595.4 420L595.4 420L613 420L613 420L630.6 420L630.6 400L648.2 400L648.2 400L665.8 400L665.8 400L683.4 400L683.4 400L701 400L701 420L718.6 420L718.6 420L736.2 420L736.2 400L753.8 400L753.8 400L771.4 400L771.4 400L789 400L789 400L806.6 400"/>
+<path class="chip line36" d="M118 400L137.8 400L137.8 400L155.4 400L155.4 420L173 420L173 420L190.6 420L190.6 420L208.2 420L208.2 420L225.8 420L225.8 420L243.4 420L243.4 420L261 420L261 420L278.6 420L278.6 420L296.2 420L296.2 420L313.8 420L313.8 420L331.4 420L331.4 420L349 420L349 420L366.6 420L366.6 420L384.2 420L384.2 400L401.8 400L401.8 420L419.4 420L419.4 400L437 400L437 420L454.6 420L454.6 400L472.2 400L472.2 420L489.8 420L489.8 400L507.4 400L507.4 420L525 420L525 400L542.6 400L542.6 420L560.2 420L560.2 400L577.8 400L577.8 420L595.4 420L595.4 420L613 420L613 420L630.6 420L630.6 400L648.2 400L648.2 400L665.8 400L665.8 400L683.4 400L683.4 400L701 400L701 420L718.6 420L718.6 420L736.2 420L736.2 400L753.8 400L753.8 400L771.4 400L771.4 400L789 400L789 400L806.6 400"/>
+<path class="wire" d="M818.6 410L848.6 410"/>
+<path class="tip" d="M854.6 410L847.6 414L847.6 406Z"/>
+<text class="code big end lit37" x="936" y="415">0x3C</text>
+<text class="code big lit38" x="24" y="451">0x7D</text>
+<path class="wire" d="M70 446L100 446"/>
+<path class="tip" d="M106 446L99 450L99 442Z"/>
+<path class="chip pale39" d="M118 436L137.8 436L137.8 436L155.4 436L155.4 456L173 456L173 456L190.6 456L190.6 456L208.2 456L208.2 456L225.8 456L225.8 456L243.4 456L243.4 456L261 456L261 456L278.6 456L278.6 456L296.2 456L296.2 456L313.8 456L313.8 456L331.4 456L331.4 456L349 456L349 456L366.6 456L366.6 456L384.2 456L384.2 436L401.8 436L401.8 456L419.4 456L419.4 436L437 436L437 456L454.6 456L454.6 436L472.2 436L472.2 456L489.8 456L489.8 436L507.4 436L507.4 456L525 456L525 436L542.6 436L542.6 456L560.2 456L560.2 436L577.8 436L577.8 456L595.4 456L595.4 436L613 436L613 456L630.6 456L630.6 436L648.2 436L648.2 436L665.8 436L665.8 436L683.4 436L683.4 436L701 436L701 436L718.6 436L718.6 456L736.2 456L736.2 436L753.8 436L753.8 436L771.4 436L771.4 436L789 436L789 436L806.6 436"/>
+<path class="chip line40" d="M118 436L137.8 436L137.8 436L155.4 436L155.4 456L173 456L173 456L190.6 456L190.6 456L208.2 456L208.2 456L225.8 456L225.8 456L243.4 456L243.4 456L261 456L261 456L278.6 456L278.6 456L296.2 456L296.2 456L313.8 456L313.8 456L331.4 456L331.4 456L349 456L349 456L366.6 456L366.6 456L384.2 456L384.2 436L401.8 436L401.8 456L419.4 456L419.4 436L437 436L437 456L454.6 456L454.6 436L472.2 436L472.2 456L489.8 456L489.8 436L507.4 436L507.4 456L525 456L525 436L542.6 436L542.6 456L560.2 456L560.2 436L577.8 436L577.8 456L595.4 456L595.4 436L613 436L613 456L630.6 456L630.6 436L648.2 436L648.2 436L665.8 436L665.8 436L683.4 436L683.4 436L701 436L701 436L718.6 436L718.6 456L736.2 456L736.2 436L753.8 436L753.8 436L771.4 436L771.4 436L789 436L789 436L806.6 436"/>
+<path class="wire" d="M818.6 446L848.6 446"/>
+<path class="tip" d="M854.6 446L847.6 450L847.6 442Z"/>
+<text class="code big end lit41" x="936" y="451">0x7D</text>
+<text class="code big lit42" x="24" y="487">0x50</text>
+<path class="wire" d="M70 482L100 482"/>
+<path class="tip" d="M106 482L99 486L99 478Z"/>
+<path class="chip pale43" d="M118 472L137.8 472L137.8 472L155.4 472L155.4 492L173 492L173 492L190.6 492L190.6 492L208.2 492L208.2 492L225.8 492L225.8 492L243.4 492L243.4 492L261 492L261 492L278.6 492L278.6 492L296.2 492L296.2 492L313.8 492L313.8 492L331.4 492L331.4 492L349 492L349 492L366.6 492L366.6 492L384.2 492L384.2 472L401.8 472L401.8 492L419.4 492L419.4 472L437 472L437 492L454.6 492L454.6 472L472.2 472L472.2 492L489.8 492L489.8 472L507.4 472L507.4 492L525 492L525 472L542.6 472L542.6 492L560.2 492L560.2 472L577.8 472L577.8 492L595.4 492L595.4 492L613 492L613 492L630.6 492L630.6 492L648.2 492L648.2 492L665.8 492L665.8 472L683.4 472L683.4 492L701 492L701 472L718.6 472L718.6 492L736.2 492L736.2 472L753.8 472L753.8 472L771.4 472L771.4 472L789 472L789 472L806.6 472"/>
+<path class="chip line44" d="M118 472L137.8 472L137.8 472L155.4 472L155.4 492L173 492L173 492L190.6 492L190.6 492L208.2 492L208.2 492L225.8 492L225.8 492L243.4 492L243.4 492L261 492L261 492L278.6 492L278.6 492L296.2 492L296.2 492L313.8 492L313.8 492L331.4 492L331.4 492L349 492L349 492L366.6 492L366.6 492L384.2 492L384.2 472L401.8 472L401.8 492L419.4 492L419.4 472L437 472L437 492L454.6 492L454.6 472L472.2 472L472.2 492L489.8 492L489.8 472L507.4 472L507.4 492L525 492L525 472L542.6 472L542.6 492L560.2 492L560.2 472L577.8 472L577.8 492L595.4 492L595.4 492L613 492L613 492L630.6 492L630.6 492L648.2 492L648.2 492L665.8 492L665.8 472L683.4 472L683.4 492L701 492L701 472L718.6 472L718.6 492L736.2 492L736.2 472L753.8 472L753.8 472L771.4 472L771.4 472L789 472L789 472L806.6 472"/>
+<path class="wire" d="M818.6 482L848.6 482"/>
+<path class="tip" d="M854.6 482L847.6 486L847.6 478Z"/>
+<text class="code big end lit45" x="936" y="487">0x50</text>
+</svg>

@@ -1,0 +1,5 @@
+# 1-Wire controller: reset pulse and presence detect (bit a, zero if a device pulls the line low)
+# cell 15 us: 480 us low, 480 us high; a device answers 15 to 60 us after the release and holds the line low for 60 to 240 us, so it is read between 60 and 75 us (DS18B20 data sheet)
+cell 375
+pull  2 dq        --________________________________----------------------------------
+in    2 presence  -----------------------------------???a???????????????--------------

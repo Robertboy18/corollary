@@ -1,0 +1,3 @@
+# Manchester, a one is low then high; one start bit
+cell 4
+out 1 line  -__-AaBbCcDdEeFfGgHh----

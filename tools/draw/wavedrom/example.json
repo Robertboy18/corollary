@@ -1,0 +1,5 @@
+{ signal: [
+  { name: 'cs_n', wave: '10.......1' },
+  { name: 'sck',  wave: '0n.......0' },
+  { name: 'mosi', wave: '0========0', data: '7 6 5 4 3 2 1 0' },
+]}

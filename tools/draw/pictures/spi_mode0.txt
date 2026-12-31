@@ -1,0 +1,6 @@
+# SPI controller, mode 0, one byte out and one byte in, most significant bit first
+cell 2
+out 4 cs    ---__________________---
+out 7 sck   _____-_-_-_-_-_-_-_-____
+out 5 mosi  ????hhggffeeddccbbaa????
+in  6 miso  ????ppoonnmmllkkjjii????

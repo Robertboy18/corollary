@@ -1,0 +1,4 @@
+# LFAST (HSCT, Zipwire) frame with an 8-bit payload, TXP: sync 0xA84B, header (size 000, channel type n to k, clear to send j), payload (i to b), sleep bit (a), all MSB first; the line idles low
+# low speed mode, 5 Mbit/s: 5 clocks a bit (Infineon TC27x manual, chapter HSCT)
+cell 5
+out   1 txp  ___-_-_-____-__-_--___nmlkjihgfedcba___

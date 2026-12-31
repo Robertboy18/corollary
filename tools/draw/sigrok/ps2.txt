@@ -1,0 +1,5 @@
+# PS/2 keyboard sends one scan code: start bit 0, eight bits a..h, odd parity i, stop bit 1. The computer reads at the falling edge of the clock.
+# IBM PS/2: clock 10 to 16.7 kHz, low and high 30 to 50 us each, data change 5 to 25 us before the clock falls. Here 40 + 40 us and 20 us, cell 20 us.
+cell 500
+pull  0 clk  -----__--__--__--__--__--__--__--__--__--__--__-----
+pull  1 data ----____aaaabbbbccccddddeeeeffffgggghhhhiiii--------

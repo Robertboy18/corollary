@@ -1,0 +1,1 @@
+{"cycles":2020,"env":{"schedule":[[0,0]],"type":"stimulus"},"host":[{"addr":96,"cycle":400,"op":"write","val":57383},{"addr":36,"cycle":740,"op":"read"}],"name":"regression_alias_imem"}

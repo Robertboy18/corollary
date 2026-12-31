@@ -1,0 +1,4 @@
+# SDQ host: break and one byte, LSB first, on the open-drain wire
+# cell 1 us: break 14 us low, bit 10 us, low 2 us for a one and 7 us for a zero (as Apple uses SDQ; sigrok: 98425 bit/s, a one is low for less than 5.1 us, a break for more than 12.2 us)
+cell 25
+pull  2 sdq  -----______________-----__aaaaa---__bbbbb---__ccccc---__ddddd---__eeeee---__fffff---__ggggg---__hhhhh-------------

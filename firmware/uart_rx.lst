@@ -1,0 +1,10 @@
+; uart_rx
+00 2020  start:      wait 0 pin 0
+01 ea27              set x, 7 [10]
+02 4001  bitloop:    in pins, 1
+03 0642              jmp x-- bitloop [6]
+04 00c8              jmp pin good_stop
+05 c014              irq 4 rel
+06 20a0              wait 1 pin 0
+07 0000              jmp start
+08 8020  good_stop:  push

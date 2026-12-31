@@ -1,0 +1,6 @@
+; usb_tx
+00 c700  eop:        irq 0 side 0 [7]
+01 73a2  j:          out pc, 2 side 2 [3]
+02 f380  release:    set pindirs, 0 side 2 [3]
+03 6ba2  k:          out pc, 2 side 1 [3]
+04 f083  start:      set pindirs, 3 side 2

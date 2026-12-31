@@ -1,0 +1,4 @@
+# tx_5n1: picture 1 of test/test_uart.ml in janestreet/hardcaml_hobby_boards_kernel (MIT License, see THIRD_PARTY_NOTICES.md), without its reset clock
+# the levels as they are printed, four clocks for each clock of the test
+cell 4
+out 1 txd -__--_---

@@ -1,0 +1,7 @@
+# TLC5620 DAC: channel k j, range i, value h..a, most significant first, taken at the falling edge of CLK; then LOAD low to store and LDAC low to update the outputs.
+# Datasheet: CLK at most 1 MHz, here 893 kHz; data valid 50 ns before and after the edge, LOAD and LDAC low at least 250 ns. Cell 280 ns.
+cell 7
+out   0 clk  __--__--__--__--__--__--__--__--__--__--__--_________
+out   1 data ???kk??jj??ii??hh??gg??ff??ee??dd??cc??bb??aa????????
+out   2 load ----------------------------------------------__-----
+out   3 ldac -------------------------------------------------__--

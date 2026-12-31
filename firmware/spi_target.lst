@@ -1,0 +1,21 @@
+; spi_target
+00 2004  idle:       wait 0 gpio 4
+01 e081              set pindirs, 1
+02 8080  word:       pull noblock
+03 2022              wait 0 pin 2
+04 6001              out pins, 1
+05 00cb  gap:        jmp pin first
+06 a0d0              mov isr, ::pins
+07 407f              in null, 31
+08 a046              mov y, isr
+09 0065              jmp !y gap
+10 e080  release:    set pindirs, 0
+11 4001  first:      in pins, 1
+12 e046              set y, 6
+13 2022  bit:        wait 0 pin 2
+14 6001              out pins, 1
+15 20a2              wait 1 pin 2
+16 4001              in pins, 1
+17 008d              jmp y-- bit
+18 8000              push noblock
+19 0002              jmp word

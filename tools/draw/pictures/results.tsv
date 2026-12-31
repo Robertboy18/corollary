@@ -1,0 +1,18 @@
+picture	family	verdict	words	runs	covers	seconds	reason	frames
+any_waveform		pass	9	33	2^32	11		
+dshot600		pass	6	17	2^16	38		word 661/661
+hc595		pass	8	9	2^8	20		word 45/45
+i2c_write		pass	11	26	2^25	35		word 361/361
+i2s		pass	12	33	2^32	36		word 281/281
+jtag_dr		pass	22	106	2^105	31		word 121/121
+lcd_nibbles		pass	7	9	2^8	22		word 121/121
+lin_header		pass	13	9	2^8	29		word 313/313
+manchester		pass	10	9	2^8	21		word 97/97
+one_wire		pass	8	9	2^8	80		word 13801/13801
+spi_device		pass	8	9	2^8	22		wires
+spi_mode0		pass	10	34	2^33	23		word 49/49
+ssi_encoder		pass	10	116	2^115	28		word 199/199
+uart_115200		pass	6	9	2^8	20		word 2853/3039
+uart_rx		pass	5	67	2^66	19		wires
+uart_tx		pass	6	9	2^8	18		word 113/113
+ws2812		pass	6	25	2^24	36		word 593/601

@@ -1,0 +1,3 @@
+# 1-Wire: write one byte, least significant bit first, 60 us for each bit and 6 us to recover; 150 clocks are 6 us
+cell 150
+pull 2 dq --_aaaaaaaaa-_bbbbbbbbb-_ccccccccc-_ddddddddd-_eeeeeeeee-_fffffffff-_ggggggggg-_hhhhhhhhh---

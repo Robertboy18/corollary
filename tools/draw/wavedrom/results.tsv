@@ -1,0 +1,61 @@
+number	lines	cells	bits	way	verdict	words	covers	seconds	reason	repository	path	blob
+001	5	14	0	1	pass	1	2^0	28		idanzaguri/ovip	verif/ovip_axi/wavedrom/data_start_ev_before_addr.json5	d297171a6be66d49bac21971319b2c17777c5149
+002					too big				more than 32 bits (51)	alplabai/signex	crates/signex-wavedrom/testdata/upstream/over_under_18.json5	4b9813144a17ed4dbd757bd843fde0a1d998e066
+003	3	10	3	1	pass	10	2^3	27		Mi-V-Ecosystem/SoftConsole-Documentation	SoftConsole-v2021.1/_images/wavedrom-52d9a05e-4e5e-47fd-ad0f-593c6b9503a9.json5	cd8a09790349a206e1c20267dbd9b1bfffa8687f
+004					too big				more than 32 bits (65)	siliconpeasant/soc_agent_skill	wavedrom-gen/skills/wavedrom-gen/examples/qspi-quad-io-read.json5	4d8382805cad20fd26254d73be15b0076cabc8a4
+005	7	20	16	3	pass	29	2^16	32		Little-W/mini_tflm_dsa	docs/rtl_manual/figures/timing/long-npu-gemm-conv-job1-quantization.json5	ff0671d3044e4344340a90e4383efc3b146786ea
+006	5	32	9	2	refused				data lines have to be let go together	joaofbmaia/wiggle	examples/tutorial/6-period-phase.json5	d7d6ae7a19dd2880e880f7369a348d2012e6cd2b
+007	10	16	6	3	refused				two instructions are needed in clock 64	microsoft/cheriot-kudu	doc/integration/wavedrom/data_basic.json5	77d2a9f7d7ece9b0ca597d680aa3aadd3bee0b9c
+008	9	72	12	3	refused				a bit is needed again after others	w1gx/VHDL-CAN-Controller	src/app/can_led/doc/can_led_modes.json5	6bba8b3c9b9825cdef9feee53e68e289643e498f
+009	5	9	27	2	pass	1	2^27	8		stephenry/c	docs/wave.json5	566e04d90fcc2fe24cc84a6f77980b69c7603302
+010	6	10	4	1	pass	22	2^4	15		RetroCoreLabs/NDInsight	Reference-Manuals/ND-06.016.01_NORD-100_Input_Output_System.figures/p128-fig-IV.2.5.wavedrom-pass.json	5146b31521e1c156d417f731e6c64ac2d545892d
+011	8	16	8	3	refused				two instructions are needed in clock 96	rokzitko/PulsePins	docs/wavedrom/streamer/no_strobe_final.json5	713aa3fbb324052958b5959bc618ad1c15c846b0
+012	13	12	7	3	refused				98 instructions are needed, and there is room for 32	hongadz/apb_uart_spi	docs/img/wave/W2_apb_read_stat.json5	d294130e0b01eec1672c9680bd0356c6ca53c636
+013	7	14	2	1	pass	1	2^2	11		robtaylor/apb-formal	docs/spec/waveforms/fig3-5-read-wait.json5	7f9419b41b23e5bb6588126db8382cb864470290
+014					too big				more than 15 lines (19)	coastalwhite/wavedrom-rs	tests/states/undefined.json5	d9930e22590f10ed5ae2498d8f9ce933ea3f37e9
+015	9	48	20	3	refused				more than 32 payload bits go out; the planner cannot do that yet	tenstorrent/tt-oca-harness-aou	DOC/MAS/wavedrom/rx-half-flit-cancel.json5	915ce14c1717191f6c3ee72386a52d7140507d94
+016	4	64	5	3	refused				87 instructions are needed, and there is room for 32	YuanGrid/YuanRDMA	code/github/surf/protocols/saci/saci2/doc/SACIv2Waveforms.json	96c56fce9a92deba34ce506a87b96b6e2032a7bc
+017	5	8	8	2	pass	25	2^8	9		DonsonHH/Digital-Electronics-s-16bit-CPU	Pre6_CPU集成与验证/配套源文件/图源/r3/baseline_waveform.json5	0b7314cf1878f364a92a83707760e6dd2d834795
+018	2	44	2	2	pass	13	2^2	11		ferdinandkeil/thab_weichendekoder	docs/diagrams/dcc_bits.json5	fae006236881b76bccfaa95e939d68bdc678c86f
+019					too big				more than 15 lines (26)	kunichiko/X68k-KeplerX-PCB	doc/x68000-write-bus-cycle.json5	703a2cba391ab0c084730ebddb84219b463951af
+020	9	34	18	3	refused				two instructions are needed in clock 32	timo-braungardt/nSPI_Memory_Controller	documentation/waveforms/SPIController_read_burst_paused.json5	a3689d44ad896f964819a81a25c863dc18591bfd
+021	6	16	5	1	pass	1	2^5	10		ZhouDreams/sram_ctl	waform/manager-wavedrom.json	5cdf374be8971b90710583d1941dc2aae5f66b4f
+022	3	10	3	1	pass	10	2^3	8		wallento/wavedrompy	test/files/tutorial_9.json	6c1aad42a5f76e3f3887f64abde949cc0a382273
+023	8	17	0	3	refused				too many control lines on neighbouring pins	imihajlow/ccpu	doc/waveforms/ps2/send_begin.json	3b5ab52166dc34ae17c6e3f13edc625e6662bef4
+024	15	22	13	3	refused				more than 32 payload bits go out; the planner cannot do that yet	buncram/cram-soc	candidate/docs/_images/wavedrom-124f71d3-449c-4f10-b893-1800c17cda63.json5	507e79a50808a3ed36626349a0b40d9230daf575
+025	4	20	4	1	pass	20	2^4	9		lazaroMB/crest	crates/adapters/formats/tests/fixtures/wave.json5	e815319b0359aa7b907df1aaa6ddc8c960d4a136
+026	5	15	0	1	pass	1	2^0	9		kuanghl/kuanghl.github.io	_posts/json/signal-arcs.json5	0cdfa39d63995168e5238bcec4a4a7a001e46306
+027	10	28	5	3	refused				two instructions are needed in clock 112	nelsonafn/riscv-small	doc/figs/wave/t11-posting-hazards.json5	72f033b7fd7022b004ff017b63aa325d582651a3
+028					too big				more than 15 lines (18)	evansm7/mic-hw	doc/mic_apb.json	b95d955c034c08e2ab404e0c476699753af0303b
+029					too big				more than 32 bits (1,408)	jeff4444/pipelined_rv32_processor	testbench/out.json	d9ce5fa538f11cb3957f475d3f5c9be0e6d5c274
+030	4	20	0	1	pass	1	2^0	9		kzm784/vhdl_training	09_piso_shift_register/RISING_EDGE_DETECTOR.json5	6b127a05d3030d14b8d338c1d602537a2bf8f027
+031	4	20	4	1	pass	20	2^4	10		FelineStateMachine/diagramzip	examples/diagrams/wavedrom.json5	8bac5952e5d0ba3089962226136884f01468cda4
+032					too big				more than 32 bits (45)	William-An/CPU-X	docs/mini-bus-read-write-waveform.json5	e8327d1be722b41a93d26b9ee5e4b9e99a33eced
+033	15	24	17	3	refused				two instructions are needed in clock 112	MameMame777/WaveRenderSVA	tests/pat/comprehensive_test.json	fadb71c5d91fdd086e0660c2ad1fdcc80c4f6c55
+034	11	22	4	3	refused				two instructions are needed in clock 256	arnavsacheti/PeakRDL-BusDecoder	docs/diagrams/src/axi4lite_response_order.json5	571adfacebb9818a514456fda0619a93538834a3
+035	9	18	4	3	pass	26	2^4	10		fischermoseley/manta	doc/assets/write_transaction.json5	3e00bd3f022f93da2312929425ab5b02cadf2173
+036	10	18	7	3	refused				two instructions are needed in clock 208	XuanTongYao/XT_RISC-V_Soc	assets/waveform/inst_remap.json5	f3a5874573f07073df3b228ef808972e25b4f6e5
+037	4	6	4	1	pass	9	2^4	9		TYOCT-13/iverilog-ai-lab	spec/waveforms/simple_alu_basic.json5	f6a27f100867bc6cfc19f6f7c433ba37aaa0e631
+038	4	66	8	3	refused				data lines have to be let go together	vxj9800/bareMetalRP2040	misc/figs/chap2/commonSpiWrite.json5	b9bf144380352bc8b19f66f3f3136ec33870e2f5
+039	2	10	7	2	pass	6	2^7	8		Arvern-Silicon/arvern-silicon.github.io	docs/ips/arv_dtm/img/cjtag_act_forms.json	ba1629d5c525afb5680cd4c92786a7d8530f2336
+040	3	8	1	1	pass	11	2^1	11		ETOH6O3/SNN_accelerator	srcs/modules/submodules_doc/images/aer_inf.json5	ffdc44f5f9abfb14acfe373b56e29d27b6badfa3
+041	3	10	3	1	pass	10	2^3	7		fvmformal/fvm	test/drom2psl/tutorial/step7_head_foot_fixed.json	7ab8f7e52cab8c8f210df14b024849db04fe65f9
+042					too big				more than 15 lines (19)	mystorm-org/BlackIce-II	examples/sram/waveforms.json	fb971b72d2ad39bd5a4365045858428b34a2d855
+043	4	4015	0	3	refused				no answer in 900 s	newdigate/teensy-audio-ad5754-ad7606	wavedrom.json5	cf66ca5344dcb06582a9c83a3aab7fef79912780
+044	9	8	1	1	pass	24	2^1	11		15r31687415/saumitrasj	waveforms/roce-read-handshake.json5	62b217a140d9c952d8c6bb520b0d291ed96737c3
+045					too big				more than 32 bits (41)	raytroop/raytroop.github.io	source/_posts/tx/quarter-rate-mux-4-latches.wavedrom.json	0a06fb39eccf960f268a5be5f0e93967ca7aac05
+046					too big				more than 15 lines (18)	GitterHubberJack/Data-Streaming-Encoder	wavedrom/wavedrom2.json	a73df4b1524b3921d266a4fd01a4810504d8dfac
+047	9	60	11	3	refused				two instructions are needed in clock 896	lcapossio/vtpgZero	docs/wavedrom/tdata_stream.json5	1cc6981add0b0beb3c62c4e85b37bfc876f3cad0
+048	3	10	3	1	pass	10	2^3	8		lodigic/WavePaint	app/test/io/wavedrom_samples/wavedrom08_head_foot.json	2d69c3c98f8715724227ff57a6f8f32139a18d02
+049	6	80	32	3	refused				more than 32 payload bits go out; the planner cannot do that yet	ericrohloff/EE98-LaserStabilization	docs/image/dac_adc.json5	60842037e72b1a3e6662beab0cc69b7366322d5c
+050	6	19	2	3	refused				data lines have to be let go together	imihajlow/ethernet-to-spi	waveforms/encoder.json	f299394fd5c0464c4a2ec2bafee9e5b1468704a8
+051	8	44	5	3	refused				130 instructions are needed, and there is room for 32	tenstorrent/tt-oca-harness	hw/ip/system_timer_octs/doc/assets/octs-load-guard-credit-inside.json5	4112f049e9fd797c1d278a49e68eb40643b07836
+052					too big				more than 32 bits (43)	evansm7/MR-hw	docs/emi_mic_interface.json	95c924ccae6a1c74cb42982953359b4195ddfe2d
+053					too big				more than 32 bits (97)	synogate/gatery	doc/HyperRAM planning 2.json	9db959a027a8434588b4dc651a17190c360bc3f8
+054	8	46	16	3	refused				more than 32 payload bits go out; the planner cannot do that yet	ciniml/fpga_samples	chisel/src/main/scala/sound/timing.json5	9b2c6c89f1a7fa02b00a1d867a238c9eb1aaed80
+055	8	16	19	1	pass	1	2^19	11		unipi-dii-compressedarith/ppu	docs/ppu2_fma.json5	9448ed84a12b68ecea7833f8bbb6bae78c0109f0
+056	6	22	14	2	refused				data lines have to be let go together	lmy666888/snow-mate	hardware/motion-pod/timing/sampling.json5	504f63c923dd84cdfd07902cabe85ffa4ec1e791
+057	7	20	5	3	refused				two instructions are needed in clock 144	ssccsorg/ssccs	poc/visuals/wavedrom/xif_handshake.json5	32840eb25685c8c5b46359766c48ef495e2b787c
+058	5	15	0	1	pass	1	2^0	10		TinyTapeout/tinytapeout-ihp-25a-sources	tt10-hdl/tt_um_branch_pred/wavedrom/test/signal-arcs.json5	7622f5d7878c7b540155e3444373a6bc6368013b
+059	10	43	11	3	refused				49 instructions are needed, and there is room for 32	Johnlon/spam-1	docs/regfile-timing.json5	4972981a3a68a538eb4328e608f5c522c1712f75
+060	5	24	8	1	pass	13	2^8	11		Patrick-Pucp/demogit	docs/spi-eink.json5	26747ac2005392047b7bb7c4c1c280d4e748e8b8

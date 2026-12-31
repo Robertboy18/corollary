@@ -1,0 +1,11 @@
+; edges
+00 0042  count_high: jmp x-- test_high
+01 a02b  high:       mov x, !null
+02 00c0  test_high:  jmp pin count_high
+03 a0c9              mov isr, !x
+04 8000              push noblock
+05 a02b              mov x, !null
+06 00c8  test_low:   jmp pin rose
+07 0046              jmp x-- test_low
+08 a0c1  rose:       mov isr, x
+09 8000  wrap_end:   push noblock

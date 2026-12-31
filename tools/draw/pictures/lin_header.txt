@@ -1,0 +1,3 @@
+# LIN: a break of 13 bits, the sync byte 0x55 and an identifier with its two parity bits from the host
+cell 8
+out  1 lin --_____________-_-_-_-_-_-_abcdefgh----

@@ -1,0 +1,4 @@
+# CAN 2.0A, one fixed message: the CANopen SYNC, identifier 0x080, no data (CRC 0x1c05), with its stuff bits, end of frame and the three bits of intermission.
+# 500 kbit/s, 50 clocks per bit (ISO 11898-1, CiA 301).  This is the TX line of the controller, so the acknowledge slot is recessive.
+cell 50
+out   0 can_tx ---____-_____-_____-_____-_---_____-__-_--------------

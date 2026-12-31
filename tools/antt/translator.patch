@@ -1,0 +1,905 @@
+Changes to antt/mathlib/tools of github.com/anthropics/rattle at commit 3237c149, for Corollary (docs/ANTT.md). tools/antt/run.sh applies them to a copy.
+AnTT is Copyright 2026 Anthropic PBC, licensed under the Apache License 2.0; so are these changes.
+
+diff -ruN a/tools/check.py b/tools/check.py
+--- a/tools/check.py
++++ b/tools/check.py
+@@ -12,7 +12,7 @@
+ With names, only what they need is checked, and each must be proved. With none, all is checked; with --all, all must pass.
+ If Final.grh is among them, grh/src is checked too, and its theorem grh is shown. With --over, its Facts and Riemann are those of grh/over, and of the names only Final.grh is shown.
+ A declaration that was not translated, or that antt refuses, is left out with all that uses it (WORK/left-out.tsv).
+-Nothing stands in for it: no hole, and no axiom but the three in AXIOMS.
++Nothing stands in for it: no hole, and no axiom but the three in AXIOMS and those that WORK/out/given.tsv names.
+ 
+ Environment: JOBS (threads), BATCH_MB (text for one run of antt), STEPS and TASK_MEMORY (limits of one task; over the library, STEPS is for antt-core alone).
+ Exit status: 0 passed; 1 what was asked for wasn't translated, or antt refused it; 2 called wrongly; 3 no verdict: a limit was reached, or a program failed.
+@@ -39,6 +39,8 @@
+ # The module that declares eps
+ CHOICE = "coded.Choice" if OVER else "ml.Base.Choice"
+ AXIOMS = ["Prim.Axiom.ac", "Prim.Axiom.lem", CHOICE + ".eps"]
++# What the translator's TR_GIVEN gives to antt as axioms besides, by our name: WORK/out/given.tsv
++GIVEN = set()
+ EXTENSIONS = ["nat"]
+ # What the kernel must print of eps: its type, and that this type merely has an element by the other two axioms.
+ EPS = f'axiom "{CHOICE}.eps" {{ℓ}} : "{CHOICE}.Eps" {{ℓ}}\n'
+@@ -415,6 +417,8 @@
+                 if not m or not x["name"].startswith(LIB + "."):
+                     continue
+                 for d in x["declaration_reports"]:
++                    if d["status"] == "axiom" and f"{x['name']}.{d['name']}" in GIVEN:
++                        continue
+                     if d["status"] != "admitted":
+                         e = (d["errors"] or [{}])[0]
+                         why = (
+@@ -526,6 +530,10 @@
+     clear(work / "statements")
+     (work / "left-out.tsv").unlink(missing_ok=True)
+     with ProcessPoolExecutor(JOBS) as pool:
++        if (work / "out/given.tsv").exists():
++            rows = (work / "out/given.tsv").read_text("utf-8").splitlines()
++            GIVEN.update(row.split("\t")[1] for row in rows)
++            AXIOMS.extend(sorted(GIVEN))
+         run = Run(work, antt, pool)
+         run.load([] if ALONE else sorted((work / "out/draft").glob("*.jsonl")))
+         if not (run.name or ALONE):
+@@ -550,7 +558,8 @@
+         passed = run.tally(roots, whole)
+         admitted = run.last(run.tree)
+         for m in run.order:
+-            if admitted[f"{LIB}.{m.name}"] < len(m.kept):
++            given = sum(f"{LIB}.{m.name}.{run.name[m.ids[k]]}" in GIVEN for k in m.kept)
++            if admitted[f"{LIB}.{m.name}"] + given < len(m.kept):
+                 fail(3, f"{run.file(m.name)} has fewer declarations than drafts")
+ 
+     shown = {f"{BASE}.Base.Choice.eps_exists": "eps_exists"}
+@@ -583,6 +592,8 @@
+     print("".join(found))
+     if held:
+         print("By the translator's count, which isn't checked:\n" + held)
++    if GIVEN:
++        print(f"Given to antt as axioms: the {len(GIVEN)} constants in {work}/out/given.tsv")
+     print(
+         f"PASSED: {passed}; each kernel checked {items} items. "
+         f"The axioms and statements, with all that they mention, are in {work}/statements"
+diff -ruN a/tools/translate/base/NAMES.tsv b/tools/translate/base/NAMES.tsv
+--- a/tools/translate/base/NAMES.tsv
++++ b/tools/translate/base/NAMES.tsv
+@@ -89,6 +89,9 @@
+ Nat.ble	generic	native	Nat-ble_native	ml.Base.NatLaws	(a) (b)	E	shut
+ Nat.div	generic	main	Nat-div	ml.Base.Nat	(x) (y)	E	abbrev
+ Nat.modCore	generic	main	Nat-mod_core	ml.Base.Nat	(x) (y)	E	abbrev
++Nat.land	generic	main	Nat-land	ml.Base.Nat	(m) (n)	E	abbrev
++Nat.lor	generic	main	Nat-lor	ml.Base.Nat	(m) (n)	E	abbrev
++Nat.xor	generic	main	Nat-xor	ml.Base.Nat	(m) (n)	E	abbrev
+ Nat.shiftLeft	generic	main	Nat-shift_left	ml.Base.Nat	(n) (m)	E	abbrev
+ Nat.shiftLeft	generic	native	Nat-shift_left_native	ml.Base.NatLaws	(n) (m)	E	shut
+ Nat.shiftRight	generic	main	Nat-shift_right	ml.Base.Nat	(n) (m)	E	abbrev
+@@ -366,3 +369,12 @@
+ TrBase.mod_steps	generic	main	mod_steps	ml.Base.NatLaws	(x) (y)	N	shut
+ TrBase.mod_below	generic	main	mod_below	ml.Base.NatLaws	(x) (y) (h)	N	shut
+ TrBase.drop_proof	generic	main	drop_proof	ml.Base.NatLaws	{α} (M) (e) (t) (b) (h)	N	shut
++TrBase.land_zero_left	generic	main	land_zero_left	ml.Base.NatLaws	(y)	N	shut
++TrBase.land_zero_right	generic	main	land_zero_right	ml.Base.NatLaws	(x)	N	shut
++TrBase.land_step	generic	main	land_step	ml.Base.NatLaws	(x) (y)	N	shut
++TrBase.lor_zero_left	generic	main	lor_zero_left	ml.Base.NatLaws	(y)	N	shut
++TrBase.lor_zero_right	generic	main	lor_zero_right	ml.Base.NatLaws	(x)	N	shut
++TrBase.lor_step	generic	main	lor_step	ml.Base.NatLaws	(x) (y)	N	shut
++TrBase.xor_zero_left	generic	main	xor_zero_left	ml.Base.NatLaws	(y)	N	shut
++TrBase.xor_zero_right	generic	main	xor_zero_right	ml.Base.NatLaws	(x)	N	shut
++TrBase.xor_step	generic	main	xor_step	ml.Base.NatLaws	(x) (y)	N	shut
+diff -ruN a/tools/translate/base/TrOv.lean b/tools/translate/base/TrOv.lean
+--- a/tools/translate/base/TrOv.lean
++++ b/tools/translate/base/TrOv.lean
+@@ -100,3 +100,130 @@
+ abbrev TrOv.UInt16.size : Nat := 2 ^ 16
+ abbrev TrOv.UInt32.size : Nat := 2 ^ 32
+ abbrev TrOv.UInt64.size : Nat := 2 ^ 64
++
++-- In the base, `Nat.land`, `Nat.lor` and `Nat.xor` are antt's native operations too. Lean's equation for
++-- each follows from its values at zero and one step on the lowest digits, and the lemmas that unfold
++-- the bodies use the equation.
++axiom TrBase.land_zero_left (y : Nat) : Nat.land 0 y = 0
++axiom TrBase.land_zero_right (x : Nat) : Nat.land x 0 = 0
++axiom TrBase.land_step (x y : Nat) : Nat.land x y =
++  Nat.add (Nat.mul 2 (Nat.land (Nat.div x 2) (Nat.div y 2))) (Nat.mul (Nat.modCore x 2) (Nat.modCore y 2))
++axiom TrBase.lor_zero_left (y : Nat) : Nat.lor 0 y = y
++axiom TrBase.lor_zero_right (x : Nat) : Nat.lor x 0 = x
++axiom TrBase.lor_step (x y : Nat) : Nat.lor x y =
++  Nat.add (Nat.mul 2 (Nat.lor (Nat.div x 2) (Nat.div y 2)))
++    (Nat.sub (Nat.add (Nat.modCore x 2) (Nat.modCore y 2)) (Nat.mul (Nat.modCore x 2) (Nat.modCore y 2)))
++axiom TrBase.xor_zero_left (y : Nat) : Nat.xor 0 y = y
++axiom TrBase.xor_zero_right (x : Nat) : Nat.xor x 0 = x
++axiom TrBase.xor_step (x y : Nat) : Nat.xor x y =
++  Nat.add (Nat.mul 2 (Nat.xor (Nat.div x 2) (Nat.div y 2)))
++    (Nat.modCore (Nat.add (Nat.modCore x 2) (Nat.modCore y 2)) 2)
++
++/-- `Nat.bitwise f` is the only function with these equations. -/
++theorem TrNat.bitwise_unique (f : Bool → Bool → Bool) (g b : Nat → Nat → Nat)
++    (h0 : ∀ y, g 0 y = if f false true = true then y else 0)
++    (h1 : ∀ x, g x 0 = if f true false = true then x else 0)
++    (hs : ∀ x y, g x y = Nat.add (Nat.mul 2 (g (Nat.div x 2) (Nat.div y 2))) (b (Nat.modCore x 2) (Nat.modCore y 2)))
++    (h00 : b 0 0 = if f false false = true then 1 else 0) (h01 : b 0 1 = if f false true = true then 1 else 0)
++    (h10 : b 1 0 = if f true false = true then 1 else 0) (h11 : b 1 1 = if f true true = true then 1 else 0) :
++    g = Nat.bitwise f := by
++  funext x y
++  induction x using Nat.strongRecOn generalizing y with
++  | ind x ih =>
++    rw [Nat.bitwise.eq_1]
++    by_cases hx : x = 0
++    · rw [ite_eq_left hx, hx, h0]
++    · rw [ite_eq_right hx]
++      by_cases hy : y = 0
++      · rw [ite_eq_left hy, hy, h1]
++      · rw [ite_eq_right hy, hs, Nat.modCore_eq_mod, Nat.modCore_eq_mod]
++        have hr := ih (x / 2) (Nat.div_lt_self (Nat.pos_of_ne_zero hx) (Nat.le_refl 2)) (y / 2)
++        show 2 * g (x / 2) (y / 2) + b (x % 2) (y % 2) =
++          if f (decide (x % 2 = 1)) (decide (y % 2 = 1)) = true then
++            Nat.bitwise f (x / 2) (y / 2) + Nat.bitwise f (x / 2) (y / 2) + 1
++          else Nat.bitwise f (x / 2) (y / 2) + Nat.bitwise f (x / 2) (y / 2)
++        rw [← hr, Nat.two_mul]
++        have fin : ∀ (r : Nat) (c : Bool) (t : Nat), (t = if c = true then 1 else 0) →
++            r + r + t = if c = true then r + r + 1 else r + r := by
++          intro r c t ht; cases c <;> (rw [ht]; rfl)
++        cases Nat.mod_two_eq_zero_or_one x with
++        | inl p => cases Nat.mod_two_eq_zero_or_one y with
++          | inl q => rw [p, q]; exact fin _ _ _ h00
++          | inr q => rw [p, q]; exact fin _ _ _ h01
++        | inr p => cases Nat.mod_two_eq_zero_or_one y with
++          | inl q => rw [p, q]; exact fin _ _ _ h10
++          | inr q => rw [p, q]; exact fin _ _ _ h11
++
++theorem TrOv.Nat.land.eq_1 : Nat.land = Nat.bitwise and :=
++  TrNat.bitwise_unique and Nat.land (fun p q => Nat.mul p q) TrBase.land_zero_left TrBase.land_zero_right TrBase.land_step rfl rfl rfl rfl
++theorem TrOv.Nat.lor.eq_1 : Nat.lor = Nat.bitwise or :=
++  TrNat.bitwise_unique or Nat.lor (fun p q => Nat.sub (Nat.add p q) (Nat.mul p q)) TrBase.lor_zero_left TrBase.lor_zero_right TrBase.lor_step rfl rfl rfl rfl
++theorem TrOv.Nat.xor.eq_1 : Nat.xor = Nat.bitwise bne :=
++  TrNat.bitwise_unique bne Nat.xor (fun p q => Nat.modCore (Nat.add p q) 2) TrBase.xor_zero_left TrBase.xor_zero_right TrBase.xor_step
++    (Nat.modCore_eq_mod 0 2) (Nat.modCore_eq_mod 1 2) (Nat.modCore_eq_mod 1 2) (Nat.modCore_eq_mod 2 2)
++
++theorem TrOv.Nat.zero_and : type_of% @Nat.zero_and := TrBase.land_zero_left
++theorem TrOv.Nat.and_zero : type_of% @Nat.and_zero := TrBase.land_zero_right
++theorem TrOv.Nat.zero_or : type_of% @Nat.zero_or := TrBase.lor_zero_left
++theorem TrOv.Nat.or_zero : type_of% @Nat.or_zero := TrBase.lor_zero_right
++theorem TrOv.Nat.one_and_eq_mod_two : type_of% @Nat.one_and_eq_mod_two := fun n => by
++  show Nat.land 1 n = n % 2
++  rw [TrBase.land_step, Nat.modCore_eq_mod n 2, show Nat.div 1 2 = 0 from rfl, TrBase.land_zero_left,
++    show Nat.modCore 1 2 = 1 from Nat.modCore_eq_mod 1 2]
++  exact (Nat.zero_add _).trans (Nat.one_mul _)
++theorem TrOv.Nat.and_one_is_mod : type_of% @Nat.and_one_is_mod := fun n => by
++  show Nat.land n 1 = n % 2
++  rw [TrBase.land_step, Nat.modCore_eq_mod n 2, show Nat.div 1 2 = 0 from rfl, TrBase.land_zero_right,
++    show Nat.modCore 1 2 = 1 from Nat.modCore_eq_mod 1 2]
++  exact (Nat.zero_add _).trans (Nat.mul_one _)
++theorem TrOv.Nat.testBit_and : type_of% @Nat.testBit_and := fun x y i => by
++  show (Nat.land x y).testBit i = _
++  rw [TrOv.Nat.land.eq_1]; exact Nat.testBit_bitwise rfl x y i
++theorem TrOv.Nat.testBit_or : type_of% @Nat.testBit_or := fun x y i => by
++  show (Nat.lor x y).testBit i = _
++  rw [TrOv.Nat.lor.eq_1]; exact Nat.testBit_bitwise rfl x y i
++theorem TrOv.Nat.testBit_xor : type_of% @Nat.testBit_xor := fun x y i => by
++  show (Nat.xor x y).testBit i = _
++  rw [TrOv.Nat.xor.eq_1]; exact Nat.testBit_bitwise rfl x y i
++theorem TrOv.Nat.and_div_two_pow : type_of% @Nat.and_div_two_pow := fun {a b n} => by
++  show Nat.land a b / 2 ^ n = Nat.land (a / 2 ^ n) (b / 2 ^ n)
++  rw [TrOv.Nat.land.eq_1]; exact Nat.bitwise_div_two_pow rfl
++theorem TrOv.Nat.and_mod_two_pow : type_of% @Nat.and_mod_two_pow := fun {a b n} => by
++  show Nat.land a b % 2 ^ n = Nat.land (a % 2 ^ n) (b % 2 ^ n)
++  rw [TrOv.Nat.land.eq_1]; exact Nat.bitwise_mod_two_pow rfl
++theorem TrOv.Nat.or_div_two_pow : type_of% @Nat.or_div_two_pow := fun {a b n} => by
++  show Nat.lor a b / 2 ^ n = Nat.lor (a / 2 ^ n) (b / 2 ^ n)
++  rw [TrOv.Nat.lor.eq_1]; exact Nat.bitwise_div_two_pow rfl
++theorem TrOv.Nat.or_mod_two_pow : type_of% @Nat.or_mod_two_pow := fun {a b n} => by
++  show Nat.lor a b % 2 ^ n = Nat.lor (a % 2 ^ n) (b % 2 ^ n)
++  rw [TrOv.Nat.lor.eq_1]; exact Nat.bitwise_mod_two_pow rfl
++theorem TrOv.Nat.or_lt_two_pow : type_of% @Nat.or_lt_two_pow := fun {x y n} hx hy => by
++  show Nat.lor x y < 2 ^ n
++  rw [TrOv.Nat.lor.eq_1]; exact Nat.bitwise_lt_two_pow hx hy
++theorem TrOv.Nat.xor_div_two_pow : type_of% @Nat.xor_div_two_pow := fun {a b n} => by
++  show Nat.xor a b / 2 ^ n = Nat.xor (a / 2 ^ n) (b / 2 ^ n)
++  rw [TrOv.Nat.xor.eq_1]; exact Nat.bitwise_div_two_pow rfl
++theorem TrOv.Nat.xor_mod_two_pow : type_of% @Nat.xor_mod_two_pow := fun {a b n} => by
++  show Nat.xor a b % 2 ^ n = Nat.xor (a % 2 ^ n) (b % 2 ^ n)
++  rw [TrOv.Nat.xor.eq_1]; exact Nat.bitwise_mod_two_pow rfl
++theorem TrOv.Nat.xor_lt_two_pow : type_of% @Nat.xor_lt_two_pow := fun {x y n} hx hy => by
++  show Nat.xor x y < 2 ^ n
++  rw [TrOv.Nat.xor.eq_1]; exact Nat.bitwise_lt_two_pow hx hy
++theorem TrOv.Nat.shiftLeft_and_distrib : type_of% @Nat.shiftLeft_and_distrib := fun {i a b} => by
++  show Nat.land a b <<< i = Nat.land (a <<< i) (b <<< i)
++  rw [TrOv.Nat.land.eq_1]; exact Nat.shiftLeft_bitwise_distrib rfl
++theorem TrOv.Nat.shiftLeft_or_distrib : type_of% @Nat.shiftLeft_or_distrib := fun {i a b} => by
++  show Nat.lor a b <<< i = Nat.lor (a <<< i) (b <<< i)
++  rw [TrOv.Nat.lor.eq_1]; exact Nat.shiftLeft_bitwise_distrib rfl
++theorem TrOv.Nat.shiftLeft_xor_distrib : type_of% @Nat.shiftLeft_xor_distrib := fun {i a b} => by
++  show Nat.xor a b <<< i = Nat.xor (a <<< i) (b <<< i)
++  rw [TrOv.Nat.xor.eq_1]; exact Nat.shiftLeft_bitwise_distrib rfl
++theorem TrOv.Nat.shiftRight_and_distrib : type_of% @Nat.shiftRight_and_distrib := fun {i a b} => by
++  show Nat.land a b >>> i = Nat.land (a >>> i) (b >>> i)
++  rw [TrOv.Nat.land.eq_1]; exact Nat.shiftRight_bitwise_distrib rfl
++theorem TrOv.Nat.shiftRight_or_distrib : type_of% @Nat.shiftRight_or_distrib := fun {i a b} => by
++  show Nat.lor a b >>> i = Nat.lor (a >>> i) (b >>> i)
++  rw [TrOv.Nat.lor.eq_1]; exact Nat.shiftRight_bitwise_distrib rfl
++theorem TrOv.Nat.shiftRight_xor_distrib : type_of% @Nat.shiftRight_xor_distrib := fun {i a b} => by
++  show Nat.xor a b >>> i = Nat.xor (a >>> i) (b >>> i)
++  rw [TrOv.Nat.xor.eq_1]; exact Nat.shiftRight_bitwise_distrib rfl
+diff -ruN a/tools/translate/base/src/Base/Codes.antt b/tools/translate/base/src/Base/Codes.antt
+--- a/tools/translate/base/src/Base/Codes.antt
++++ b/tools/translate/base/src/Base/Codes.antt
+@@ -5,7 +5,7 @@
+ -- Ways to carry a code along a map, and the codes of `El p`, ℕ, Bool, Ω, Σ-types and Π-types.
+ -- Then `U`, the universe of coded types, with its own code. The translator writes the code of
+ -- each Lean type from these and from `Inductive`.
+-from Prim.Native.Nat use suc, zero, ℕ
++from Prim.Native.Nat use Ordering, compare, suc, zero, ℕ
+ from ml.Base.Iter use
+     Coded, Coded→path, Coded→set, El⁰, El⁰-coded, Id-prop, V⁰, V⁰-out, by_paths, lift⁰, lift⁰-inj,
+     member, sup⁰
+@@ -68,12 +68,27 @@
+ pub numeral-apart : (m n : ℕ) → Prf (numeral {0} m ≡ numeral {0} n) → ¬ Apart m n
+ numeral-apart m n p a = not_apart n (subst (λ k. Apart k n) (numeral-inj {0} m n (V⁰-out p)) a)
+ 
++-- This computes to `Id.refl` at every numeral, but in as many steps as the number is large.
++abbrev pub count_inj : (m n : ℕ) → Prf (numeral {0} m ≡ numeral {0} n) → Id ℕ m n
++count_inj zero zero p = Id.refl
++count_inj zero (suc n) p = absurd (numeral-apart zero (suc n) p tt)
++count_inj (suc m) zero p = absurd (numeral-apart (suc m) zero p tt)
++count_inj (suc m) (suc n) p =
++    J ℕ m (λ x _. Id ℕ (suc m) (suc x)) Id.refl n (count_inj m n (numeral-pred m n p))
++
++-- This takes no steps. `J` along it is a coercion of the motive, which gives the data in a value of
++-- `Decidable`, say, at once.
++abbrev pub coe_inj : (m n : ℕ) → Prf (numeral {0} m ≡ numeral {0} n) → Id ℕ m n
++coe_inj m n p = coe 0 1 (i. Id ℕ m (numeral-inj {0} m n (V⁰-out p) i)) Id.refl
++
++abbrev pub inj_by : Ordering → (m n : ℕ) → Prf (numeral {0} m ≡ numeral {0} n) → Id ℕ m n
++inj_by Ordering.lt m n p = count_inj m n p
++inj_by Ordering.eq m n p = coe_inj m n p
++inj_by Ordering.gt m n p = coe_inj m n p
++
++-- Counting up to a 32-bit number would take billions of steps, so only numbers under 4096 are counted.
+ abbrev pub ℕ_inj : (m n : ℕ) → Prf (numeral {0} m ≡ numeral {0} n) → Id ℕ m n
+-ℕ_inj zero zero p = Id.refl
+-ℕ_inj zero (suc n) p = absurd (numeral-apart zero (suc n) p tt)
+-ℕ_inj (suc m) zero p = absurd (numeral-apart (suc m) zero p tt)
+-ℕ_inj (suc m) (suc n) p =
+-    J ℕ m (λ x _. Id ℕ (suc m) (suc x)) Id.refl n (ℕ_inj m n (numeral-pred m n p))
++ℕ_inj m n p = inj_by (compare m 4096) m n p
+ 
+ instance abbrev pub ℕ_coded : Coded ℕ
+ ℕ_coded = record { code = numeral; inj = ℕ_inj }
+diff -ruN a/tools/translate/base/src/Base/Nat.antt b/tools/translate/base/src/Base/Nat.antt
+--- a/tools/translate/base/src/Base/Nat.antt
++++ b/tools/translate/base/src/Base/Nat.antt
+@@ -4,7 +4,8 @@
+ 
+ -- Lean's operations on ℕ, by Lean's clauses, so that they compute at variables as they do in Lean.
+ -- At numerals they run in unary; `NatLaws` proves them equal to antt's fast native operations.
+--- `Nat-div` and `Nat-mod_core` are native themselves: they run at numerals and are stuck elsewhere.
++-- `Nat-div`, `Nat-mod_core`, `Nat-land`, `Nat-lor` and `Nat-xor` are native themselves: they run at
++-- numerals and are stuck elsewhere.
+ use Prim.Native.Nat as N
+ from ml.Base.Data use Bool, Nat-rec, false, suc, true, zero, ℕ
+ 
+@@ -44,6 +45,15 @@
+ abbrev pub Nat-mod_core : (x y : ℕ) → ℕ
+ Nat-mod_core x y = N.◌%◌ x y
+ 
++abbrev pub Nat-land : (m n : ℕ) → ℕ
++Nat-land m n = N.bit_and m n
++
++abbrev pub Nat-lor : (m n : ℕ) → ℕ
++Nat-lor m n = N.bit_or m n
++
++abbrev pub Nat-xor : (m n : ℕ) → ℕ
++Nat-xor m n = N.bit_xor m n
++
+ abbrev pub Nat-shift_left : (n m : ℕ) → ℕ
+ Nat-shift_left n zero = n
+ Nat-shift_left n (suc m) = Nat-shift_left (Nat-mul 2 n) m
+diff -ruN a/tools/translate/base/src/Base/NatLaws.antt b/tools/translate/base/src/Base/NatLaws.antt
+--- a/tools/translate/base/src/Base/NatLaws.antt
++++ b/tools/translate/base/src/Base/NatLaws.antt
+@@ -6,7 +6,7 @@
+ -- The translator uses these equations where Lean computes on large numerals.
+ -- Last come the lemmas for which tools/translate/base/TrOv.lean has its `TrBase` axioms.
+ from Prim.Native.Nat use
+-    Ordering, compare, shift_left, shift_left-mul, shift_right, shift_right-div, suc-le-suc,
++    Ordering, bit_and, bit_or, bit_xor, compare, max, min, shift_left, shift_left-mul, shift_right, shift_right-div, suc-le-suc,
+     zero-le, ◌%◌, ◌*◌, ◌+◌, ◌-◌, ◌/◌, ◌<◌, ◌^◌, ◌≤◌
+ use Prim.Native.Nat.add
+ use Prim.Native.Nat.compare
+@@ -15,8 +15,9 @@
+ from ml.Base.Data use Bool, Bool-rec, false, suc, true, zero, ℕ
+ from ml.Base.Explicit use El, Ω
+ from ml.Base.Nat use
+-    Nat-add, Nat-beq, Nat-ble, Nat-div, Nat-mod_core, Nat-mul, Nat-pow, Nat-pred, Nat-shift_left,
+-    Nat-shift_right, Nat-sub
++    Nat-add, Nat-beq, Nat-ble, Nat-div, Nat-land, Nat-lor, Nat-mod_core, Nat-mul, Nat-pow, Nat-pred,
++    Nat-shift_left, Nat-shift_right, Nat-sub, Nat-xor
++use native.Bits as B
+ use native.Nat as L
+ from std.Bool use true≢false
+ from std.Path use ap, refl, sym, ◌∙◌, ◌≡◌
+@@ -184,3 +185,69 @@
+     → Bool-rec {motive = λ _. α} e t b ≡ Bool-rec {motive = λ x. El (M x) → α} (λ _. e) (λ _. t) b h
+ drop_proof M e t false h = refl
+ drop_proof M e t true h = refl
++
++-- The bitwise operations: at zero, and by the lowest digits and the rest. `a % 2` is 0 or 1, so what
++-- holds of 0 and 1 holds of it.
++two : {P : ℕ → ℕ → Type 0} → P 0 0 → P 0 1 → P 1 0 → P 1 1 → (x y : ℕ) → P (x % 2) (y % 2)
++two {P} p00 p01 p10 p11 x y = go (x % 2) (y % 2) (L.mod-lt x (L.zero-lt-suc 1)) (L.mod-lt y (L.zero-lt-suc 1))
++  where
++    go : (a b : ℕ) → a < 2 → b < 2 → P a b
++    go zero zero h k = p00
++    go zero (suc zero) h k = p01
++    go zero (suc (suc b)) h k = absurd omega
++    go (suc zero) zero h k = p10
++    go (suc zero) (suc zero) h k = p11
++    go (suc zero) (suc (suc b)) h k = absurd omega
++    go (suc (suc a)) b h k = absurd omega
++
++-- `z * 2 + v` as Lean's operations write it.
++double : (z v w : ℕ) → v ≡ w → z * 2 + v ≡ Nat-add (Nat-mul 2 z) w
++double z v w e =
++    ap (λ t. z * 2 + t) e
++    ∙ L.add_comm (z * 2) w
++    ∙ ap (λ t. w + t) (sym (Nat-mul_native 2 z))
++    ∙ sym (Nat-add_native (Nat-mul 2 z) w)
++
++pub land_zero_left : (y : ℕ) → Nat-land 0 y ≡ 0
++land_zero_left y = B.zero-bit_and y
++
++pub land_zero_right : (x : ℕ) → Nat-land x 0 ≡ 0
++land_zero_right x = B.bit_and-zero x
++
++pub land_step : (x y : ℕ)
++    → Nat-land x y
++      ≡ Nat-add (Nat-mul 2 (Nat-land (Nat-div x 2) (Nat-div y 2))) (Nat-mul (Nat-mod_core x 2) (Nat-mod_core y 2))
++land_step x y =
++    B.bit_and_step x y
++    ∙ double (bit_and (x / 2) (y / 2)) _ _
++        (two {P = λ a b. min a b ≡ Nat-mul a b} refl refl refl refl x y)
++
++pub lor_zero_left : (y : ℕ) → Nat-lor 0 y ≡ y
++lor_zero_left y = B.zero-bit_or y
++
++pub lor_zero_right : (x : ℕ) → Nat-lor x 0 ≡ x
++lor_zero_right x = B.bit_or-zero x
++
++pub lor_step : (x y : ℕ)
++    → Nat-lor x y
++      ≡ Nat-add (Nat-mul 2 (Nat-lor (Nat-div x 2) (Nat-div y 2)))
++          (Nat-sub (Nat-add (Nat-mod_core x 2) (Nat-mod_core y 2)) (Nat-mul (Nat-mod_core x 2) (Nat-mod_core y 2)))
++lor_step x y =
++    B.bit_or_step x y
++    ∙ double (bit_or (x / 2) (y / 2)) _ _
++        (two {P = λ a b. max a b ≡ Nat-sub (Nat-add a b) (Nat-mul a b)} refl refl refl refl x y)
++
++pub xor_zero_left : (y : ℕ) → Nat-xor 0 y ≡ y
++xor_zero_left y = B.zero-bit_xor y
++
++pub xor_zero_right : (x : ℕ) → Nat-xor x 0 ≡ x
++xor_zero_right x = B.bit_xor-zero x
++
++pub xor_step : (x y : ℕ)
++    → Nat-xor x y
++      ≡ Nat-add (Nat-mul 2 (Nat-xor (Nat-div x 2) (Nat-div y 2)))
++          (Nat-mod_core (Nat-add (Nat-mod_core x 2) (Nat-mod_core y 2)) 2)
++xor_step x y =
++    B.bit_xor_step x y
++    ∙ double (bit_xor (x / 2) (y / 2)) _ _
++        (two {P = λ a b. (a + b) % 2 ≡ Nat-mod_core (Nat-add a b) 2} refl refl refl refl x y)
+diff -ruN a/tools/translate/base/src/Base/Tests.antt b/tools/translate/base/src/Base/Tests.antt
+--- a/tools/translate/base/src/Base/Tests.antt
++++ b/tools/translate/base/src/Base/Tests.antt
+@@ -131,6 +131,26 @@
+       ≡ x
+ k_record p u v P x h = refl
+ 
++-- From 4096 on, a cast along `n = n` is a coercion, and data that don't depend on n come through it at once.
++large_cast : (h : El (Eqᵖ ℕ 4294967295 4294967295))
++    → Eq-ndrec ⦃cα = ℕ_coded⦄ {a = 4294967295} {motive = λ _. Bool} true {b = 4294967295} h ≡ true
++large_cast h = refl
++
++large_pair_cast :
++    (h : El (Eqᵖ (Prod ℕ Bool) (4294967295, true) (4294967295, true)))
++    → Eq-ndrec ⦃cα = Prod-coded ℕ ⦃cα = ℕ_coded⦄ Bool ⦃cβ = Bool-coded⦄⦄ {a = (4294967295, true)}
++        {motive = λ _. ℕ} 7 {b = (4294967295, true)} h
++      ≡ 7
++large_pair_cast h = refl
++
++large_record_cast :
++    (p : ℕ → Ω) (u v : El (p 4294967295))
++    (h : El (Eqᵖ (Sub p) (record { val = 4294967295; law = u }) (record { val = 4294967295; law = v })))
++    → Eq-ndrec ⦃cα = Sub-coded p⦄ {a = record { val = 4294967295; law = u }} {motive = λ _. Bool}
++        true {b = record { val = 4294967295; law = v }} h
++      ≡ true
++large_record_cast p u v h = refl
++
+ data List (α : Type 0) : Type 0 where
+   nil : List α
+   cons : α → List α → List α
+diff -ruN a/tools/translate/lean/Dump.lean b/tools/translate/lean/Dump.lean
+--- a/tools/translate/lean/Dump.lean
++++ b/tools/translate/lean/Dump.lean
+@@ -10,6 +10,8 @@
+   -a MODULE   import it; its constants are roots, except for unsafe and partial ones
+   -p PREFIX   as -m, for each imported module under the prefix
+   -x PART     for -p, leave out the modules outside Mathlib that have a part of this name
++  -s MODULE   import it; a theorem Split.X in it gives another proof of the theorem X: X is written with Split.X as its proof.
++              The two must have the same statement. (An auxiliary theorem X, such as one that decide makes, keeps its proof if they don't)
+   -r NAME     a root
+   -f FILE     roots, one on each line
+   -l FILE     list in FILE the dumped constants of the modules under the -k prefixes
+@@ -152,6 +154,32 @@
+     || [`IO, `EIO, `BaseIO, `ST, `EST, `Task].contains root
+     || root == `Lean && [`Init.Prelude, `Init.Notation, `Init.Tactics, `Init.Meta, `Init.MetaTypes, `Init.Syntax].any (·.isPrefixOf mod)
+ 
++/-- The module of the first constant among x and the names above it. -/
++def home (cs : Consts) : Name → Option Nat
++  | .anonymous => none
++  | x@(.str y _) | x@(.num y _) => match cs[x]? with | some (_, i) => some i | none => home cs y
++
++/-- Where the constants of module k are written, if it has other proofs: Split.X in the module of X, and what isn't named after a constant of the
++library in the last module of those that it uses. -/
++def places (cs : Consts) (k : Nat) (constants : Array ConstantInfo) : Std.HashMap Name Nat := Id.run do
++  let mut place : Std.HashMap Name Nat := {}
++  let mut todo := constants
++  let mut more := true
++  while more do
++    more := false
++    let mut later := #[]
++    for c in todo do
++      let x := c.name.replacePrefix `Split .anonymous
++      let uses := c.type.getUsedConstants ++ ((c.value? (allowOpaque := true)).map (·.getUsedConstants)).getD #[]
++      let i := if x != c.name then home cs x else uses.foldl (init := some 0) fun i u => do
++        let some (_, j) := cs[u]? | i
++        if u == c.name then i else return max (← i) (← if j == k then place[u]? else some j)
++      match i with
++      | some i => place := place.insert c.name i; more := true
++      | none => later := later.push c
++    todo := later
++  return place
++
+ /-- Roots of every dump. -/
+ def always : List Name := [``Nat, ``Nat.add, ``Nat.sub, ``Nat.mul, ``Nat.div, ``Nat.mod, ``Nat.gcd, ``Nat.beq, ``Nat.ble, ``Nat.land, ``Nat.lor, ``Nat.xor, ``Nat.shiftLeft, ``Nat.shiftRight, ``Nat.pow, ``Nat.log2, ``Nat.pred, ``Bool, ``String, ``String.ofList, ``Char, ``Char.ofNat, ``List, ``Quot, ``Quot.mk, ``Quot.lift, ``Quot.ind, ``Quot.sound, ``propext, ``Classical.choice, ``Eq, ``HEq, ``And, ``Or, ``Iff, ``Exists, ``Not, ``True, ``False, ``Nonempty, ``Acc, ``WellFounded, ``Decidable, ``PUnit, ``PProd, ``eagerReduce]
+ 
+@@ -162,13 +190,26 @@
+     | x :: y :: r => (x, y) :: pairs r
+     | _ => []
+   let opt (k : String) := (pairs a).filterMap fun (x, y) => if x == k then some y else none
+-  let env ← importModules (((opt "-i" ++ opt "-m" ++ opt "-a").map fun s => {module := s.toName}).toArray) {} (level := .private)
++  let env ← importModules (((opt "-i" ++ opt "-m" ++ opt "-a" ++ opt "-s").map fun s => {module := s.toName}).toArray) {} (level := .private)
+   let mods := env.header.moduleNames; let data := env.header.moduleData
+   let m := marks env
+   -- Several modules may each have an auxiliary constant of the same name; the first counts.
+   let mut cs : Consts := Std.HashMap.emptyWithCapacity (data.foldl (· + ·.constants.size) 0)
+   for d in data, i in [0:data.size] do
+     for c in d.constants do cs := cs.insertIfNew c.name (c, i)
++  for s in (opt "-s").map String.toName do
++    for d in data, n in mods, k in [0:data.size] do
++      if n == s then
++        let place := places cs k d.constants
++        for c in d.constants do
++          let some i := place[c.name]? | throw <| IO.userError s!"no module for {c.name}"
++          cs := cs.insert c.name (c, i)
++          let x := c.name.replacePrefix `Split .anonymous
++          if let (.thmInfo w, some (.thmInfo v, _), true) := (c, cs[x]?, x != c.name) then
++            if v.type == w.type && v.levelParams == w.levelParams then
++              cs := cs.insert x (.thmInfo { v with value := .const c.name (v.levelParams.map .param) }, i)
++              IO.println s!"{x} has the proof of {c.name}"
++            else unless x.isInternal do throw <| IO.userError s!"{c.name} doesn't state what {x} states"
+   IO.println s!"{mods.size} modules, {cs.size} constants"
+   dOpen out (.const ``PUnit [1]) (.const ``PUnit.unit [1])
+   for n in always do discard <| dNeed n
+diff -ruN a/tools/translate/src/big.rs b/tools/translate/src/big.rs
+--- a/tools/translate/src/big.rs
++++ b/tools/translate/src/big.rs
+@@ -149,6 +149,14 @@
+     pub fn mul(&self, o: &Big) -> Big {
+         if let (Small(a), Small(b)) = (self, o) { Big::wide(*a as u128 * *b as u128) } else { Big::make(product(self.digits(), o.digits())) }
+     }
++    /// The digits of both combined by f, the shorter filled up with zeros.
++    fn zip(&self, o: &Big, f: impl Fn(u64, u64) -> u64) -> Big {
++        let (a, b) = (self.digits(), o.digits());
++        Big::make((0..a.len().max(b.len())).map(|i| f(a.get(i).copied().unwrap_or(0), b.get(i).copied().unwrap_or(0))).collect())
++    }
++    pub fn and(&self, o: &Big) -> Big { self.zip(o, |x, y| x & y) }
++    pub fn or(&self, o: &Big) -> Big { self.zip(o, |x, y| x | y) }
++    pub fn xor(&self, o: &Big) -> Big { self.zip(o, |x, y| x ^ y) }
+     pub fn pred(&self) -> Option<Big> { (!self.is_zero()).then(|| self.sub(&Small(1))) }
+     /// As in Lean, division by 0 gives 0 and leaves the dividend.
+     pub fn divmod(&self, o: &Big) -> (Big, Big) {
+diff -ruN a/tools/translate/src/decl.rs b/tools/translate/src/decl.rs
+--- a/tools/translate/src/decl.rs
++++ b/tools/translate/src/decl.rs
+@@ -255,6 +255,16 @@
+         let slot = |name: String, kind, binders, result, body, abbrev, unfolding| Slot { name, lean: show(c).into(), kind, levels: levels.clone(), binders, result, body, abbrev, unfolding, mutual: 0 };
+         let name = self.name(item, part);
+         done.slots.push(slot(name.clone(), if proof { "thm" } else { "def" }, binders.clone(), result, Body::Hole, false, vec![]));
++        if d.given {
++            // The statement must be verifyBVExpr e c = true, or, for a certificate, String.
++            let ty = self.cx.const_type(c, ls);
++            let (_, ys) = self.cx.spine(ty);
++            let of = |cx: &Cx, e: E, s: &str| cx.head_const(e).is_some_and(|c| show(c) == s);
++            let says = of(&self.cx, ty, "Eq") && ys.len() == 3 && of(&self.cx, ys[1], "Std.Tactic.BVDecide.Reflect.verifyBVExpr") && of(&self.cx, ys[2], "Bool.true");
++            if !(says || of(&self.cx, ty, "String") && ys.is_empty()) { fail!("axiom", "{}", show(c)) }
++            done.slots[0].kind = "axiom";
++            return
++        }
+         if sig.res == Res::Pred && sig.form {
+             let f = self.own_global(item, "code");
+             let f = self.at_vars(f, &binders);
+diff -ruN a/tools/translate/src/env.rs b/tools/translate/src/env.rs
+--- a/tools/translate/src/env.rs
++++ b/tools/translate/src/env.rs
+@@ -62,6 +62,8 @@
+     pub proj: Option<ProjFn>,
+     /// First and last line of the command, if Lean records one.
+     pub range: Option<(u32, u32)>,
++    /// Given to antt as an axiom (Env::give).
++    pub given: bool,
+ }
+ impl Decl {
+     /// A definition that unfolds everywhere because of how Lean marks it.
+@@ -137,15 +139,29 @@
+         let mut env = Env::read(path);
+         let overrides: Vec<Env> = std::env::var("TR_OV").unwrap_or_default().split(':').filter(|p| !p.is_empty()).map(Env::read).collect();
+         if !overrides.is_empty() { env.add_overrides(&overrides) }
++        if std::env::var("TR_GIVEN").is_ok_and(|s| s == "bv_decide") { env.give() }
+         env.declare_twins();
+         env
+     }
++    /// For TR_GIVEN=bv_decide. Each axiom that bv_decide adds says verifyBVExpr e c = true: the compiled checker accepted the certificate c for the formula e.
++    /// Lean's logic can't compute that, since the parser of certificates is partial. antt gets these as axioms, with c as a constant that has a type and no value.
++    fn give(&mut self) {
++        let (Some(&verify), Some(&string)) = (self.ids.get("Std.Tactic.BVDecide.Reflect.verifyBVExpr"), self.ids.get("String")) else { return };
++        let axioms: Vec<(Name, Vec<Name>)> = self.decls.iter().flatten().filter(|d| matches!(d.kind, Kind::Axiom)).map(|d| (d.name, self.constants(d.ty))).filter(|x| x.1.contains(&verify)).collect();
++        for (a, uses) in axioms {
++            for c in uses {
++                let d = self.decls[c as usize].as_ref().unwrap();
++                if matches!(d.kind, Kind::Def(..)) && self.constants(d.ty) == [string] { let d = self.decls[c as usize].as_mut().unwrap(); (d.kind, d.given) = (Kind::Axiom, true) }
++            }
++            self.decls[a as usize].as_mut().unwrap().given = true
++        }
++    }
+     /// Sets reach, and declares the twin c.nat and c.nat_eq : c = c.nat for the definitions c that have it and aren't unfolded in place.
+     /// The terms stored here only tell which constants these use. Cx::const_type and Cx::value make the real ones.
+     fn declare_twins(&mut self) {
+         let ops: Set<Name> = crate::twin::OPS.iter().filter_map(|s| self.ids.get(*s).copied()).collect();
+-        // The base replaces the bodies of these two, so what Lean's bodies use doesn't count.
+-        let replaced: Set<Name> = ["Nat.div", "Nat.modCore"].iter().filter_map(|s| self.ids.get(*s).copied()).collect();
++        // The base replaces the bodies of these, so what Lean's bodies use doesn't count.
++        let replaced: Set<Name> = ["Nat.div", "Nat.modCore", "Nat.land", "Nat.lor", "Nat.xor"].iter().filter_map(|s| self.ids.get(*s).copied()).collect();
+         let (Some(&eq), Some(&refl)) = (self.ids.get("Eq"), self.ids.get("Eq.refl")) else { return };
+         let mut reach = vec![false; self.names.len()];
+         for m in 0..self.modules.len() {
+@@ -164,8 +180,8 @@
+                     poly |= split(s[a]).0 == SORT && split(s[split(s[a]).1 as usize]).0 != LZERO;
+                     i = s[i][1] as usize
+                 }
+-                // A definition over types or levels gets no twin. It is unfolded in place if it is open, and else left as it is.
+-                if poly { reach[c as usize] = d.open_by_mark(); continue }
++                // A definition over types or levels gets no twin. It is unfolded in place.
++                if poly { reach[c as usize] = true; continue }
+                 reach[c as usize] = true;
+                 while split(s[i]).0 == APP { i = split(s[i]).1 as usize }
+                 let decides = split(s[i]).0 == CONST && self.names[split(s[i]).1 as usize].starts_with("Decidable");
+@@ -193,7 +209,7 @@
+                 };
+                 let (ety, ev) = (raw(eq, &[c, t]), raw(refl, &[c]));
+                 let blank = |name, ty, kind, red| Decl { name, module, levels: vec![], ty, kind, red, instance: false, class: false,
+-                    matcher: false, aux_rec: false, no_confusion: false, proj: None, range: None };
++                    matcher: false, aux_rec: false, no_confusion: false, proj: None, range: None, given: false };
+                 self.decls[t as usize] = Some(blank(t, ty, Kind::Def(v, if hint == Hint::Abbrev { Hint::Regular(1) } else { hint }), red));
+                 self.decls[e as usize] = Some(blank(e, ety, Kind::Thm(ev), Red::Semireducible));
+                 self.twin.insert(c, (t, e)); self.twinned.insert(t, c); self.twinned.insert(e, c);
+@@ -390,6 +406,8 @@
+             env.modules.push(Module { name, decls: vec![] });
+         }
+         env.decls.resize_with(count, || None);
++        // the definitions that count as irreducible although Lean's attribute is only local (comma-separated Lean names in TR_SHUT)
++        let shut: Vec<String> = std::env::var("TR_SHUT").map(|s| s.split(',').map(String::from).collect()).unwrap_or_default();
+         loop {
+             let name = r.w();
+             if name == 0 { break }
+@@ -415,9 +433,10 @@
+                 }),
+             };
+             let red = [Red::Reducible, Red::InstanceReducible, Red::ImplicitReducible, Red::Semireducible, Red::Irreducible][(f & 15) as usize];
++            let red = if shut.iter().any(|s| s.as_str() == &*env.names[name as usize]) { Red::Irreducible } else { red };
+             env.decls[name as usize] = Some(Decl {
+                 name, module, levels, ty, kind, red, instance: on(4), class: on(5), matcher: on(6), aux_rec: on(7), no_confusion: on(8),
+-                proj, range,
++                proj, range, given: false,
+             });
+         }
+         for c in Words(flat(&cells[at(2)..at(3)])).list() {
+diff -ruN a/tools/translate/src/kernel.rs b/tools/translate/src/kernel.rs
+--- a/tools/translate/src/kernel.rs
++++ b/tools/translate/src/kernel.rs
+@@ -219,7 +219,7 @@
+     // The base defines these by clauses.
+     Add, Sub, Mul, Pow, Shl, Shr, Beq, Ble,
+     // These are native in antt: they compute on numerals and are stuck elsewhere. The N forms are the twins (twin.rs) of the ones above.
+-    Div, AddN, SubN, MulN, PowN, ShlN, ShrN, BeqN, BleN, ModCore,
++    Div, AddN, SubN, MulN, PowN, ShlN, ShrN, BeqN, BleN, Land, Lor, Xor, ModCore,
+     // antt runs Lean's body.
+     Mod,
+ }
+@@ -278,7 +278,7 @@
+         r
+     }).collect();
+     for (s, op) in [("add", Op::Add), ("sub", Op::Sub), ("mul", Op::Mul), ("div", Op::Div), ("mod", Op::Mod), ("modCore", Op::ModCore), ("beq", Op::Beq), ("ble", Op::Ble),
+-        ("shiftLeft", Op::Shl), ("shiftRight", Op::Shr), ("pow", Op::Pow)] {
++        ("shiftLeft", Op::Shl), ("shiftRight", Op::Shr), ("pow", Op::Pow), ("land", Op::Land), ("lor", Op::Lor), ("xor", Op::Xor)] {
+         if let Some(c) = find(&format!("Nat.{s}")) { ci[c as usize].op = op; ci[c as usize].marked |= op != Op::Mod }
+     }
+     for (s, op) in crate::twin::OPS.iter().zip([Op::AddN, Op::SubN, Op::MulN, Op::PowN, Op::ShlN, Op::ShrN, Op::BeqN, Op::BleN]) {
+@@ -388,6 +388,17 @@
+     #[inline] pub(crate) fn squash(&mut self, mark: usize) -> T { let t = self.take(mark); self.push(t); t }
+     /// The trace of one unfolding of a Const node.
+     fn unfold_trace(&mut self, c: E) -> T { let Const(d, _) = self.n(c) else { unreachable!() }; self.k.sets.unfold(c, is_open(d)) }
++    /// Pushes the unfolding of every definition that e leads to by way of the definitions' values.
++    pub fn push_reach(&mut self, e: E) {
++        let (mut todo, mut seen, mut names) = (vec![e], Set::default(), Set::default());
++        while let Some(e) = todo.pop() {
++            if !seen.insert(e) { continue }
++            match self.n(e) {
++                Const(c, _) => if ci(c).kind == CK::Def && !ci(c).op.by_clauses() && names.insert(c) { let (v, t) = self.value(e); self.push(t); todo.push(v) },
++                n => { n.map(|x, _| { todo.push(x); x }); }
++            }
++        }
++    }
+     fn hard(&mut self, h: Hard) { let t = self.k.sets.atom(h as u32); self.push(t) }
+     fn unbearable(&mut self) { let t = self.k.sets.atom(UNBEARABLE); self.push(t) }
+     #[inline] pub fn is_hard(&self, t: T) -> bool { self.hard_kinds(t) != 0 }
+@@ -1182,6 +1193,9 @@
+             Op::Sub | Op::SubN => x.sub(&y),
+             Op::Mul | Op::MulN => x.mul(&y),
+             Op::Div => x.divmod(&y).0,
++            Op::Land => x.and(&y),
++            Op::Lor => x.or(&y),
++            Op::Xor => x.xor(&y),
+             Op::Mod | Op::ModCore => x.divmod(&y).1,
+             Op::Shl | Op::ShlN => x.shl(y.small().unwrap() as usize),
+             Op::Shr | Op::ShrN => y.small().map_or(Big::of(0), |n| x.shr(n as usize)),
+diff -ruN a/tools/translate/src/out.rs b/tools/translate/src/out.rs
+--- a/tools/translate/src/out.rs
++++ b/tools/translate/src/out.rs
+@@ -323,7 +323,7 @@
+     pub name: String,
+     /// The Lean name, or "" for a lemma that the translator cut out of a proof.
+     pub lean: String,
+-    /// "thm", "aux" (such a lemma), "def", "opaque" (Lean's opaque constant) or "data".
++    /// "thm", "aux" (such a lemma), "def", "opaque" (Lean's opaque constant), "axiom" or "data".
+     pub kind: &'static str,
+     pub levels: Vec<String>, pub binders: Vec<Binder>, pub result: A, pub body: Body,
+     pub abbrev: bool,
+diff -ruN a/tools/translate/src/paths.rs b/tools/translate/src/paths.rs
+--- a/tools/translate/src/paths.rs
++++ b/tools/translate/src/paths.rs
+@@ -46,15 +46,46 @@
+     let ev = tr.at_variables(from, to);
+     (ev != Ev::Refl).then(|| tr.carry(term, from, to, ev))
+ }
++/// Evaluations that are left to antt. With TR_DEFER=N, closed terms t and s that Lean finds equal by computing are not computed again over twins here,
++/// and not computed at all if N steps don't settle whether they are equal: the path goes from each to its image over all twins by congruence,
++/// and antt alone computes the images. If these differ or get stuck, antt refuses the path.
++/// A short computation goes the usual way, and so does one that needs more than arithmetic on large numbers.
++fn deferred(tr: &mut Tr, t: E, s: E) -> Option<Ev> {
++    static STEPS: std::sync::OnceLock<u64> = std::sync::OnceLock::new();
++    let limit = *STEPS.get_or_init(|| std::env::var("TR_DEFER").ok().and_then(|n| n.parse().ok()).unwrap_or(0));
++    if limit == 0 || tr.cx.level(t) != 0 || tr.cx.level(s) != 0 { return None }
++    let (m, from) = (tr.cx.mark(), tr.cx.k.steps);
++    let settled = tr.cx.bounded(limit, |c| c.defeq(t, s));
++    let (k, steps) = (tr.cx.take(m), tr.cx.k.steps - from);
++    if settled.is_some_and(|yes| !yes || steps < limit / 20 || tr.cx.hard_kinds(k) != 1 << Hard::BigNat as u8) { return None }
++    let ev = tr.or_none(50_000_000, |tr| {
++        let [(a, x), (b, y)] = [t, s].map(|e| { let x = tr.cx.twin_all(e); (if tr.cx.twin_image(e, x) { e } else { tr.untwinned(x) }, x) });
++        if !(tr.soft(t, a) && tr.soft(s, b)) { return None }
++        tr.one_type(t, a); tr.one_type(s, b);
++        let (p, q) = (tr.eq(a, x), tr.eq(b, y));
++        let q = tr.sym(q, s, y);
++        for e in [x, y] { tr.cx.push_reach(e) }
++        Some(tr.trans(t, p, x, q, s))
++    });
++    // The lemma stays shut, however few steps it took here (run.rs, DEAR).
++    if ev.is_some() { tr.cx.k.steps += 300_000 }
++    eprintln!("  {}left to antt: {} ({} steps{})", if ev.is_some() { "" } else { "not " }, crate::level::show_item(tr.l.item), steps, if settled.is_some() { "" } else { ", not settled" });
++    ev
++}
+ /// A proof of the equation p in the shape s, if its sides are equal by a hard step.
+ pub fn refl(tr: &mut Tr, p: E, s: Sh) -> Option<A> {
+     let (f, xs) = tr.cx.spine(p);
+     if tr.cx.head_const(f) != Some(tr.known.eq) || xs.len() != 3 || xs[1] == xs[2] || tr.cx.is_prop(xs[0]) { return None }
+-    let m = tr.cx.mark();
+-    let yes = tr.cx.defeq(xs[1], xs[2]);
+-    let t = tr.cx.take(m);
+-    if !yes || !tr.cx.is_hard(t) { return None }
+-    let ev = tr.eq(xs[1], xs[2]);
++    let ev = match deferred(tr, xs[1], xs[2]) {
++        Some(ev) => ev,
++        None => {
++            let m = tr.cx.mark();
++            let yes = tr.cx.defeq(xs[1], xs[2]);
++            let t = tr.cx.take(m);
++            if !yes || !tr.cx.is_hard(t) { return None }
++            tr.eq(xs[1], xs[2])
++        }
++    };
+     tr.has_type(xs[1], xs[0]);
+     let (h, path) = (tr.as_path(ev, xs[1], xs[2]), tr.sh(Shape::Path));
+     Some(if s == EL { tr.to_el(h, path, p) } else { h })
+diff -ruN a/tools/translate/src/print.rs b/tools/translate/src/print.rs
+--- a/tools/translate/src/print.rs
++++ b/tools/translate/src/print.rs
+@@ -775,7 +775,7 @@
+     }
+ }
+ fn marks_of(s: &Slot) -> &'static str {
+-    if s.abbrev { if s.unfolding.is_empty() { "abbrev " } else { "unfoldable abbrev " } } else if matches!(s.kind, "thm" | "aux" | "opaque") { "" } else { "unfoldable " }
++    if s.kind == "axiom" { "axiom " } else if s.abbrev { if s.unfolding.is_empty() { "abbrev " } else { "unfoldable abbrev " } } else if matches!(s.kind, "thm" | "aux" | "opaque") { "" } else { "unfoldable " }
+ }
+ fn lhs_of(s: &Slot) -> String {
+     let mut o = s.name.clone();
+@@ -808,7 +808,7 @@
+     let own = declared(s);
+     match &s.body {
+         Body::Record(_) | Body::Data { .. } => { e.kind = "data"; if own.len() > 1 { e.names = own.clone() } }
+-        Body::Hole => {}
++        Body::Hole => if s.kind == "axiom" { e.kind = "text" }
+         Body::Term(t) => {
+             let thm = matches!(s.kind, "thm" | "aux");
+             if thm { e.kind = "thm"; e.uses = p.take_uses(&own) }
+diff -ruN a/tools/translate/src/run.rs b/tools/translate/src/run.rs
+--- a/tools/translate/src/run.rs
++++ b/tools/translate/src/run.rs
+@@ -156,7 +156,9 @@
+         running.lock().unwrap().insert(i, (start, "term"));
+         clock(true);
+         let mut d = crate::split::translate(t, i);
+-        if d.fail.is_none() && t.l.dear && matches!(decl(level::item_mask(i).0).kind, Kind::Thm(_)) && !env().twinned.contains_key(&level::item_mask(i).0) {
++        // the second try only saves the kernels work, so it isn't worth it after a long first one
++        let slow = start.elapsed().as_secs() > 100;
++        if d.fail.is_none() && t.l.dear && !slow && matches!(decl(level::item_mask(i).0).kind, Kind::Thm(_)) && !env().twinned.contains_key(&level::item_mask(i).0) {
+             let u = t.other.get_or_insert_with(|| Box::new(Tr::new()));
+             renew(u);
+             (u.open, u.cx.k.low) = (t.open, true);
+@@ -277,6 +279,9 @@
+                 }
+             }
+             println!("tr: {} auxiliary proofs replace their one call", moved.len());
++            // Their Lean names, each with the declaration that it went into
++            let places: Vec<String> = moved.values().map(|&(k, j)| { let (user, call) = from[&(first[k] + j as u32)]; format!("{}\t{}\n", units[k].0.slots[j].lean, units[user].0.slots[call.3].lean) }).collect();
++            std::fs::write(format!("{out}/moved.tsv"), places.concat()).unwrap();
+             let again: Vec<usize> = more.keys().copied().collect();
+             let made: Vec<OnceLock<_>> = again.iter().map(|_| OnceLock::new()).collect();
+             parallel(threads, again.len(), || (), |_, i| {
+@@ -387,6 +392,8 @@
+         }
+     }
+     std::fs::write(format!("{out}/changed.tsv"), crate::decast::changed()).unwrap();
++    let given: Vec<String> = order.iter().map(|&i| (i, level::item_mask(i).0)).filter(|x| decl(x.1).given).map(|(i, c)| format!("{}\tml.{}.{}\n", show(c), crate::names::names().module_at(module_of(i)), base::item_name(i, "main"))).collect();
++    std::fs::write(format!("{out}/given.tsv"), given.concat()).unwrap();
+     let bytes: usize = texts.values().flat_map(|t| &t.lines).map(|l| l.len()).sum();
+     let mut slow: Vec<(u64, ItemId)> = texts.iter().map(|(&i, t)| (t.micros, i)).collect();
+     slow.sort_by(|a, b| b.cmp(a));
+diff -ruN a/tools/translate/src/sig.rs b/tools/translate/src/sig.rs
+--- a/tools/translate/src/sig.rs
++++ b/tools/translate/src/sig.rs
+@@ -460,6 +460,8 @@
+             Kind::Ind(_) | Kind::Ctor { .. } | Kind::Rec(_) => crate::ind::takes(self, item, &mut s),
+             Kind::Thm(_) | Kind::Def(..) | Kind::Opaque(_) => {
+                 if matches!(s.res, Res::Proof(_)) && !takes_by_proof(c) { return s }
++                // without parameters there are no codes to take, so the body need not be translated (and a long proof evaluated) for them
++                if s.params.is_empty() { return s }
+                 // where the body can't be translated, all codes are taken
+                 if let Ok((a, b)) = attempt(|| self.body_takes(item, &s)) { (s.takes, s.coded_takes) = (a, b) }
+             }
+diff -ruN a/tools/translate/src/sigs.rs b/tools/translate/src/sigs.rs
+--- a/tools/translate/src/sigs.rs
++++ b/tools/translate/src/sigs.rs
+@@ -7,7 +7,7 @@
+ 
+ /// The base defines these by other terms than Lean does, so the bodies aren't compared.
+ /// For those on Nat, base/TrOv.lean gives Lean's equations other proofs, which check against the base's definitions.
+-const OTHER_BODY: [&str; 11] = ["Nat.add", "Nat.mul", "Nat.pow", "Nat.sub", "Nat.beq", "Nat.ble", "Nat.shiftLeft", "Nat.shiftRight", "Nat.div", "Nat.modCore", "Quot.rec"];
++const OTHER_BODY: [&str; 14] = ["Nat.land", "Nat.lor", "Nat.xor", "Nat.add", "Nat.mul", "Nat.pow", "Nat.sub", "Nat.beq", "Nat.ble", "Nat.shiftLeft", "Nat.shiftRight", "Nat.div", "Nat.modCore", "Quot.rec"];
+ 
+ pub fn on() -> bool { static ON: std::sync::LazyLock<bool> = std::sync::LazyLock::new(|| std::env::var_os("TR_SIGS").is_some()); *ON }
+ /// The items of the base that the dump has.
+diff -ruN a/tools/translate/src/term.rs b/tools/translate/src/term.rs
+--- a/tools/translate/src/term.rs
++++ b/tools/translate/src/term.rs
+@@ -151,7 +151,7 @@
+             x
+         });
+         let e = self.nodes.len();
+-        if e >= 400_000_000 { crate::fail!("too-large", "it needs more than {e} Lean terms in memory") }
++        if e >= 1_500_000_000 { crate::fail!("too-large", "it needs more than {e} Lean terms in memory") }
+         self.nodes.push(Node { n, loose, level, up: 0 });
+         e as E
+     }
+diff -ruN a/tools/translate/src/twin.rs b/tools/translate/src/twin.rs
+--- a/tools/translate/src/twin.rs
++++ b/tools/translate/src/twin.rs
+@@ -70,10 +70,21 @@
+         (self.k.twins.only, self.k.twins.inline) = (None, false);
+         r.unwrap_or_else(|f| std::panic::resume_unwind(Box::new(f)))
+     }
++    /// e over all twins.
++    pub fn twin_all(&mut self, e: E) -> E {
++        let r = attempt(|| self.twin_quiet(|c| c.onto_twins(e)));
++        (self.k.twins.only, self.k.twins.inline) = (None, false);
++        r.unwrap_or_else(|f| std::panic::resume_unwind(Box::new(f)))
++    }
+     fn wanted(&self, c: Name) -> bool { self.k.twins.only.as_ref().is_none_or(|o| o.contains(&c)) }
+     fn unfolds_in_place(&self, c: Name) -> bool {
+         ci(c).kind == CK::Def && ci(c).marked && ci(c).op == Op::None && self.wanted(c) && !env().twin.contains_key(&c)
+     }
++    /// Whether c is a shut definition over types or levels that leads to one of OPS. A function over twins stands for it,
++    /// in which each such definition has its own function: where they call each other in turn, inlining would double the term at each branch.
++    fn has_function(&self, c: Name) -> bool {
++        ci(c).kind == CK::Def && !ci(c).marked && ci(c).op == Op::None && env().reach[c as usize] && self.wanted(c) && !env().twin.contains_key(&c) && !env().twinned.contains_key(&c)
++    }
+     /// e with the original for each twin.
+     fn untwin(&mut self, e: E) -> E {
+         fn go(c: &mut Cx, e: E, seen: &mut Map<E, E>) -> E {
+@@ -167,11 +178,11 @@
+         self.k.twins.images.insert((t, s), r);
+         r
+     }
+-    /// The function over twins for the open head f, whose unfolding is u.
+-    fn twin_head(&mut self, f: E, u: E) -> E {
+-        self.k.twins.inline = true;
++    /// The function over twins for the head f, whose unfolding is u. It is inlined all through if f is open.
++    fn twin_head(&mut self, f: E, u: E, inline: bool) -> E {
++        let old = std::mem::replace(&mut self.k.twins.inline, inline);
+         let mut g = self.onto_twins(u);
+-        self.k.twins.inline = false;
++        self.k.twins.inline = old;
+         if !self.has_twin(g) { return f }
+         // η-contraction
+         loop {
+@@ -185,6 +196,10 @@
+         self.k.twins.images.clear();
+         g
+     }
++    /// How many of xs are types and instances, before the first that is neither.
++    fn leading(&mut self, xs: &[E]) -> usize {
++        xs.iter().position(|&x| { let t = self.infer(x); !self.is_type_family(x) && !self.head_const(t).is_some_and(|k| decl(k).class) }).unwrap_or(xs.len())
++    }
+     fn onto_twins_new(&mut self, e: E) -> E {
+         let level = self.level(e) + 1;
+         match self.n(e) {
+@@ -223,20 +238,24 @@
+                                 && (env().reach[c as usize] || d.instance || d.proj.is_some_and(|p| p.class && p.params < xs.len() && self.reaches(xs[p.params]))) {
+                                 if inline { let u = self.unfold(e, h); return self.onto_twins(u) }
+                                 // The head takes in k arguments: all of an instance's, a projection's up to the structure, else the leading types and instances.
+-                                let k = if d.instance { xs.len() } else if let Some(p) = d.proj { xs.len().min(p.params + 1) } else {
+-                                    xs.iter().position(|&x| { let t = self.infer(x); !self.is_type_family(x) && !self.head_const(t).is_some_and(|k| decl(k).class) }).unwrap_or(xs.len())
+-                                };
++                                let k = if d.instance { xs.len() } else if let Some(p) = d.proj { xs.len().min(p.params + 1) } else { self.leading(&xs) };
++                                let f = self.apps(h, &xs[..k]);
++                                let u = self.unfold(f, h);
++                                xs.drain(..k);
++                                self.twin_head(f, u, true)
++                            } else if self.has_function(c) {
++                                let k = self.leading(&xs);
+                                 let f = self.apps(h, &xs[..k]);
+                                 let u = self.unfold(f, h);
+                                 xs.drain(..k);
+-                                self.twin_head(f, u)
++                                self.twin_head(f, u, false)
+                             } else { h }
+                         }
+                     },
+                     Proj(s, i, x) => {
+                         if let Some(f) = (inline || show(s) != "Decidable").then(|| self.as_ctor_app(x)).flatten().and_then(|w| self.field_of(w, i)) {
+                             if inline { let u = self.kbeta(f, &xs); return self.onto_twins(u) }
+-                            self.twin_head(h, f)
++                            self.twin_head(h, f, true)
+                         } else { let x = self.onto_twins(x); self.mk(Proj(s, i, x)) }
+                     }
+                     Lam(..) if inline => { let u = self.kbeta(h, &xs); return self.onto_twins(u) }

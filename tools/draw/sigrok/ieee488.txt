@@ -1,0 +1,15 @@
+# GPIB controller sends one command byte: ATN low, byte on DIO1-8, three-wire handshake with NRFD and NDAC. All lines are low when true, so DIO is the inverse of a..h.
+# IEEE 488.1: data settle at least 2 us before DAV (T1, open collector), here 2.4 us. The devices may take as long as they like. Cell 400 ns.
+cell 10
+pull  0 dio1 ----AAAAA:AAA:AA----
+pull  1 dio2 ----BBBBB:BBB:BB----
+pull  2 dio3 ----CCCCC:CCC:CC----
+pull  3 dio4 ----DDDDD:DDD:DD----
+pull  4 dio5 ----EEEEE:EEE:EE----
+pull  5 dio6 ----FFFFF:FFF:FF----
+pull  6 dio7 ----GGGGG:GGG:GG----
+pull  7 dio8 ----HHHHH:HHH:HH----
+out   8 dav  ---------:-__:_-----
+out   9 atn  --_______:___:____--
+in   15 nrfd ????????_:-?_:??????
+in   16 ndac ????????_:___:-?????

@@ -1,0 +1,23 @@
+name	picture	verdict	sender	listener	covers	clocks	seconds	reason
+any_waveform	as it is	refused						no other end: pin 8 is an output of every chip, so nobody can listen there; draw the line on pins 0 to 7
+dshot600	as it is	pass	6	6	2^16	1.1 %	35	
+hc595	first column low	pass	8	8	2^8		11	
+i2c_write	as it is	refused						no other end: the chip has to act on every line
+i2s	first column low	pass	12	16	2^32		17	
+jtag_dr	as it is	refused						no other end: the chip has to act on every line
+lcd_nibbles	first column low	pass	7	7	2^8		10	
+lin_header	as it is	pass	13	7	2^8	1.1 %	19	
+manchester	as it is	pass	10	5	2^8	1.3 %	13	
+one_wire	as it is	pass	8	11	2^8		107	
+spi_device	as it is	refused						no other end: the chip has to act on every line
+spi_mode0	as it is	refused						no other end: the chip has to act on every line
+ssi_encoder	as it is	refused						no other end: the chip has to act on every line
+uart_115200	as it is	pass	6	9	2^8	5.2 %	70	
+uart_rx	as it is	refused						no other end: the chip has to act on every line
+uart_tx	as it is	pass	6	5	2^8	4 %	12	
+ws2812	as it is	pass	6	5	2^24	0.5 %	31	
+tx_5n1	as it is	pass	6	5	2^5	5.8 %	9	
+tx_6n2	as it is	pass	6	5	2^6	5 %	11	
+tx_7e1	as it is	pass	6	5	2^8	4 %	12	
+tx_9n1	as it is	pass	6	5	2^9	4 %	11	
+txrx_6n1	as it is	pass	6	5	2^6	5 %	11	

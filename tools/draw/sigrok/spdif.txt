@@ -1,0 +1,4 @@
+# S/PDIF, one left subframe: preamble M, eight zero bits, 16 bit sample, V, U, C, P. Biphase mark: a..s are the levels in the second half of time slots 12 to 30 (host computes them).
+# Each slot starts with an edge; P is even, so the last level is low. 48 kHz: half a slot is 162.8 ns, here 160 ns (48.8 kHz, 1.7 % fast, IEC 60958-3 level III). Cell 160 ns.
+cell 4
+out   0 spdif __---___-_--__--__--__--__-aAbBcCdDeEfFgGhHiIjJkKlLmMnNoOpPqQrRsS_

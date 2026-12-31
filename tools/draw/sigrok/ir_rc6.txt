@@ -1,0 +1,4 @@
+# Philips RC-6 mode 0: leader, start bit 1, mode 000, toggle bit of double length (q), address p to i, command h to a, high bit first; a one is burst-pause.
+# As an IR receiver puts it out: low while there is a 36 kHz burst.  t = 16/36 kHz = 444.4 us = 11111 clocks: leader 6t + 2t, bits 2t, toggle bit 4t, 6t of silence.
+cell 11111
+out   0 ir ---______--_--_-_-_QQqqPpOoNnMmLlKkJjIiHhGgFfEeDdCcBbAa------

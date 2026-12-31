@@ -1,0 +1,6 @@
+sim_build/
+results.xml
+*.dat
+annotated/
+__pycache__/
+tb.fst

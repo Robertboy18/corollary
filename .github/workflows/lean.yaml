@@ -1,0 +1,125 @@
+# Build everything in lean/: the model of the chip, the programs, and the proofs about the programs
+# and about the Verilog. The build is the check, since Lean only accepts a theorem with a proof, and
+# the build also fails if a proof uses an axiom that isn't one of Lean's own. In the proofs about the
+# Verilog it accepts one other kind: `bv_decide` leaves an axiom for each certificate of a SAT solver
+# that it had compiled code check, 258 in all.
+#
+# A lot of files in this repository are generated: the netlists in lean/Rtl, the firmware, the
+# scenarios, the tables in tools/draw, the data behind the figures. This makes them again and
+# compares them with the committed ones.
+name: lean
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  lean:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v6
+
+      - name: Install elan
+        run: |
+          curl -sSfL https://github.com/leanprover/elan/releases/latest/download/elan-x86_64-unknown-linux-gnu.tar.gz | tar xz
+          ./elan-init -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Make the netlists of lean/Rtl again from src/, compare them with Yosys's own export
+        run: |
+          python3 -m venv "$RUNNER_TEMP/yv"
+          "$RUNNER_TEMP/yv/bin/pip" install yowasp-yosys==0.55.0.0.post944 z3-solver==5.5.0.0
+          YOSYS="$RUNNER_TEMP/yv/bin/yowasp-yosys" Z3="$RUNNER_TEMP/yv/bin/z3" tools/rtl/regen.sh
+          git status --porcelain lean/Rtl
+          test -z "$(git status --porcelain lean/Rtl)"
+
+      # One file at a time, because the largest proof files need more than 3 GB each.
+      - name: Build model, proofs and executable
+        working-directory: lean
+        env:
+          LEAN_NUM_THREADS: 1
+        run: lake build
+
+      - name: Two UART theorems restated
+        working-directory: lean
+        run: lake build KernelProofs
+
+      - name: The RTL does what the model does, every shipped program from its SPI pins
+        working-directory: lean
+        env:
+          LEAN_NUM_THREADS: 1
+        run: lake build Rtl RtlPins
+
+      - name: PIO programs in general, drawings, and the tool for them
+        working-directory: lean
+        env:
+          LEAN_NUM_THREADS: 1
+        run: lake build Pio Wave draw
+
+      # The 1,500 PIO files from GitHub aren't in this repository, so this test makes up its own.
+      # The table tools/pio_random/theorems.tsv is from a run by hand.
+      - name: Does the check of the PIO programs fail if a file, an assembler refusal, a theorem or a line of its table is lost?
+        run: python3 tools/pio_random/test_theorems.py
+
+      # judge.py also states each theorem a second time, in a file of its own that includes the
+      # picture file, and fails unless all three pass. The table it writes has to be the committed
+      # one except for the seconds, so a theorem about many frames can't get lost either. The long
+      # pictures need a lot of memory and are checked by hand (tools/draw/README.md).
+      - name: Three small pictures, each with a program and a theorem
+        run: |
+          p=tools/draw/pictures
+          python3 tools/draw/judge.py $p/i2c_write.txt $p/spi_mode0.txt $p/uart_tx.txt "$RUNNER_TEMP/drawn" --jobs 1
+          diff <(grep -E '^(picture|i2c_write|spi_mode0|uart_tx)\b' $p/results.tsv | cut -f 1-6,8-) <(cut -f 1-6,8- "$RUNNER_TEMP/drawn/results.tsv")
+
+      - name: The pictures of Jane Street's UART test, each with a program and a theorem, and five of them with a chip at each end
+        run: |
+          python3 tools/draw/judge.py tools/draw/hardcaml "$RUNNER_TEMP/hardcaml" --jobs 1
+          python3 tools/draw/judge.py tools/draw/hardcaml/wire "$RUNNER_TEMP/links" --link --jobs 1
+          # as in the committed tables: 13 pictures, 12 of them also for many frames, and five pairs,
+          # each of them also for two clocks
+          diff <(cut -f 1-6,8- tools/draw/hardcaml/results.tsv) <(cut -f 1-6,8- "$RUNNER_TEMP/hardcaml/results.tsv")
+          diff <(grep -E '^(name|tx)' tools/draw/links.tsv | cut -f 1-7,9-) <(cut -f 1-7,9- "$RUNNER_TEMP/links/links.tsv")
+
+      # docs/figures/data has what the tool printed for the drawings in the figures. It has to print
+      # the same today, and the figures have to belong to it. The loop takes away the line that says
+      # how long the first cell is, and then the figures must not pass.
+      - name: The recorded runs behind the figures once more, and the figures
+        run: |
+          docs/figures/record.sh
+          git diff --exit-code docs/figures/data
+          python3 docs/figures/draw.py --check
+          for f in docs/figures/data/*.txt; do
+            sed -i '/^the first cell takes/d' "$f"
+            if python3 docs/figures/draw.py --check; then echo "$f passes without that line"; exit 1; fi
+            git checkout "$f"
+          done
+
+      - name: Install iverilog
+        run: |
+          wget -q https://github.com/TinyTapeout/iverilog/releases/download/v13.0/iverilog_13.0-1_amd64.deb
+          sudo apt-get update -y
+          sudo apt-get install -y ./iverilog_13.0-1_amd64.deb
+
+      # This uses the programs that the step above has written, with other words, phases and gaps on
+      # each run. All five have to be there, with the ranges of the committed table.
+      - name: The five pairs in the simulator, each chip with a clock of its own
+        run: |
+          python3 tools/draw/simulate_link.py "$RUNNER_TEMP/links" --rounds 5 --seed "$GITHUB_RUN_NUMBER" --out "$RUNNER_TEMP/clocks.tsv"
+          diff <(grep -E '^(name|tx)' tools/draw/links_simulated.tsv | cut -f 1,2) <(cut -f 1,2 "$RUNNER_TEMP/clocks.tsv")
+
+      - name: A diagram in WaveDrom, with a program and a theorem
+        run: |
+          python3 tools/draw/wavedrom/wavedrom.py prove tools/draw/wavedrom/example.json "$RUNNER_TEMP/wavedrom"
+          python3 tools/draw/judge.py "$RUNNER_TEMP/wavedrom/example_1.txt" "$RUNNER_TEMP/wavedrom/out" --jobs 1
+
+      - name: The programs that play every waveform, as tools/draw/replay has them
+        working-directory: lean
+        run: lake env lean ../tools/draw/replay/Player.lean | diff ../tools/draw/replay/player.json -
+
+      - name: Regenerate firmware and golden traces, check they are unchanged
+        working-directory: lean
+        run: |
+          lake exe corollary emit ..
+          git -C .. status --porcelain firmware scenarios
+          test -z "$(git -C .. status --porcelain firmware scenarios)"

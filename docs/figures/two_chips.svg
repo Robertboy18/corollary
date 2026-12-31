@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 452" width="960" height="452" role="img" aria-labelledby="t d">
+<title id="t">A picture from a test of Jane Street&#x27;s, and two chips that do it</title>
+<desc id="d">The picture is text in the source of a test. Its first frame as a drawing is -_abcdef--, with a letter for each bit of the data. `draw link` finds a program of 6 instructions for the chip that sends it and one of 5 for the chip that listens. The theorem says that with two copies of the Verilog, joined by this wire, the listener gets every bit that the sender&#x27;s host has sent, for all 64 values of the letters and however much later the sender is switched on.</desc>
+<style>
+.card{fill:#fff}.box{fill:#f3f3f3;stroke:#c2c2c2}.key{fill:#e9f2fc;stroke:#257de0}.slot{fill:#fff;stroke:#c2c2c2}.edge{fill:none;stroke:#c2c2c2;stroke-width:1.5}
+.wire{fill:none;stroke:#666;stroke-width:1.3}.tip{fill:#666}.bus{fill:none;stroke:#dedede;stroke-width:9}.chip{fill:none;stroke:#257de0;stroke-width:2}.thin{stroke-width:1.3}.zoom{fill:#257de0;fill-opacity:.05;stroke:#c2c2c2}
+.bar{fill:#257de0}.axis{fill:none;stroke:#c2c2c2}
+text{font:12px system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#191919}
+.name{font-size:13px;font-weight:600}.small{font-size:11px}.soft{fill:#666}.mid{text-anchor:middle}.end{text-anchor:end}
+.data{fill:#e9f2fc;stroke:#257de0;stroke-width:2;stroke-linejoin:round}
+.code{font-family:"DejaVu Sans Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.5px}.big{font-size:15px}
+@media (prefers-color-scheme:dark){
+.card{fill:#191919}.box{fill:#262626;stroke:#474747}.key{fill:#1c2b3b;stroke:#338ced}.slot{fill:#191919;stroke:#474747}.edge{stroke:#474747}
+.wire{stroke:#9c9c9c}.tip{fill:#9c9c9c}.bus{stroke:#363636}.chip{stroke:#338ced}.zoom{fill:#338ced;fill-opacity:.07;stroke:#474747}.data{fill:#1c2b3b;stroke:#338ced}
+.bar{fill:#338ced}.axis{stroke:#474747}text{fill:#efefef}.soft{fill:#9c9c9c}}
+</style>
+<rect class="card" width="960" height="452" rx="6"/>
+<text class="name" x="16" y="28">a picture in one of Jane Street's tests</text>
+<text class="soft" x="272" y="28">text in the source file: their UART transmitter drives their receiver</text>
+<text class="code" x="22.9" y="50.4">txd</text>
+<text class="code" x="22.9" y="87.9">tx$sm_tx</text>
+<text class="code" x="105.7" y="87.9">Start</text>
+<text class="code" x="160.9" y="87.9">Data</text>
+<text class="code" x="326.5" y="87.9">St.</text>
+<text class="code" x="354.1" y="87.9">Co.</text>
+<text class="code" x="381.7" y="87.9">Start</text>
+<text class="code" x="436.9" y="87.9">Data</text>
+<text class="code" x="602.5" y="87.9">St.</text>
+<path class="wire" stroke-linecap="square" d="M129.85 46.25H157.45M212.65 46.25H240.25M267.85 46.25H295.45M323.05 46.25H433.45M461.05 46.25H516.25M543.85 46.25H571.45M599.05 46.25H630.10M98.80 58.75H129.85M157.45 58.75H212.65M240.25 58.75H267.85M295.45 58.75H323.05M433.45 58.75H461.05M516.25 58.75H543.85M571.45 58.75H599.05M98.80 71.25H630.10M98.80 96.25H630.10M19.45 40.00V102.50M88.45 40.00V102.50M95.35 40.00V102.50M129.85 46.25V58.75M157.45 46.25V58.75M157.45 71.25V96.25M212.65 46.25V58.75M240.25 46.25V58.75M267.85 46.25V58.75M295.45 46.25V58.75M323.05 46.25V58.75M323.05 71.25V96.25M350.65 71.25V96.25M378.25 71.25V96.25M433.45 46.25V58.75M433.45 71.25V96.25M461.05 46.25V58.75M516.25 46.25V58.75M543.85 46.25V58.75M571.45 46.25V58.75M599.05 46.25V58.75M599.05 71.25V96.25M626.65 71.25V96.25M633.55 40.00V102.50"/>
+<text class="name" x="668" y="28">its first frame as a drawing</text>
+<text class="code big" x="668" y="56">cell 8</text>
+<text class="code big" x="668" y="78">out 1 txd -_abcdef--</text>
+<text class="small soft" x="668" y="98">a to f are the bits of the data</text>
+<path class="wire" d="M794 106V126H166"/>
+<path class="wire" d="M166 126L166 144"/>
+<path class="tip" d="M166 150L170 143L162 143Z"/>
+<path class="wire" d="M794 126L794 144"/>
+<path class="tip" d="M794 150L798 143L790 143Z"/>
+<text class="mid small soft" x="480" y="142">draw link looks for a program for each end</text>
+<rect class="box" x="16" y="152" width="300" height="158" rx="4"/>
+<text class="name" x="32" y="176">one chip sends it</text>
+<text class="code soft" x="32" y="200">00</text>
+<text class="code soft" x="60" y="200">87a0</text>
+<text class="code" x="168" y="200">pull [7]</text>
+<text class="code soft" x="32" y="217">01</text>
+<text class="code soft" x="60" y="217">e000</text>
+<text class="code" x="168" y="217">set pins, 0</text>
+<text class="code soft" x="32" y="234">02</text>
+<text class="code soft" x="60" y="234">e645</text>
+<text class="code" x="168" y="234">set y, 5 [6]</text>
+<text class="code soft" x="32" y="251">03</text>
+<text class="code soft" x="60" y="251">6601</text>
+<text class="code" x="104" y="251">loop3:</text>
+<text class="code" x="168" y="251">out pins, 1 [6]</text>
+<text class="code soft" x="32" y="268">04</text>
+<text class="code soft" x="60" y="268">0083</text>
+<text class="code" x="168" y="268">jmp y-- loop3</text>
+<text class="code soft" x="32" y="285">05</text>
+<text class="code soft" x="60" y="285">e001</text>
+<text class="code" x="168" y="285">set pins, 1</text>
+<rect class="box" x="644" y="152" width="300" height="158" rx="4"/>
+<text class="name" x="660" y="176">another one listens</text>
+<text class="code soft" x="660" y="200">00</text>
+<text class="code soft" x="688" y="200">2081</text>
+<text class="code" x="796" y="200">wait 1 gpio 1</text>
+<text class="code soft" x="660" y="217">01</text>
+<text class="code soft" x="688" y="217">2001</text>
+<text class="code" x="796" y="217">wait 0 gpio 1</text>
+<text class="code soft" x="660" y="234">02</text>
+<text class="code soft" x="688" y="234">e945</text>
+<text class="code" x="796" y="234">set y, 5 [9]</text>
+<text class="code soft" x="660" y="251">03</text>
+<text class="code soft" x="688" y="251">4601</text>
+<text class="code" x="732" y="251">loop3:</text>
+<text class="code" x="796" y="251">in pins, 1 [6]</text>
+<text class="code soft" x="660" y="268">04</text>
+<text class="code soft" x="688" y="268">0083</text>
+<text class="code" x="796" y="268">jmp y-- loop3</text>
+<text class="mid soft" x="480" y="186">GPIO 1 to GPIO 1</text>
+<path class="data" d="M390.8 228.0l3 -14h19.4l3 14l-3 14h-19.4Z"/>
+<text class="code big mid" x="403.5" y="233">a</text>
+<path class="data" d="M416.2 228.0l3 -14h19.4l3 14l-3 14h-19.4Z"/>
+<text class="code big mid" x="428.9" y="233">b</text>
+<path class="data" d="M441.6 228.0l3 -14h19.4l3 14l-3 14h-19.4Z"/>
+<text class="code big mid" x="454.3" y="233">c</text>
+<path class="data" d="M467.0 228.0l3 -14h19.4l3 14l-3 14h-19.4Z"/>
+<text class="code big mid" x="479.7" y="233">d</text>
+<path class="data" d="M492.4 228.0l3 -14h19.4l3 14l-3 14h-19.4Z"/>
+<text class="code big mid" x="505.1" y="233">e</text>
+<path class="data" d="M517.8 228.0l3 -14h19.4l3 14l-3 14h-19.4Z"/>
+<text class="code big mid" x="530.5" y="233">f</text>
+<path class="chip" d="M340.0 214H365.4H365.4V242H390.8M543.2 214H568.6H568.6V214H594.0"/>
+<path class="wire" d="M318 270L636 270"/>
+<path class="tip" d="M642 270L635 274L635 266Z"/>
+<text class="mid small soft" x="480" y="288">one wire with a pull-up</text>
+<rect class="key" x="16" y="324" width="928" height="114" rx="4"/>
+<text class="name" x="32" y="348">a theorem</text>
+<text class="end soft" x="928" y="348">checked by Lean</text>
+<text x="32" y="370">Join two copies of the Verilog by this wire. Each host loads its program over the SPI pins and switches its chip on, the listener first. Then for</text>
+<text x="32" y="388">each of the 64 values of the letters, and however much later the sender starts, every bit that the one host has sent is in what the other chip has received.</text>
+<text class="code" x="32" y="422">one host sends  __________________________fedcba</text>
+<text class="code" x="500" y="422">the other one gets  fedcba__________________________</text>
+</svg>

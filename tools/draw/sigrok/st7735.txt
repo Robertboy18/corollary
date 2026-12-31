@@ -1,0 +1,7 @@
+# ST7735 display, 4-line serial interface: a command byte (D/CX low, bits p to i) and one parameter byte (D/CX high, bits h to a), MSB first, for instance MADCTL or COLMOD
+# SCL 3.125 MHz (data sheet: 15 MHz at most), SDA read at the rising edge and valid 2 clocks before and after it (10 ns needed), D/CX read with the last bit of each byte
+cell 2
+out   0 mosi  ?????pp??oo??nn??mm??ll??kk??jj??ii??hh??gg??ff??ee??dd??cc??bb??aa?????
+out   1 clk   ______--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--____
+out   2 dc    ???__________________________________--------------------------------???
+out   3 cs    ---__________________________________________________________________---

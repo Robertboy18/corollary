@@ -1,0 +1,5 @@
+# STM8 SWIM host, low speed: a command frame (SRST, ROTF, WOTF): header bit 0, three command bits (d to b) MSB first, parity (a) from the host; then the acknowledge bit of the device (e), which starts when the device pulls the wire low
+# UM0470: SWIM clock 8 MHz, a bit is 22 clocks = 2.75 us (69 clocks here), a one is low for 2 and a zero for 20 of them (6 and 63 clocks here)
+cell 3
+pull  2 swim  --------_____________________--__ddddddddddddddddddd--__ccccccccccccccccccc--__bbbbbbbbbbbbbbbbbbb--__aaaaaaaaaaaaaaaaaaa---:-----------------------------
+in    2 ack   ----------------------------------------------------------------------------------------------------------------------------:__??eeeeeeeeeeeeeee????------

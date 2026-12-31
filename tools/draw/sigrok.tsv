@@ -1,0 +1,68 @@
+protocol	drawing	first run	words	covers	reason	second round	words	covers	remark	frames
+ac97	payload	refused			512 instructions are needed, and there is room for 32	refused			512 instructions are needed, and there is room for 32	
+am230x	payload	refused			223 instructions are needed, and there is room for 32	refused			223 instructions are needed, and there is room for 32	
+aud	payload	refused			the output lines have to be within five neighbouring pins	pass	14	2^32		
+avr_pdi	payload	refused			36 instructions are needed, and there is room for 32	pass	1	2^14	plays	
+caliper	payload	pass	27	2^22		pass	27	2^22		
+can	fixed	pass	24	2^0		pass	24	2^0		word 2156/2701
+cec	payload	refused			the tool needs more than 48 GB	refused			the tool needs more than 48 GB	
+cjtag	payload	refused			44 instructions are needed, and there is room for 32	refused			44 instructions are needed, and there is room for 32	
+counter	none				it measures, there is nothing to draw					
+dali	payload	pass	11	2^16		pass	11	2^16		word 438462/458349
+dcf77	payload	refused			66300 instructions are needed, and there is room for 32	pass	16	2^15		word 390062501/405000001
+dsi	payload	refused			3913 instructions are needed, and there is room for 32	pass	22	2^8		word 479411/583325
+em4100	payload	pass	12	2^10		pass	12	2^10		
+em4305	payload	pass	22	2^5		pass	22	2^5		word 101001/120001
+flexray	payload	refused			36 instructions are needed, and there is room for 32	pass	1	2^30	plays	
+graycode	payload	refused			bits and inverse bits change together	pass	1	2^1	plays	
+guess_bitrate	none				it measures, there is nothing to draw					
+i2c	payload	pass	28	2^1276		pass	28	2^1276		word 5167/5167
+i2s	payload	pass	21	2^441		pass	21	2^441		
+ieee488	payload	refused			too many data lines	refused			too many data lines	
+ir_irmp	payload	pass	13	2^16		pass	13	2^16		word 576251/612501
+ir_nec	fixed	refused			no free clock to set a loop counter	pass	1	2^0	plays	
+ir_rc5	payload	pass	13	2^12		pass	13	2^12		word 799993/799993
+ir_rc6	payload	refused			8696 instructions are needed, and there is room for 32	pass	2	2^17	plays	
+ir_sirc	fixed	pass	18	2^0		pass	18	2^0		word 541876/1125001
+jitter	none				it measures, there is nothing to draw					
+jtag	payload	refused			column 88: pin 1 is not as drawn	pass	29	2^261		
+lfast	payload	pass	15	2^14		pass	15	2^14		word 196/196
+lpc	payload	refused			the output lines have to be within five neighbouring pins	pass	25	2^472		
+maple_bus	payload	refused			a payload bit and a constant begin together on two data lines	refused			a payload bit and a constant begin together on two data lines	
+mcs48	payload	refused			output lines with payload bits have to be on neighbouring pins	refused			output lines with payload bits have to be on neighbouring pins	
+mdio	payload	pass	30	2^1177		pass	30	2^1177		word 1321/1321
+microwire	payload	refused			34 instructions are needed, and there is room for 32	refused			34 instructions are needed, and there is room for 32	
+miller	payload	pass	14	2^15		pass	14	2^15		word 2479/2833
+morse	fixed	refused			322005 instructions are needed, and there is room for 32	pass	2	2^0	plays	
+numbers_and_state	none				it measures, there is nothing to draw					
+onewire_link	payload	pass	7	2^6751		pass	7	2^6751		word 15301/25501
+ook	payload	pass	14	2^24		pass	14	2^24		word 831016/952147
+parallel	payload	refused			the output lines have to be within five neighbouring pins	pass	6	2^32		word 49/49
+pjdl	payload	pass	24	2^8		pass	24	2^8		word 27001/27001
+ps2	payload	pass	17	2^9		pass	17	2^9		word 25551/26001
+pwm	payload	pass	5	2^30		pass	5	2^30		
+qi	payload	refused			39 instructions are needed, and there is room for 32	pass	1	2^24	plays	
+rc_encode	payload	pass	8	2^24		pass	8	2^24		word 885001/1137501
+rgb_led_ws281x	payload	pass	6	2^32		pass	6	2^32		word 1057/3041
+sae_j1850_vpw	fixed	refused			109 instructions are needed, and there is room for 32	refused			109 instructions are needed, and there is room for 32	
+sda2506	payload	no answer	20	2^32516	Lean needs more than 48 GB	no answer	20	2^32516	Lean needs more than 48 GB	
+sdcard_sd	payload	refused			36 instructions are needed, and there is room for 32	refused			36 instructions are needed, and there is room for 32	
+sdq	payload	pass	19	2^8		pass	19	2^8		word 2726/2851
+seven_segment	payload	refused			too many data lines	pass	2	2^8	plays	
+signature	none				it measures, there is nothing to draw					
+sle44xx	payload	pass	13	2^4908		pass	13	2^4908		word 17026/17251
+spdif	payload	pass	17	2^19		pass	17	2^19		word 265/265
+spi	payload	pass	11	2^121		pass	11	2^121		word 153/153
+st7735	payload	pass	18	2^16		pass	18	2^16		
+stepper_motor	payload	pass	6	2^1		pass	6	2^1		word 140001/140001
+swd	payload	refused			a line without payload bits is let go for a while; the planner cannot do that yet	refused			no free clock to set a loop counter	
+swim	payload	refused			column 153: the words for the host are not those of the picture	refused			column 153: the words for the host are not those of the picture	
+t55xx	fixed	refused			46 instructions are needed, and there is room for 32	refused			46 instructions are needed, and there is room for 32	
+tdm_audio	payload	refused			column 70: pin 0 is not as drawn	pass	10	2^32		
+timing	none				it measures, there is nothing to draw					
+tlc5620	payload	pass	9	2^11		pass	9	2^11		word 372/372
+uart	payload	pass	6	2^9		pass	6	2^9		word 18415/19531
+usb_power_delivery	fixed	refused			a line without payload bits is let go for a while; the planner cannot do that yet	refused			36 instructions are needed, and there is room for 32	
+usb_signalling	payload	pass	21	2^8		pass	21	2^8		word 386/386
+wiegand	payload	refused			more than 32 payload bits go out; the planner cannot do that yet	refused			more than 32 payload bits go out; the planner cannot do that yet	
+z80	payload	refused			data lines have to be let go together	refused			data lines have to be let go together	

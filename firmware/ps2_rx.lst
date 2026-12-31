@@ -1,0 +1,4 @@
+; ps2_rx
+00 20a1              wait 1 pin 1
+01 2021              wait 0 pin 1
+02 4001              in pins, 1

@@ -1,0 +1,12 @@
+# Parallel synchronous bus, eight data lines and a clock: a word of four bytes, the low byte first.
+# The data change when CLK falls and are taken when it rises (the default of the sigrok decoder); 3.125 MHz, 4 clocks for each half, there is no prescribed rate.
+cell 4
+out   0 d0  ??aaiiqqyy??
+out   1 d1  ??bbjjrrzz??
+out   2 d2  ??cckkss00??
+out   3 d3  ??ddlltt11??
+out   4 d4  ??eemmuu22??
+out   5 d5  ??ffnnvv33??
+out   6 d6  ??ggooww44??
+out   7 d7  ??hhppxx55??
+out   8 clk ___-_-_-_-__

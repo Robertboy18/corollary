@@ -1,0 +1,7 @@
+# SPI controller, mode 3 (the clock rests high): 16 bits out (p to a) and 16 bits in (5 to q) at the same time, high bit first.
+# SCK 3.125 MHz, 4 clocks for each half (there is no prescribed rate).  MOSI changes when SCK falls; MISO changes after SCK falls too, and both are taken when it rises.
+cell 4
+out   0 sck  ---_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_----
+out   1 cs   --__________________________________--
+out   2 mosi ???ppoonnmmllkkjjiihhggffeeddccbbaa???
+in    3 miso ????5?4?3?2?1?0?z?y?x?w?v?u?t?s?r?q???

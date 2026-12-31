@@ -1,0 +1,4 @@
+; spi_cpha1
+00 6021              out x, 1 side 0
+01 b101              mov pins, x side 1 [1]
+02 4001              in pins, 1 side 0

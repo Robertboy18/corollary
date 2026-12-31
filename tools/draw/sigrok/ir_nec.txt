@@ -1,0 +1,4 @@
+# NEC remote control, line of the IR receiver (carrier removed, active low): address 0x04, its inverse, command 0x08, its inverse, each LSB first, and the stop pulse (LG TV, power key: 20DF10EF)
+# cell 562.5 us = 14063 clocks: leader 9 ms and 4.5 ms, bits 562.5 us low and 562.5 us (zero) or 1687.5 us (one) high; fixed message, because the length of a bit depends on the bit
+cell 14063
+out   1 ir  --________________--------_-_-_---_-_-_-_-_-_---_---_-_---_---_---_---_---_-_-_-_---_-_-_-_-_---_---_---_-_---_---_---_---_----

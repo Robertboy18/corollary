@@ -1,0 +1,58 @@
+# Tiny Tapeout project information
+project:
+  title:        "Corollary: a programmable protocol engine built from a Lean model"
+  author:       "Robert Joseph"
+  discord:      ""
+  description:  "Draw a waveform, and the chip plays it, with a proof. Three small state machines run programs written for the RP2040's PIO. Load a program over SPI and the chip speaks UART, SPI, I2C, CAN, SWD, JTAG, PS/2, WS2812, infrared or low-speed USB. The chip was written in Lean 4 first, and a theorem says that the Verilog does the same with the register accesses that its SPI port decodes, from reset and for every input, on every output but the host port's MISO. What a host reads there is a second theorem, for one exact SPI waveform and for sessions without a single read of GPIO_IN. With one such read in a session it says nothing about the session's other reads either."
+  language:     "SystemVerilog"
+  clock_hz:     25000000
+
+  # How many tiles your design occupies? A single tile is about 202x155 uM.
+  tiles: "8x4"
+
+  # Your top module name must start with "tt_um_". Make it unique by including your github username:
+  top_module:  "tt_um_robertboy18_corollary"
+
+  # List your project's source files here.
+  # Source files must be in ./src and you must list each source file separately, one per line.
+  # Don't forget to also update `PROJECT_SOURCES` in test/Makefile.
+  source_files:
+    - "corollary_fifo.sv"
+    - "corollary_host_spi.sv"
+    - "corollary_sm.sv"
+    - "tt_um_robertboy18_corollary.sv"
+
+# The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
+pinout:
+  # Inputs
+  ui[0]: "host SPI SCK"
+  ui[1]: "host SPI MOSI"
+  ui[2]: "host SPI CS_n"
+  ui[3]: "GPIO 15 (input only)"
+  ui[4]: "GPIO 16 (input only)"
+  ui[5]: "GPIO 17 (input only)"
+  ui[6]: "GPIO 18 (input only)"
+  ui[7]: "GPIO 19 (input only)"
+
+  # Outputs
+  uo[0]: "host SPI MISO"
+  uo[1]: "GPIO 8 (output only)"
+  uo[2]: "GPIO 9 (output only)"
+  uo[3]: "GPIO 10 (output only)"
+  uo[4]: "GPIO 11 (output only)"
+  uo[5]: "GPIO 12 (output only)"
+  uo[6]: "GPIO 13 (output only)"
+  uo[7]: "GPIO 14 (output only)"
+
+  # Bidirectional pins
+  uio[0]: "GPIO 0"
+  uio[1]: "GPIO 1 (UART TXD in the demo)"
+  uio[2]: "GPIO 2 (UART RXD or I2C SCL in the demo)"
+  uio[3]: "GPIO 3 (I2C SDA in the demo)"
+  uio[4]: "GPIO 4 (SPI CS in the demo)"
+  uio[5]: "GPIO 5 (SPI MOSI in the demo; SDA of the pico-examples I2C program)"
+  uio[6]: "GPIO 6 (SPI MISO in the demo; SCL of the pico-examples I2C program)"
+  uio[7]: "GPIO 7 (SPI SCK in the demo)"
+
+# Do not change!
+yaml_version: 6

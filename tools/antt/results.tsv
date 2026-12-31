@@ -1,0 +1,1889 @@
+library	module	theorem	axioms of bv_decide in Lean	outcome	other proofs behind it
+Corollary	Corollary.ISA	Corollary.WaitSrc.ofBits_toBits	0	accepted	
+Corollary	Corollary.ISA	Corollary.InSrc.ofBits_toBits	0	accepted	
+Corollary	Corollary.ISA	Corollary.MovSrc.ofBits_toBits	0	accepted	
+Corollary	Corollary.ISA	Corollary.OutDst.ofBits_toBits	0	accepted	
+Corollary	Corollary.ISA	Corollary.MovDst.ofBits_toBits	0	accepted	
+Corollary	Corollary.ISA	Corollary.MovOp.toBits_ofBits	0	accepted	
+Corollary	Corollary.ISA	Corollary.InSrc.toBits_ofBits	0	accepted	
+Corollary	Corollary.ISA	Corollary.MovDst.toBits_ofBits	0	accepted	
+Corollary	Corollary.ISA	Corollary.SetDst.toBits_ofBits	0	accepted	
+Corollary	Corollary.ISA	Corollary.OutDst.toBits_ofBits	0	accepted	
+Corollary	Corollary.ISA	Corollary.MovSrc.toBits_ofBits	0	accepted	
+Corollary	Corollary.ISA	Corollary.SetDst.ofBits_toBits	0	accepted	
+Corollary	Corollary.ISA	Corollary.JmpCond.toBits_ofBits	0	accepted	
+Corollary	Corollary.ISA	Corollary.MovOp.ofBits_toBits	0	accepted	
+Corollary	Corollary.ISA	Corollary.JmpCond.ofBits_toBits	0	accepted	
+Corollary	Corollary.ISA	Corollary.WaitSrc.toBits_ofBits	0	accepted	
+Corollary	Corollary.Config	Corollary.ShiftCtrl.ofWord_toWord	0	accepted	
+Corollary	Corollary.Config	Corollary.PinCtrl.ofWord_toWord	0	accepted	
+Corollary	Corollary.Config	_private.Corollary.Config.0.Corollary.ofBool_getLsbD'	0	accepted	
+Corollary	Corollary.Config	Corollary.ExecCtrl.ofWord_toWord	0	accepted	
+Corollary	Corollary.Config	Corollary.clkdivOfWord_toWord	0	accepted	
+Corollary	Corollary.Programs.I2c	Corollary.Programs.i2cFast_assembles	0	accepted	
+Corollary	Corollary.Programs.I2c	Corollary.Programs.i2cTable_assembles	0	accepted	
+Corollary	Corollary.Programs.I2c	Corollary.Programs.i2c_assembles	0	accepted	
+Corollary	Corollary.Programs.Can	Corollary.Programs.canTxProgram_assembles	0	accepted	
+Corollary	Corollary.Programs.Can	Corollary.Programs.crc15_check_vector	0	accepted	
+Corollary	Corollary.Programs.Swd	Corollary.Programs.swdProgram_assembles	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.get_rev	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.pack_add	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.flag_and	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.and_ones	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.flag_or	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.get_zero	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.get_pick	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.getLsbD_get	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.flag_ones	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.testBit_mul_ones	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.flag_shiftRight	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.getElem_get	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.flag_xor	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.testBit_fill	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.testBit_pack	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.pack_lt	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.get_xor	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.get_or	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.lane_index	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.get_shr	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.mul_pack	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.map_pick	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.testBit_foldl_or	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.get_rotr	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.flag_zero	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.flag_pick	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.get_fill	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.get_rotl	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.and_mul_ones	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.flag_nz	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.bump_eq	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.get_dec	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.get_shl	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.get_rep	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.map_get_pick	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.get_and	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.flag_eq_get	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.ext_lanes	0	accepted	
+Corollary	Corollary.Lanes.Pack	Corollary.Lanes.testBit_ones	0	accepted	
+Corollary	Corollary.Lanes.Machine	Corollary.Lanes.headD_map	0	accepted	
+Corollary	Corollary.Lanes.Machine	Corollary.Lanes.execMov_at	0	accepted	
+Corollary	Corollary.Lanes.Machine	Corollary.Lanes.refill_at	0	accepted	
+Corollary	Corollary.Lanes.Machine	Corollary.Lanes.get_shiftIn	0	accepted	
+Corollary	Corollary.Lanes.Machine	Corollary.Lanes.execJmp_at	0	accepted	
+Corollary	Corollary.Lanes.Machine	Corollary.Lanes.execOut_at	0	accepted	
+Corollary	Corollary.Lanes.Machine	Corollary.Lanes.execPush_at	0	accepted	
+Corollary	Corollary.Lanes.Machine	Corollary.Lanes.movSource_at	0	accepted	
+Corollary	Corollary.Lanes.Machine	Corollary.Lanes.get_writeSetPins	0	accepted	
+Corollary	Corollary.Lanes.Machine	Corollary.Lanes.inSource_at	0	accepted	
+Corollary	Corollary.Lanes.Machine	Corollary.Lanes.movApply_at	0	accepted	
+Corollary	Corollary.Lanes.Machine	Corollary.Lanes.execIn_at	0	accepted	
+Corollary	Corollary.Lanes.Machine	Corollary.Lanes.get_shiftOut	0	accepted	
+Corollary	Corollary.Lanes.Machine	Corollary.Lanes.tick_at	0	accepted	
+Corollary	Corollary.Lanes.Machine	Corollary.Lanes.get_writeOutPins	0	accepted	
+Corollary	Corollary.Lanes.Machine	Corollary.Lanes.outWord_at	0	accepted	
+Corollary	Corollary.Lanes.Machine	Corollary.Lanes.execIrq_at	0	accepted	
+Corollary	Corollary.Lanes.Machine	Corollary.Lanes.execSet_at	0	accepted	
+Corollary	Corollary.Lanes.Machine	Corollary.Lanes.execOp_at	0	accepted	
+Corollary	Corollary.Lanes.Machine	Corollary.Lanes.applySideSet_at	0	accepted	
+Corollary	Corollary.Lanes.Machine	Corollary.Lanes.get_writePins	0	accepted	
+Corollary	Corollary.Lanes.Machine	Corollary.Lanes.execPull_at	0	accepted	
+Corollary	Corollary.Lanes.Machine	Corollary.Lanes.execWait_at	0	accepted	
+Corollary	Corollary.Lanes.Machine	Corollary.Lanes.get_crcFeed	0	accepted	
+Corollary	Corollary.Lanes.Machine	Corollary.Lanes.bitCount_le	0	accepted	
+Corollary	Corollary.Lanes.Chip	Corollary.Lanes.testBit_rep	0	accepted	
+Corollary	Corollary.Lanes.Chip	Corollary.Lanes.clock_at	0	accepted	
+Corollary	Corollary.Lanes.Chip	Corollary.Lanes.Mach.at_of	0	accepted	
+Corollary	Corollary.Lanes.Chip	Corollary.Lanes.laneIds_eq	0	accepted	
+Corollary	Corollary.Lanes.Chip	Corollary.Lanes.Chip.act_at	0	accepted	
+Corollary	Corollary.Lanes.Chip	Corollary.Lanes.Pins.norm_eq	0	accepted	
+Corollary	Corollary.Lanes.Chip	Corollary.Lanes.force_eq	0	accepted	
+Corollary	Corollary.Lanes.Chip	Corollary.Lanes.forceVec_eq	0	accepted	
+Corollary	Corollary.Lanes.Chip	Corollary.Lanes.forceList_eq	0	accepted	
+Corollary	Corollary.Lanes.Chip	Corollary.Lanes.pack_append	0	accepted	
+Corollary	Corollary.Lanes.Chip	Corollary.Lanes.map_get_rep	0	accepted	
+Corollary	Corollary.Lanes.Chip	Corollary.Lanes.fetch_program	0	accepted	
+Corollary	Corollary.Lanes.Chip	Corollary.Lanes.Chip.clock_at	0	accepted	
+Corollary	Corollary.Lanes.Chip	Corollary.Lanes.get_ids	0	accepted	
+Corollary	Corollary.Lanes.Chip	Corollary.Lanes.Pins.at_of	0	accepted	
+Corollary	Corollary.Lanes.Chip	Corollary.Lanes.forceInstr_eq	0	accepted	
+Corollary	Corollary.Lanes.Chip	Corollary.Lanes.Chip.at_of	0	accepted	
+Corollary	Corollary.Lanes.Chip	Corollary.Lanes.Chip.view_at	0	accepted	
+Corollary	Corollary.Lanes.Chip	Corollary.Lanes.forceBool_eq	0	accepted	
+Corollary	Corollary.Lanes.Chip	Corollary.Lanes.nth_eq	0	accepted	
+Corollary	Corollary.Lanes.Chip	Corollary.Lanes.Mach.norm_eq	0	accepted	
+Corollary	Corollary.Lanes.Chip	Corollary.Lanes.nth_map	0	accepted	
+Corollary	Corollary.Lanes.Chip	Corollary.Lanes.step_eq_clocks	0	accepted	
+Corollary	Corollary.Lanes.Chip	Corollary.Lanes.stepSM_off	0	accepted	
+Corollary	Corollary.Lanes.Chip	Corollary.Lanes.Chip.shift_at	0	accepted	
+Corollary	Corollary.Lanes.Chip	Corollary.Lanes.testBit_ids	0	accepted	
+Corollary	Corollary.Lanes.Chip	Corollary.Lanes.setSM_same	0	accepted	
+Corollary	Corollary.Lanes.Slave	Corollary.Lanes.Slave.readBit_at	0	accepted	
+Corollary	Corollary.Lanes.Slave	Corollary.Lanes.get_shiftIn8	0	accepted	
+Corollary	Corollary.Lanes.Slave	Corollary.Lanes.Slave.start_at	0	accepted	
+Corollary	Corollary.Lanes.Slave	Corollary.Lanes.Slave.norm_eq	0	accepted	
+Corollary	Corollary.Lanes.Slave	Corollary.Lanes.Slave.join_at	0	accepted	
+Corollary	Corollary.Lanes.Slave	Corollary.Lanes.Slave.next_at	0	accepted	
+Corollary	Corollary.Lanes.Slave	Corollary.Lanes.testBit_flag_shl	0	accepted	
+Corollary	Corollary.Lanes.Slave	Corollary.Lanes.testBit_ite	0	accepted	
+Corollary	Corollary.Lanes.Slave	Corollary.Lanes.Slave.next_sda	0	accepted	
+Corollary	Corollary.Lanes.Target	Corollary.Lanes.forceLists_eq	0	accepted	
+Corollary	Corollary.Lanes.Target	Corollary.Lanes.Target.next_at	0	accepted	
+Corollary	Corollary.Lanes.Target	Corollary.Lanes.ofBits_concat	0	accepted	
+Corollary	Corollary.Lanes.Target	Corollary.Lanes.Target.next_pins	0	accepted	
+Corollary	Corollary.Lanes.Target	Corollary.Lanes.bitsAt_pick	0	accepted	
+Corollary	Corollary.Lanes.Target	Corollary.Lanes.Target.norm_eq	0	accepted	
+Corollary	Corollary.Lanes.Target	Corollary.Lanes.forcePairs_eq	0	accepted	
+Corollary	Corollary.Lanes.Target	Corollary.Lanes.Target.start_at	0	accepted	
+Corollary	Corollary.Lanes.Target	Corollary.Lanes.bitsAt_concat	0	accepted	
+Corollary	Corollary.Lanes.Target	Corollary.Lanes.Target.join_at	0	accepted	
+Corollary	Corollary.Lanes.Target	Corollary.Lanes.Target.readWord_at	0	accepted	
+Corollary	Corollary.Lanes.Target	Corollary.Lanes.Target.readBit_at	0	accepted	
+Corollary	Corollary.Lanes.Target	Corollary.Lanes.ofBits_testBit	0	accepted	
+Corollary	Corollary.Lanes.Target	Corollary.Lanes.Target.readParity_at	0	accepted	
+Corollary	Corollary.Lanes.Env	Corollary.Lanes.forceNode_eq	0	accepted	
+Corollary	Corollary.Lanes.Env	Corollary.Lanes.testBit_levels	0	accepted	
+Corollary	Corollary.Lanes.Env	Corollary.Lanes.Peer.step_at	0	accepted	
+Corollary	Corollary.Lanes.Env	Corollary.Lanes.Peer.join_at	0	accepted	
+Corollary	Corollary.Lanes.Env	Corollary.Lanes.getLsbD_lowMask	0	accepted	
+Corollary	Corollary.Lanes.Env	Corollary.Lanes.Peer.eq_of_isSame	0	accepted	
+Corollary	Corollary.Lanes.Env	Corollary.Lanes.testBit_outs	0	accepted	
+Corollary	Corollary.Lanes.Env	Corollary.Lanes.testBit_setPin	0	accepted	
+Corollary	Corollary.Lanes.Env	Corollary.Lanes.testBit_pullLow	0	accepted	
+Corollary	Corollary.Lanes.Env	Corollary.Lanes.testBit_levelBit	0	accepted	
+Corollary	Corollary.Lanes.Env	Corollary.Lanes.getLsbD_pads	0	accepted	
+Corollary	Corollary.Lanes.Env	Corollary.Lanes.getLsbD_field	0	accepted	
+Corollary	Corollary.Lanes.Env	Corollary.Lanes.testBit_get	0	accepted	
+Corollary	Corollary.Lanes.Env	Corollary.Lanes.eq_of_sameNode	0	accepted	
+Corollary	Corollary.Lanes.Env	Corollary.Lanes.pulledLevels_spec	0	accepted	
+Corollary	Corollary.Lanes.Env	Corollary.Lanes.testBit_levelBit_shift	0	accepted	
+Corollary	Corollary.Lanes.Env	Corollary.Lanes.Chip.outs_at	0	accepted	
+Corollary	Corollary.Lanes.Env	Corollary.Lanes.Peer.norm_eq	0	accepted	
+Corollary	Corollary.Lanes.Env	Corollary.Lanes.testBit_wire	0	accepted	
+Corollary	Corollary.Lanes.Env	Corollary.Lanes.levels_spec	0	accepted	
+Corollary	Corollary.Lanes.Env	Corollary.Lanes.testBit_stimPads	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.Hosts.next_rest	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.Chip.norm_eq	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.restAll_spec	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.Chip.step_at	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.Chip.join_at	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.Chip.step_rest	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.runCollect_eq	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.field_combine	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.get_eq_field	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.Chip.wait_wait	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.Thread.norm_eq	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.runFor_right	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.waitAll_eq	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.right_of_rows	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.Chip.put_mach	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.Mach.rest_spec	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.Thread.cycle_at	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.Thread.cycle_rest	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.Chip.wait_zero	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.addRow_at	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.mem_askWord	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.Thread.join_at	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.runFeed_eq	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.Chip.rest_spec	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.eq_of_sameOps	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.Mach.wait_wait	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.row_at	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.insert_at	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.runOver_right	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.Thread.open_eq	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.mem_ask	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.Chip.outs_wait	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.ask_clock_rest	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.HostAct.eq_of_same	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.Mach.join_at	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.Hosts.norm_eq	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.Chip.sm_at	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.runOps_eq	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.Hosts.join_at	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.Chip.actThen_eq	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.Thread.wait_at	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.Chip.Rests.wait	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.Hosts.next_at	0	accepted	
+Corollary	Corollary.Lanes.Thread	Corollary.Lanes.settle_at	0	accepted	
+Corollary	Corollary.Lanes.Check	Corollary.Lanes.enable_eq	0	accepted	
+Corollary	Corollary.Lanes.Check	Corollary.Lanes.enable_push	0	accepted	
+Corollary	Corollary.Lanes.Check	Corollary.Lanes.forceSpine_eq	0	accepted	
+Corollary	Corollary.Lanes.Check	Corollary.Lanes.forall_byte	0	accepted	
+Corollary	Corollary.Lanes.Check	Corollary.Lanes.collect_all	0	accepted	
+Corollary	Corollary.Lanes.Check	Corollary.Lanes.run_all	0	accepted	
+Corollary	Corollary.Lanes.Check	Corollary.Lanes.push_eq	0	accepted	
+Corollary	Corollary.Lanes.Check	Corollary.Lanes.forceStages_eq	0	accepted	
+Corollary	Corollary.Lanes.Check	Corollary.Lanes.columns_at	0	accepted	
+Corollary	Corollary.Lanes.Check	Corollary.Lanes.start_at	0	accepted	
+Corollary	Corollary.Lanes.Check	Corollary.Lanes.ordered_tail	0	accepted	
+Corollary	Corollary.Lanes.Check	Corollary.Lanes.get_pack	0	accepted	
+Corollary	Corollary.Lanes.Check	Corollary.Lanes.queued_at	0	accepted	
+Corollary	Corollary.Lanes.Check	Corollary.Lanes.get_bytes	0	accepted	
+Corollary	Corollary.Lanes.Check	Corollary.Lanes.forceSegs_eq	0	accepted	
+Corollary	Corollary.Lanes.Check	Corollary.Lanes.feed_all	0	accepted	
+Corollary	Corollary.Lanes.Check	Corollary.Lanes.get_words	0	accepted	
+Corollary	Corollary.Lanes.Check	Corollary.Lanes.fits_append	0	accepted	
+Corollary	Corollary.Lanes.Check	Corollary.Lanes.forceThreads_eq	0	accepted	
+Corollary	Corollary.Lanes.Check	Corollary.Lanes.fits_sound	0	accepted	
+Corollary	Corollary.Lanes.Check	Corollary.Lanes.ordered_head	0	accepted	
+Corollary	Corollary.Lanes.Check	Corollary.Lanes.check_sound	0	accepted	
+Corollary	Corollary.Lanes.Check	Corollary.Lanes.queue_all	0	accepted	
+Corollary	Corollary.Lanes.Check	Corollary.Lanes.threadOf_mem	0	accepted	
+Corollary	Corollary.Lanes.Check	Corollary.Lanes.runStages_sound	0	accepted	
+Corollary	Corollary.Lanes.Check	Corollary.Lanes.check_facts	0	accepted	
+Corollary	Corollary.Lanes.Check	Corollary.Lanes.ops_all	0	accepted	
+Corollary	Corollary.Lanes.Check	Corollary.Lanes.flag_lanesWhere	0	accepted	
+Corollary	Corollary.Lanes.Check	Corollary.Lanes.reach_spec	0	accepted	
+Corollary	Corollary.Lanes.Trace	Corollary.Lanes.reverse_expand	0	accepted	
+Corollary	Corollary.Lanes.Trace	Corollary.Lanes.map_expand	0	accepted	
+Corollary	Corollary.Lanes.Trace	Corollary.Lanes.expand_congr	0	accepted	
+Corollary	Corollary.Lanes.Trace	Corollary.Lanes.getLast?_expand	0	accepted	
+Corollary	Corollary.Lanes.Trace	Corollary.Lanes.sampleAtRises_expand	0	accepted	
+Corollary	Corollary.Lanes.Trace	Corollary.Lanes.expand_append	0	accepted	
+Corollary	Corollary.Lanes.Trace	Corollary.Lanes.expand_cons	0	accepted	
+Corollary	Corollary.Lanes.Trace	Corollary.Lanes.expand_nil	0	accepted	
+Corollary	Corollary.Lanes.Trace	Corollary.Lanes.expand_squash	0	accepted	
+Corollary	Corollary.Lanes.Trace	Corollary.Lanes.edgesOf_run	0	accepted	
+Corollary	Corollary.Lanes.Trace	Corollary.Lanes.beforeRises_run	0	accepted	
+Corollary	Corollary.Lanes.Trace	Corollary.Lanes.pinTrace_expand	0	accepted	
+Corollary	Corollary.Lanes.Trace	Corollary.Lanes.stepsOf_expand	0	accepted	
+Corollary	Corollary.Lanes.Trace	Corollary.Lanes.length_expand	0	accepted	
+Corollary	Corollary.Programs.Crc	Corollary.Programs.crcStream_assembles	0	accepted	
+Corollary	Corollary.Programs.Edges	Corollary.Programs.edges_assembles	0	accepted	
+Corollary	Corollary.Programs.I2cSniff	Corollary.Programs.i2cSniff_assembles	0	accepted	
+Corollary	Corollary.Programs.Jtag	Corollary.Programs.jtag_assembles	0	accepted	
+Corollary	Corollary.Programs.Nec	Corollary.Programs.necRx_assembles	0	accepted	
+Corollary	Corollary.Programs.Ps2	Corollary.Programs.ps2Rx_assembles	0	accepted	
+Corollary	Corollary.Programs.Spi	Corollary.Programs.spi_assembles	0	accepted	
+Corollary	Corollary.Programs.Spi	Corollary.Programs.spiCpha1_assembles	0	accepted	
+Corollary	Corollary.Programs.Spi	Corollary.Programs.spiTarget_assembles	0	accepted	
+Corollary	Corollary.Programs.Uart	Corollary.Programs.uartTx_assembles	0	accepted	
+Corollary	Corollary.Programs.Uart	Corollary.Programs.uartRx_assembles	0	accepted	
+Corollary	Corollary.Programs.Usb	Corollary.Programs.usbDec_assembles	0	accepted	
+Corollary	Corollary.Programs.Usb	Corollary.Programs.usbEdge_assembles	0	accepted	
+Corollary	Corollary.Programs.Usb	Corollary.Programs.usbTx_assembles	0	accepted	
+Corollary	Corollary.Programs.Usb	Corollary.Programs.crc16_residual	0	accepted	
+Corollary	Corollary.Programs.Usb	Corollary.Programs.crc16_check_vector	0	accepted	
+Corollary	Corollary.Programs.Ws2812	Corollary.Programs.ws2812_assembles	0	accepted	
+Corollary	Corollary.Proofs.Asm	Corollary.Asm.rejects_bad_operands	0	accepted	
+Corollary	Corollary.Proofs.Asm	Corollary.Asm.rejects_bad_directives	0	accepted	
+Corollary	Corollary.Proofs.Asm	Corollary.Asm.accepts_operand_bounds	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.pads_node	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.step_pins	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.getD_periods	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.nodeRun_frame	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.stuffFrom_five	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.cycles_mapRuns	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.nodeRun_quiet	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.can_rx_decodes	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.stuffBits_eq	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.length_stuffFrom	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.length_canTail	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.nodeRun_bit	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.canRuns_fed	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.length_msbBits	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.can_quiet	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.nodeRun_ack	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.stuffFrom_append	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.get_getD	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.canSamples_expected	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.expand_lineOf	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.cycles_onRx	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.stuffBits_go	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.nodeRun_append	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.extAt_everyCycle	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.cycles_lineOf	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.canCheck_sound	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.canStuffed_eq	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.length_flatMap_msbBits	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.msbBits_bitsToNat	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.run_node	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.destuffN_stuffFrom	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.bitsToNat_append_one	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.can_ack_seen	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.length_packWords	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.can_no_ack	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.fits_of_expand	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.bytesOf_flatMap	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.nodeRun_pins	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.lineOver_at	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.length_canFrame	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.flatMap_packWords	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.length_nodeRun	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.length_canStuffed	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.nodeRun_idle	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.expand_bits	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.expand_packWords	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.packWords_eq	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.node_of_runs	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.getLsbD_rxLevel	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.canLane_eq	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.can_codec_ids	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.msbBits_cons	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.onRx_at	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.quiet_of_runs	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.bitsToNat_append	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.canReceive_canFrame	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.canCols_at	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.canFed_at	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.run_stim	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.bitsToNat_lt	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.destuffN_five	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.bitsToNat_msbBits	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.can_tx_frame	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.flatMap_replicate_true	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.expand_lineOf_pad	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.canCols_get	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.bitsToNat_replicate	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.nodeRun_stuffed	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.bitsToNat_testBit	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.runState_ne	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.le_length_stuffFrom	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.length_frames	0	accepted	
+Corollary	Corollary.Proofs.Can	Corollary.Proofs.map_getD_range	0	accepted	
+Corollary	Corollary.Proofs.Crc	Corollary.Proofs.crc_unit_matches_usb	0	accepted	
+Corollary	Corollary.Proofs.Crc	Corollary.Proofs.crc_unit_crc5_usb	0	accepted	
+Corollary	Corollary.Proofs.Crc	Corollary.Proofs.crc_unit_crc15_can	0	accepted	
+Corollary	Corollary.Proofs.Crc	Corollary.Proofs.crc_unit_crc32	0	accepted	
+Corollary	Corollary.Proofs.Crc	Corollary.Proofs.crc_unit_crc7_mmc	0	accepted	
+Corollary	Corollary.Proofs.Crc	Corollary.Proofs.crc_unit_crc16_usb	0	accepted	
+Corollary	Corollary.Proofs.Crc	Corollary.Proofs.crc_unit_matches_can	0	accepted	
+Corollary	Corollary.Proofs.Crc	Corollary.Proofs.crcStep_usb	0	accepted	
+Corollary	Corollary.Proofs.Crc	Corollary.Proofs.crc_unit_crc8_smbus	0	accepted	
+Corollary	Corollary.Proofs.Crc	Corollary.Proofs.high_byte	0	accepted	
+Corollary	Corollary.Proofs.Crc	Corollary.Proofs.crcColumns_at	0	accepted	
+Corollary	Corollary.Proofs.Crc	Corollary.Proofs.low_byte	0	accepted	
+Corollary	Corollary.Proofs.Crc	Corollary.Proofs.crc_unit_crc16_modbus	0	accepted	
+Corollary	Corollary.Proofs.Crc	Corollary.Proofs.crcStep_can	0	accepted	
+Corollary	Corollary.Proofs.Crc	Corollary.Proofs.crcOnChip_of_check	0	accepted	
+Corollary	Corollary.Proofs.Crc	Corollary.Proofs.crcOnChip_pair	0	accepted	
+Corollary	Corollary.Proofs.Crc	Corollary.Proofs.get_feedAll	0	accepted	
+Corollary	Corollary.Proofs.I2c	Corollary.Proofs.I2cMaster.peer_at	0	accepted	
+Corollary	Corollary.Proofs.I2c	Corollary.Proofs.i2cTiming_expand	0	accepted	
+Corollary	Corollary.Proofs.I2c	Corollary.Proofs.i2c_read_receives	0	accepted	
+Corollary	Corollary.Proofs.I2c	Corollary.Proofs.i2cTimingRunAt_of_check	0	accepted	
+Corollary	Corollary.Proofs.I2c	Corollary.Proofs.padsTrace_run	0	accepted	
+Corollary	Corollary.Proofs.I2c	Corollary.Proofs.i2cWriteRunAt_of_check	0	accepted	
+Corollary	Corollary.Proofs.I2c	Corollary.Proofs.i2c_write_delivers	0	accepted	
+Corollary	Corollary.Proofs.I2c	Corollary.Proofs.i2cReadRunAt_of_check	0	accepted	
+Corollary	Corollary.Proofs.I2c	Corollary.Proofs.i2cRun_of_check	0	accepted	
+Corollary	Corollary.Proofs.I2c	Corollary.Proofs.busEvents_expand	0	accepted	
+Corollary	Corollary.Proofs.Uart	Corollary.Proofs.uart_rx_decodes_nominal	0	accepted	
+Corollary	Corollary.Proofs.Uart	Corollary.Proofs.uartTxExpected_eq	0	accepted	
+Corollary	Corollary.Proofs.Uart	Corollary.Proofs.uart_rx_rejects_bad_stop	0	accepted	
+Corollary	Corollary.Proofs.Uart	Corollary.Proofs.uart_rx_decodes_fast	0	accepted	
+Corollary	Corollary.Proofs.Uart	Corollary.Proofs.uartRxResult_of_check	0	accepted	
+Corollary	Corollary.Proofs.Uart	Corollary.Proofs.uart_rx_decodes_div1	0	accepted	
+Corollary	Corollary.Proofs.Uart	Corollary.Proofs.uart_rx_decodes_slow	0	accepted	
+Corollary	Corollary.Proofs.Uart	Corollary.Proofs.uart_full_duplex	0	accepted	
+Corollary	Corollary.Proofs.CrcUse	Corollary.Proofs.uart_rx_modbus	0	accepted	
+Corollary	Corollary.Proofs.CrcUse	Corollary.Proofs.i2c_pec_write	0	accepted	
+Corollary	Corollary.Proofs.CrcUse	Corollary.Proofs.i2c_pec_read	0	accepted	
+Corollary	Corollary.Proofs.Drives	Corollary.Proofs.forall_expand	0	accepted	
+Corollary	Corollary.Proofs.Drives	Corollary.Proofs.pinTrace_of_pinDrive	0	accepted	
+Corollary	Corollary.Proofs.Edges	Corollary.Proofs.flag_edgesSum	0	accepted	
+Corollary	Corollary.Proofs.Edges	Corollary.Proofs.edges_reports	0	accepted	
+Corollary	Corollary.Proofs.Edges	Corollary.Proofs.edgesSched_at	0	accepted	
+Corollary	Corollary.Proofs.Edges	Corollary.Proofs.edgesView_eq	0	accepted	
+Corollary	Corollary.Proofs.Edges	Corollary.Proofs.edgesOk_iff	0	accepted	
+Corollary	Corollary.Proofs.Edges	Corollary.Proofs.edgesView_ok	0	accepted	
+Corollary	Corollary.Proofs.Edges	Corollary.Proofs.edgesLevel_at	0	accepted	
+Corollary	Corollary.Proofs.Edges	Corollary.Proofs.edgesRun_sound	0	accepted	
+Corollary	Corollary.Proofs.I2cFast	Corollary.Proofs.i2c_fast_timing_div2	0	accepted	
+Corollary	Corollary.Proofs.I2cFast	Corollary.Proofs.i2c_fast_timing_div8	0	accepted	
+Corollary	Corollary.Proofs.I2cFast	Corollary.Proofs.i2c_fast_write_delivers_div2	0	accepted	
+Corollary	Corollary.Proofs.I2cFast	Corollary.Proofs.i2c_fast_read_receives_div2	0	accepted	
+Corollary	Corollary.Proofs.I2cRates	Corollary.Proofs.i2c_read_receives_div3	0	accepted	
+Corollary	Corollary.Proofs.I2cRates	Corollary.Proofs.i2c_read_receives_div8	0	accepted	
+Corollary	Corollary.Proofs.I2cRates	Corollary.Proofs.i2c_read_receives_div2	0	accepted	
+Corollary	Corollary.Proofs.I2cRates	Corollary.Proofs.i2c_write_delivers_div2	0	accepted	
+Corollary	Corollary.Proofs.I2cRates	Corollary.Proofs.i2c_write_delivers_div8	0	accepted	
+Corollary	Corollary.Proofs.I2cRates	Corollary.Proofs.i2c_write_delivers_div3	0	accepted	
+Corollary	Corollary.Proofs.I2cSniff	Corollary.Proofs.i2cSniffRun_of_check	0	accepted	
+Corollary	Corollary.Proofs.I2cSniff	Corollary.Proofs.i2c_sniff_read	0	accepted	
+Corollary	Corollary.Proofs.I2cSniff	Corollary.Proofs.i2c_sniff_write	0	accepted	
+Corollary	Corollary.Proofs.I2cSniff	Corollary.Proofs.i2c_sniff_restart	0	accepted	
+Corollary	Corollary.Proofs.I2cTiming	Corollary.Proofs.i2c_timing_div8_short	0	accepted	
+Corollary	Corollary.Proofs.I2cTiming	Corollary.Proofs.i2c_timing_div3	0	accepted	
+Corollary	Corollary.Proofs.I2cTiming	Corollary.Proofs.i2c_timing_div8	0	accepted	
+Corollary	Corollary.Proofs.Isa	Corollary.encode_decode_mov	0	accepted	
+Corollary	Corollary.Proofs.Isa	Corollary.encode_decode_set	0	accepted	
+Corollary	Corollary.Proofs.Isa	Corollary.word_split	0	accepted	
+Corollary	Corollary.Proofs.Isa	Corollary.encode_decode_out	0	accepted	
+Corollary	Corollary.Proofs.Isa	Corollary.encode_decode_push_pull	0	accepted	
+Corollary	Corollary.Proofs.Isa	Corollary.encode_decode_wait	0	accepted	
+Corollary	Corollary.Proofs.Isa	Corollary.encode_decode	0	accepted	
+Corollary	Corollary.Proofs.Isa	Corollary.encode_injective	0	accepted	
+Corollary	Corollary.Proofs.Isa	Corollary.decode_encode	0	accepted	
+Corollary	Corollary.Proofs.Isa	Corollary.decode_injective	0	accepted	
+Corollary	Corollary.Proofs.Isa	Corollary.encode_decode_irq	0	accepted	
+Corollary	Corollary.Proofs.Isa	Corollary.encode_decode_in	0	accepted	
+Corollary	Corollary.Proofs.Isa	Corollary.encode_decode_jmp	0	accepted	
+Corollary	Corollary.Proofs.Jtag	Corollary.Proofs.jtag_tdi	0	accepted	
+Corollary	Corollary.Proofs.Jtag	Corollary.Proofs.jtag_tdi_bits	0	accepted	
+Corollary	Corollary.Proofs.Jtag	Corollary.Proofs.jtag_tms_bits	0	accepted	
+Corollary	Corollary.Proofs.Jtag	Corollary.Proofs.jtag_tdi_bits_div1	0	accepted	
+Corollary	Corollary.Proofs.Jtag	Corollary.Proofs.jtag_loopback	0	accepted	
+Corollary	Corollary.Proofs.Jtag	Corollary.Proofs.jtag_loopback_div1_fails	0	accepted	
+Corollary	Corollary.Proofs.Jtag	Corollary.Proofs.jtag_bits_of_check	0	accepted	
+Corollary	Corollary.Proofs.Jtag	Corollary.Proofs.jtag_tms_bits_div1	0	accepted	
+Corollary	Corollary.Proofs.Nec	Corollary.Proofs.necRun_of_check	0	accepted	
+Corollary	Corollary.Proofs.Nec	Corollary.Proofs.nec_rx_no_margin	0	accepted	
+Corollary	Corollary.Proofs.Nec	Corollary.Proofs.necCheck_sound	0	accepted	
+Corollary	Corollary.Proofs.NecFast	Corollary.Proofs.nec_rx_decodes_fast	0	accepted	
+Corollary	Corollary.Proofs.NecNominal	Corollary.Proofs.nec_rx_decodes	0	accepted	
+Corollary	Corollary.Proofs.NecShipped	Corollary.Proofs.nec_rx_decodes_shipped	0	accepted	
+Corollary	Corollary.Proofs.NecSlow	Corollary.Proofs.nec_rx_decodes_slow	0	accepted	
+Corollary	Corollary.Proofs.Pioasm	Corollary.Proofs.Pioasm.spi_cpha0	0	accepted	
+Corollary	Corollary.Proofs.Pioasm	Corollary.Proofs.Pioasm.spi_cpha1	0	accepted	
+Corollary	Corollary.Proofs.Pioasm	Corollary.Proofs.Pioasm.shipped_words	0	accepted	
+Corollary	Corollary.Proofs.Pioasm	Corollary.Proofs.Pioasm.uart_rx	0	accepted	Corollary.Proofs.Pioasm.uart_rx
+Corollary	Corollary.Proofs.Pioasm	Corollary.Proofs.Pioasm.isa	0	accepted	
+Corollary	Corollary.Proofs.Pioasm	Corollary.Proofs.Pioasm.ws2812	0	accepted	
+Corollary	Corollary.Proofs.Pioasm	Corollary.Proofs.Pioasm.set_scl_sda	0	accepted	
+Corollary	Corollary.Proofs.Pioasm	Corollary.Proofs.Pioasm.usb_tx	0	accepted	
+Corollary	Corollary.Proofs.Pioasm	Corollary.Proofs.Pioasm.usb_edge	0	accepted	Corollary.Proofs.Pioasm.usb_edge
+Corollary	Corollary.Proofs.Pioasm	Corollary.Proofs.Pioasm.nec_rx	0	accepted	Corollary.Proofs.Pioasm.nec_rx
+Corollary	Corollary.Proofs.Pioasm	Corollary.Proofs.Pioasm.uart_tx	0	accepted	
+Corollary	Corollary.Proofs.Pioasm	Corollary.Proofs.Pioasm.usb_nrzi	0	accepted	Corollary.Proofs.Pioasm.usb_nrzi
+Corollary	Corollary.Proofs.Pioasm	Corollary.Proofs.Pioasm.i2c	0	accepted	Corollary.Proofs.Pioasm.i2c
+Corollary	Corollary.Proofs.Pioasm	Corollary.Proofs.Pioasm.words_of_output	0	accepted	
+Corollary	Corollary.Proofs.Ps2	Corollary.Proofs.ps2Result_of_check	0	accepted	
+Corollary	Corollary.Proofs.Ps2	Corollary.Proofs.ps2_rx_frame_div1	0	accepted	
+Corollary	Corollary.Proofs.Ps2	Corollary.Proofs.ps2_rx_frame	0	accepted	
+Corollary	Corollary.Proofs.Regression	Corollary.out_exec_ignores_outer_delay	0	accepted	
+Corollary	Corollary.Proofs.Regression	Corollary.automatic_fifo_stall_flags	0	accepted	
+Corollary	Corollary.Proofs.Regression	Corollary.sideset_has_priority	0	accepted	
+Corollary	Corollary.Proofs.Regression	Corollary.pull_autopull_fence	0	accepted	
+Corollary	Corollary.Proofs.Regression	Corollary.mov_exec_ignores_outer_delay	0	accepted	
+Corollary	Corollary.Proofs.Relocate	Corollary.Proofs.currentWord_moved	0	accepted	
+Corollary	Corollary.Proofs.Relocate	Corollary.Proofs.execOp_moved	0	accepted	
+Corollary	Corollary.Proofs.Relocate	Corollary.Proofs.tick_eq	0	accepted	
+Corollary	Corollary.Proofs.Relocate	Corollary.Proofs.autopullRefill_moved	0	accepted	
+Corollary	Corollary.Proofs.Relocate	Corollary.Proofs.tickTail_moved	0	accepted	
+Corollary	Corollary.Proofs.Relocate	Corollary.Proofs.i2c_relocatable	0	accepted	
+Corollary	Corollary.Proofs.Relocate	Corollary.Proofs.usbTx_fixed_origin	0	accepted	
+Corollary	Corollary.Proofs.Relocate	Corollary.Proofs.isPull_movedOp	0	accepted	
+Corollary	Corollary.Proofs.Relocate	Corollary.Proofs.pc_moved	0	accepted	
+Corollary	Corollary.Proofs.Relocate	Corollary.Proofs.tick_moved	0	accepted	
+Corollary	Corollary.Proofs.Relocate	Corollary.Proofs.movedOp_of_not_jmp	0	accepted	
+Corollary	Corollary.Proofs.Relocate	Corollary.Proofs.decode_relocate	0	accepted	
+Corollary	Corollary.Proofs.Spi	Corollary.Proofs.spi_link_exchange	0	accepted	
+Corollary	Corollary.Proofs.Spi	Corollary.Proofs.spi_modes_mosi_bits	0	accepted	
+Corollary	Corollary.Proofs.Spi	Corollary.Proofs.spi_modes_loopback	0	accepted	
+Corollary	Corollary.Proofs.Spi	Corollary.Proofs.spi_loopback_word_div3	0	accepted	
+Corollary	Corollary.Proofs.Spi	Corollary.Proofs.spi_link_miso	0	accepted	
+Corollary	Corollary.Proofs.Spi	Corollary.Proofs.changesWhileLow_expand	0	accepted	
+Corollary	Corollary.Proofs.Spi	Corollary.Proofs.spi_selected_div1	0	accepted	
+Corollary	Corollary.Proofs.Spi	Corollary.Proofs.spi_loopback_div1_fails	0	accepted	
+Corollary	Corollary.Proofs.Spi	Corollary.Proofs.spi_modes	0	accepted	
+Corollary	Corollary.Proofs.Spi	Corollary.Proofs.spi_link	0	accepted	
+Corollary	Corollary.Proofs.Swd	Corollary.Proofs.swdWrite_div1	0	accepted	
+Corollary	Corollary.Proofs.Swd	Corollary.Proofs.swd_write_wire_div1	0	accepted	
+Corollary	Corollary.Proofs.Swd	Corollary.Proofs.swdRead_div1	0	accepted	
+Corollary	Corollary.Proofs.Swd	Corollary.Proofs.swdRun_of_check	0	accepted	
+Corollary	Corollary.Proofs.Swd	Corollary.Proofs.swdRead_of_check	0	accepted	
+Corollary	Corollary.Proofs.Swd	Corollary.Proofs.swdWrite_of_check	0	accepted	
+Corollary	Corollary.Proofs.Swd	Corollary.Proofs.swd_read_returns	0	accepted	
+Corollary	Corollary.Proofs.Swd	Corollary.Proofs.swd_request_fields	0	accepted	
+Corollary	Corollary.Proofs.Swd	Corollary.Proofs.swd_read_wire	0	accepted	
+Corollary	Corollary.Proofs.Swd	Corollary.Proofs.runPads_eq	0	accepted	
+Corollary	Corollary.Proofs.Swd	Corollary.Proofs.swd_write_delivers	0	accepted	
+Corollary	Corollary.Proofs.Swd	Corollary.Proofs.levelsBeforeRises_expand	0	accepted	
+Corollary	Corollary.Proofs.Swd	Corollary.Proofs.swdRead_div2	0	accepted	
+Corollary	Corollary.Proofs.Swd	Corollary.Proofs.swd_write_delivers_div1	0	accepted	
+Corollary	Corollary.Proofs.Swd	Corollary.Proofs.swdWrite_div2	0	accepted	
+Corollary	Corollary.Proofs.Swd	Corollary.Proofs.swd_read_wire_div1	0	accepted	
+Corollary	Corollary.Proofs.Swd	Corollary.Proofs.swd_write_wire	0	accepted	
+Corollary	Corollary.Proofs.Swd	Corollary.Proofs.swd_read_returns_div1	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.scanT_ready	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.St.next_wait	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.cyc_chip	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.hostWrite_clkdiv_chip	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.cyc_chip_write	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.St.next_setTx	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.feed_idling	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.St.exec_pull	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.execOp_setTx	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.uartTxStart_eq_at	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.machines_chip	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.tick_pull	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.uart_tx_frame_div3	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.uart_tx_paced	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.Core.ready_iff	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.idleEnv_pads	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.tick_pins	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.feed_add	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.scanPull_ticks	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.step_none	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.seg_stretch	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.scan_wait	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.pinTrace_runHostAux	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.St.push_fed_nil	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.sent_eq_nil	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.SMState.divCount_eta	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.uart_tx_frame_div1	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.runCollectAux_eq	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.SMConfig.div_ofNat	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.flatMap_replicate	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.tick_clkdiv	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.scan_ticks	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.St.cyc_pull	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.St.next_pull	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.byte_split	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.St.pulls_withClkdiv	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.St.next_tick	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.forall_byte	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.step_write	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.outputs_chip	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.tick_setTx	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.feed_byte	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.sent_add	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.scan_add	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.cert	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.runOpsAux_eq	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.St.lvl_fed	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.SMConfig.div_pos	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.sent_none	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.St.push_setTx	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.runCollect_eq	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.seg_frames	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.feed_idle	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.St.exec_setTx	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.feed_scanPull	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.lvl_idle	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.forall_nibble	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.scan_tick	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.feed_scan	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.execOp_pins	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.hostWrite_chip	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.pinTrace_runHost	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.St.cyc_quiet	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.stream	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.uart_tx_stream	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.St.quiet_withClkdiv	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.idling_next	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.uart_tx_frame	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.bootSt_push	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.feed_stream	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.sent_paced	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.UartTx.scanPullT_some	0	accepted	
+Corollary	Corollary.Proofs.UartStream	Corollary.Proofs.runOps_eq	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.usbPops	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.usbTxRuns_eq	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.usb_rx_fast	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.usbStuff_eq	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.step_sm	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.usbRecv_of_check	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.usb_rx_slow	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.usbSend_all	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.usbHolds_sound	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.usb_loopback	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.tick_push_rx	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.lsbBits_append	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.usbSend_of_check	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.usbSend_eq	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.stepSM_sm_ne	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.stepSM_rx	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.usbDataSymbols_eq	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.usbHostCollect_eq	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.usbRx_bytes	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.usbTxWave_eq	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.step_size	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.crc16_eq	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.usbDriven_drive	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.usbRecv_all	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.natBeq_eq	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.push_rx	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.usbPacketBytes_eq	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.usbCrcFrom_eq	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.usb_tx_bus	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.usbNrzi_eq	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.usbSame_eq	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.usb_rx_nominal	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.bytesOfBitsLsb_cons	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.usbRecv_eq	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.addr_count	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.bytesOfBitsLsb_short	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.usb_rx_margin_slow	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.usb_rx_margin_fast	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.usb_rx_stuffing	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.stepSM_size	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.usbSenders_at	0	accepted	
+Corollary	Corollary.Proofs.Usb	Corollary.Proofs.usbSchedFrom_eq	0	accepted	
+Corollary	Corollary.Proofs.Ws2812	Corollary.Proofs.ws2812_drives_div3	0	accepted	
+Corollary	Corollary.Proofs.Ws2812	Corollary.Proofs.ws2812_drives_div1	0	accepted	
+Corollary	Corollary.Proofs.Ws2812	Corollary.Proofs.ws2812Expected_eq	0	accepted	
+Corollary	Corollary.Proofs.Ws2812	Corollary.Proofs.ws2812_drives_of_check	0	accepted	
+Corollary	Corollary.Proofs.Ws2812	Corollary.Proofs.ws2812_waveform_div1	0	accepted	
+Corollary	Corollary.Proofs.Ws2812	Corollary.Proofs.ws2812_waveform_div3	0	accepted	
+Corollary	Corollary.Tick	Corollary.ChipState.step_eq	0	accepted	
+KernelProofs	KernelProofs	Corollary.Proofs.uart_tx_frame_div1_kernel	0	accepted	
+KernelProofs	KernelProofs	Corollary.Proofs.uart_tx_frame_div3_kernel	0	accepted	
+Rtl	Rtl.BridgeA	Rtl.Bridge.crcFeed_eq	0	accepted	
+Rtl	Rtl.BridgeA	Rtl.Bridge.rotl_eq	0	accepted	
+Rtl	Rtl.BridgeA	Rtl.Bridge.crcStep_eq	0	accepted	
+Rtl	Rtl.BridgeA	Rtl.Bridge.sub32'	0	accepted	
+Rtl	Rtl.BridgeA	Rtl.Bridge.flag_eq	0	accepted	
+Rtl	Rtl.BridgeA	Rtl.Bridge.irqIndex_eq	0	accepted	
+Rtl	Rtl.BridgeA	Rtl.Bridge.setFlag_eq	0	accepted	
+Rtl	Rtl.BridgeA	Rtl.Bridge.thr_toNat	0	accepted	
+Rtl	Rtl.BridgeA	Rtl.Bridge.rotr_eq	0	accepted	
+Rtl	Rtl.BridgeA	Rtl.Bridge.lowMask_eq	0	accepted	
+Rtl	Rtl.BridgeA	Rtl.Bridge.thresh_le	0	accepted	
+Rtl	Rtl.BridgeA	Rtl.Bridge.clearFlag_eq	0	accepted	
+Rtl	Rtl.BridgeA	Rtl.Bridge.writePins_eq	0	accepted	
+Rtl	Rtl.BridgeA	Rtl.Bridge.thr_toNat'	0	accepted	
+Rtl	Rtl.BridgeA	Rtl.Bridge.readPin_eq	0	accepted	
+Rtl	Rtl.BridgeA	Rtl.Bridge.shiftIn_eq	0	accepted	
+Rtl	Rtl.BridgeA	Rtl.Bridge.sub32	0	accepted	
+Rtl	Rtl.BridgeA	Rtl.Bridge.outBits_eq	0	accepted	
+Rtl	Rtl.BridgeA	Rtl.Bridge.bitCount_le	0	accepted	
+Rtl	Rtl.BridgeA	Rtl.Bridge.sat32_toNat	0	accepted	
+Rtl	Rtl.BridgeA	Rtl.Bridge.readPin_add	0	accepted	
+Rtl	Rtl.BridgeA	Rtl.Bridge.outRest_eq	0	accepted	
+Rtl	Rtl.BridgeA	Rtl.Bridge.bit1	0	accepted	
+Rtl	Rtl.BridgeB	Rtl.Bridge.bv3	0	accepted	
+Rtl	Rtl.BridgeB	Rtl.Bridge.execSet_eq	0	accepted	
+Rtl	Rtl.BridgeB	Rtl.Bridge.writeSet_eq	0	accepted	
+Rtl	Rtl.BridgeB	Rtl.Bridge.outCount_toNat	0	accepted	
+Rtl	Rtl.BridgeB	Rtl.Bridge.execIrq_eq	0	accepted	
+Rtl	Rtl.BridgeB	Rtl.Bridge.writeOut_eq	0	accepted	
+Rtl	Rtl.BridgeB	Rtl.Bridge.execJmp_eq	0	accepted	
+Rtl	Rtl.BridgeB	Rtl.Bridge.ite_decide	0	accepted	
+Rtl	Rtl.BridgeB	Rtl.Bridge.execPush_eq	0	accepted	
+Rtl	Rtl.BridgeB	Rtl.Bridge.sideCount_toNat	0	accepted	
+Rtl	Rtl.BridgeB	Rtl.Bridge.execWait_eq	0	accepted	
+Rtl	Rtl.BridgeB	Rtl.Bridge.setCount_toNat	0	accepted	
+Rtl	Rtl.BridgeB	Rtl.Bridge.bv2	0	accepted	
+Rtl	Rtl.BridgeC	Rtl.Bridge.execIn_eq	0	accepted	
+Rtl	Rtl.BridgeC	Rtl.Bridge.inPins_eq	0	accepted	
+Rtl	Rtl.BridgeC	Rtl.Bridge.execOut_eq	0	accepted	
+Rtl	Rtl.BridgeC	Rtl.Bridge.execPull_eq	0	accepted	
+Rtl	Rtl.BridgeD	Rtl.Bridge.applySideSet_eq	0	accepted	
+Rtl	Rtl.BridgeD	Rtl.Bridge.split_table	0	accepted	
+Rtl	Rtl.BridgeD	Rtl.Bridge.execMov_eq	0	accepted	
+Rtl	Rtl.BridgeD	Rtl.Bridge.split_eq	0	accepted	
+Rtl	Rtl.BridgeD	Rtl.Bridge.side_other	0	accepted	
+Rtl	Rtl.BridgeE	Rtl.Bridge.isPull_eq	0	accepted	
+Rtl	Rtl.BridgeE	Rtl.Bridge.execOp_eq	0	accepted	
+Rtl	Rtl.BridgeE	Rtl.Bridge.execOp_pull	0	accepted	
+Rtl	Rtl.BridgeE	Rtl.Bridge.txPop_keep	0	accepted	
+Rtl	Rtl.BridgeF	Rtl.Bridge.attempt_eq	0	accepted	
+Rtl	Rtl.BridgeF	Rtl.Bridge.refill_eq	0	accepted	
+Rtl	Rtl.BridgeF	Rtl.Bridge.status_eq	0	accepted	
+Rtl	Rtl.BridgeF	Rtl.Bridge.refills_eq	0	accepted	
+Rtl	Rtl.BridgeG	Rtl.Bridge.rxOf_fresh	0	accepted	
+Rtl	Rtl.BridgeG	Rtl.Bridge.tick_def	0	accepted	
+Rtl	Rtl.BridgeG	Rtl.Bridge.word_eq	0	accepted	
+Rtl	Rtl.BridgeG	Rtl.Bridge.tick_eq	0	accepted	
+Rtl	Rtl.BridgeH	Rtl.Bridge.stepSM_def	0	accepted	
+Rtl	Rtl.BridgeH	Rtl.Bridge.cfgM_eq	0	accepted	
+Rtl	Rtl.BridgeH	Rtl.Bridge.full_iff	0	accepted	
+Rtl	Rtl.BridgeH	Rtl.Bridge.b0	0	accepted	
+Rtl	Rtl.BridgeH	Rtl.Bridge.sees_of_ports	0	accepted	
+Rtl	Rtl.BridgeH	Rtl.Bridge.drop_level	0	accepted	
+Rtl	Rtl.BridgeH	Rtl.Bridge.b_ofBool	0	accepted	
+Rtl	Rtl.BridgeH	Rtl.Bridge.level_pos	0	accepted	
+Rtl	Rtl.BridgeH	Rtl.Bridge.core_eq	0	accepted	
+Rtl	Rtl.BridgeH	Rtl.Bridge.b1	0	accepted	
+Rtl	Rtl.BridgeI	Rtl.Bridge.next_eq	0	accepted	
+Rtl	Rtl.BridgeI	Rtl.Bridge.fd0	0	accepted	
+Rtl	Rtl.BridgeI	Rtl.Bridge.core_pop	0	accepted	
+Rtl	Rtl.BridgeI	Rtl.Bridge.div_eq	0	accepted	
+Rtl	Rtl.BridgeI	Rtl.Bridge.fdk	0	accepted	
+Rtl	Rtl.BridgeJ	Rtl.Bridge.invF_reset	0	accepted	
+Rtl	Rtl.BridgeJ	Rtl.Bridge.bv1	0	accepted	
+Rtl	Rtl.BridgeJ	Rtl.Bridge.fifo_eq	0	accepted	
+Rtl	Rtl.BridgeJ	Rtl.Bridge.absF_reset	0	accepted	
+Rtl	Rtl.BridgeJ	Rtl.Bridge.inv_eq	0	accepted	
+Rtl	Rtl.BridgeJ	Rtl.Bridge.level_eq	0	accepted	
+Rtl	Rtl.BridgeJ	Rtl.Bridge.cnt5	0	accepted	
+Rtl	Rtl.BridgeJ	Rtl.Bridge.full_eq	0	accepted	
+Rtl	Rtl.BridgeJ	Rtl.Bridge.empty_eq	0	accepted	
+Rtl	Rtl.BridgeJ	Rtl.Bridge.out_eq	0	accepted	
+Rtl	Rtl.ChipA	Rtl.Chip.pre_mk	0	accepted	
+Rtl	Rtl.ChipA	Rtl.Chip.imemFn_mk	0	accepted	
+Rtl	Rtl.ChipW0	Rtl.Chip.w_7	0	accepted	
+Rtl	Rtl.ChipW0	Rtl.Chip.w_13	0	accepted	
+Rtl	Rtl.ChipW0	Rtl.Chip.w_31	0	accepted	
+Rtl	Rtl.ChipW0	Rtl.Chip.w_61	0	accepted	
+Rtl	Rtl.ChipW0	Rtl.Chip.w_1	0	accepted	
+Rtl	Rtl.ChipW0	Rtl.Chip.w_43	0	accepted	
+Rtl	Rtl.ChipW0	Rtl.Chip.w_49	0	accepted	
+Rtl	Rtl.ChipW0	Rtl.Chip.w_37	0	accepted	
+Rtl	Rtl.ChipW0	Rtl.Chip.w_55	0	accepted	
+Rtl	Rtl.ChipW0	Rtl.Chip.w_19	0	accepted	
+Rtl	Rtl.ChipW0	Rtl.Chip.w_25	0	accepted	
+Rtl	Rtl.ChipW1	Rtl.Chip.w_20	0	accepted	
+Rtl	Rtl.ChipW1	Rtl.Chip.w_44	0	accepted	
+Rtl	Rtl.ChipW1	Rtl.Chip.w_32	0	accepted	
+Rtl	Rtl.ChipW1	Rtl.Chip.w_2	0	accepted	
+Rtl	Rtl.ChipW1	Rtl.Chip.w_50	0	accepted	
+Rtl	Rtl.ChipW1	Rtl.Chip.w_56	0	accepted	
+Rtl	Rtl.ChipW1	Rtl.Chip.w_62	0	accepted	
+Rtl	Rtl.ChipW1	Rtl.Chip.w_26	0	accepted	
+Rtl	Rtl.ChipW1	Rtl.Chip.w_8	0	accepted	
+Rtl	Rtl.ChipW1	Rtl.Chip.w_38	0	accepted	
+Rtl	Rtl.ChipW1	Rtl.Chip.w_14	0	accepted	
+Rtl	Rtl.ChipW2	Rtl.Chip.w_3	0	accepted	
+Rtl	Rtl.ChipW2	Rtl.Chip.w_51	0	accepted	
+Rtl	Rtl.ChipW2	Rtl.Chip.w_63	0	accepted	
+Rtl	Rtl.ChipW2	Rtl.Chip.w_27	0	accepted	
+Rtl	Rtl.ChipW2	Rtl.Chip.w_9	0	accepted	
+Rtl	Rtl.ChipW2	Rtl.Chip.w_15	0	accepted	
+Rtl	Rtl.ChipW2	Rtl.Chip.w_57	0	accepted	
+Rtl	Rtl.ChipW2	Rtl.Chip.w_39	0	accepted	
+Rtl	Rtl.ChipW2	Rtl.Chip.w_21	0	accepted	
+Rtl	Rtl.ChipW2	Rtl.Chip.w_33	0	accepted	
+Rtl	Rtl.ChipW2	Rtl.Chip.w_45	0	accepted	
+Rtl	Rtl.ChipW3	Rtl.Chip.w_10	0	accepted	
+Rtl	Rtl.ChipW3	Rtl.Chip.w_28	0	accepted	
+Rtl	Rtl.ChipW3	Rtl.Chip.w_22	0	accepted	
+Rtl	Rtl.ChipW3	Rtl.Chip.w_4	0	accepted	
+Rtl	Rtl.ChipW3	Rtl.Chip.w_34	0	accepted	
+Rtl	Rtl.ChipW3	Rtl.Chip.w_52	0	accepted	
+Rtl	Rtl.ChipW3	Rtl.Chip.w_46	0	accepted	
+Rtl	Rtl.ChipW3	Rtl.Chip.w_40	0	accepted	
+Rtl	Rtl.ChipW3	Rtl.Chip.w_58	0	accepted	
+Rtl	Rtl.ChipW3	Rtl.Chip.w_16	0	accepted	
+Rtl	Rtl.ChipW4	Rtl.Chip.w_35	0	accepted	
+Rtl	Rtl.ChipW4	Rtl.Chip.w_47	0	accepted	
+Rtl	Rtl.ChipW4	Rtl.Chip.w_53	0	accepted	
+Rtl	Rtl.ChipW4	Rtl.Chip.w_5	0	accepted	
+Rtl	Rtl.ChipW4	Rtl.Chip.w_59	0	accepted	
+Rtl	Rtl.ChipW4	Rtl.Chip.w_11	0	accepted	
+Rtl	Rtl.ChipW4	Rtl.Chip.w_23	0	accepted	
+Rtl	Rtl.ChipW4	Rtl.Chip.w_29	0	accepted	
+Rtl	Rtl.ChipW4	Rtl.Chip.w_17	0	accepted	
+Rtl	Rtl.ChipW4	Rtl.Chip.w_41	0	accepted	
+Rtl	Rtl.ChipW5	Rtl.Chip.w_36	0	accepted	
+Rtl	Rtl.ChipW5	Rtl.Chip.w_30	0	accepted	
+Rtl	Rtl.ChipW5	Rtl.Chip.w_42	0	accepted	
+Rtl	Rtl.ChipW5	Rtl.Chip.w_60	0	accepted	
+Rtl	Rtl.ChipW5	Rtl.Chip.w_12	0	accepted	
+Rtl	Rtl.ChipW5	Rtl.Chip.w_24	0	accepted	
+Rtl	Rtl.ChipW5	Rtl.Chip.w_54	0	accepted	
+Rtl	Rtl.ChipW5	Rtl.Chip.w_18	0	accepted	
+Rtl	Rtl.ChipW5	Rtl.Chip.w_6	0	accepted	
+Rtl	Rtl.ChipW5	Rtl.Chip.w_48	0	accepted	
+Rtl	Rtl.ChipB	Rtl.Chip.imem_keep	0	accepted	
+Rtl	Rtl.ChipB	Rtl.Chip.high	0	accepted	
+Rtl	Rtl.ChipB	Rtl.Chip.post_mk	0	accepted	
+Rtl	Rtl.ChipB	Rtl.Chip.w_0	0	accepted	
+Rtl	Rtl.ChipB	Rtl.Chip.imem_write	0	accepted	
+Rtl	Rtl.ChipB	Rtl.Chip.small	0	accepted	
+Rtl	Rtl.PinsRel	Rtl.Chip.execOp_same	1	accepted	
+Rtl	Rtl.PinsRel	Rtl.Chip.writePins_same	1	accepted	
+Rtl	Rtl.PinsRel	Rtl.Chip.sideSet_same	1	accepted	
+Rtl	Rtl.PinsRel	Rtl.Chip.clockM_same	1	accepted	
+Rtl	Rtl.PinsRel	Rtl.Chip.tick_same	1	accepted	
+Rtl	Rtl.PinsRel	Rtl.Chip.Same.trans	0	accepted	
+Rtl	Rtl.PinsRel	Rtl.Chip.SameR.ite	0	accepted	
+Rtl	Rtl.PinsRel	Rtl.Chip.Same.refl	0	accepted	
+Rtl	Rtl.PinsRel	Rtl.Chip.Same.ite	0	accepted	
+Rtl	Rtl.TopEq0	Rtl.TopEq.o_sm_2_u_sm_rxf_re	1	accepted	
+Rtl	Rtl.TopEq0	Rtl.TopEq.next_imem_20	1	accepted	
+Rtl	Rtl.TopEq0	Rtl.TopEq.next_imem_0	1	accepted	
+Rtl	Rtl.TopEq0	Rtl.TopEq.next_oe_inv	1	accepted	
+Rtl	Rtl.TopEq0	Rtl.TopEq.next_cfg_pinctrl_1	1	accepted	
+Rtl	Rtl.TopEq0	Rtl.TopEq.next_cfg_crcpoly_0	1	accepted	
+Rtl	Rtl.TopEq0	Rtl.TopEq.o_sm_2_u_sm_host_pc_we	1	accepted	
+Rtl	Rtl.TopEq0	Rtl.TopEq.o_sm_0_u_sm_host_pc_we	1	accepted	
+Rtl	Rtl.TopEq0	Rtl.TopEq.next_imem_12	1	accepted	
+Rtl	Rtl.TopEq0	Rtl.TopEq.o_sm_1_u_sm_host_crc_we	1	accepted	
+Rtl	Rtl.TopEq0	Rtl.TopEq.next_cfg_shiftctrl_2	1	accepted	
+Rtl	Rtl.TopEq0	Rtl.TopEq.o_uio_oe	0	accepted	
+Rtl	Rtl.TopEq0	Rtl.TopEq.next_sync1	0	accepted	
+Rtl	Rtl.TopEq0	Rtl.TopEq.o_sm_1_u_sm_pins_in	1	accepted	
+Rtl	Rtl.TopEq0	Rtl.TopEq.o_sm_1_u_sm_clkdiv_restart	1	accepted	
+Rtl	Rtl.TopEq0	Rtl.TopEq.next_cfg_clkdiv_0	1	accepted	
+Rtl	Rtl.TopEq0	Rtl.TopEq.next_cfg_execctrl_3	1	accepted	
+Rtl	Rtl.TopEq0	Rtl.TopEq.next_imem_28	1	accepted	
+Rtl	Rtl.TopEq0	Rtl.TopEq.o_sm_0_u_sm_rxf_re	1	accepted	
+Rtl	Rtl.TopEq0	Rtl.TopEq.next_imem_16	1	accepted	
+Rtl	Rtl.TopEq0	Rtl.TopEq.next_imem_8	1	accepted	
+Rtl	Rtl.TopEq0	Rtl.TopEq.next_imem_24	1	accepted	
+Rtl	Rtl.TopEq0	Rtl.TopEq.next_pins_out	0	accepted	
+Rtl	Rtl.TopEq0	Rtl.TopEq.next_imem_4	1	accepted	
+Rtl	Rtl.TopEq1	Rtl.TopEq.next_imem_9	1	accepted	
+Rtl	Rtl.TopEq1	Rtl.TopEq.next_out_inv	1	accepted	
+Rtl	Rtl.TopEq1	Rtl.TopEq.next_cfg_execctrl_0	1	accepted	
+Rtl	Rtl.TopEq1	Rtl.TopEq.next_imem_5	1	accepted	
+Rtl	Rtl.TopEq1	Rtl.TopEq.next_imem_17	1	accepted	
+Rtl	Rtl.TopEq1	Rtl.TopEq.o_sm_2_u_sm_imem_data	1	accepted	
+Rtl	Rtl.TopEq1	Rtl.TopEq.o_uo_out	0	accepted	
+Rtl	Rtl.TopEq1	Rtl.TopEq.next_imem_13	1	accepted	
+Rtl	Rtl.TopEq1	Rtl.TopEq.o_sm_2_u_sm_host_exec_we	1	accepted	
+Rtl	Rtl.TopEq1	Rtl.TopEq.o_sm_0_u_sm_imem_data	1	accepted	
+Rtl	Rtl.TopEq1	Rtl.TopEq.o_sm_1_u_sm_txf_we	1	accepted	
+Rtl	Rtl.TopEq1	Rtl.TopEq.next_cfg_crcpoly_1	1	accepted	
+Rtl	Rtl.TopEq1	Rtl.TopEq.next_pins_dir	0	accepted	
+Rtl	Rtl.TopEq1	Rtl.TopEq.o_sm_0_u_sm_host_exec_we	1	accepted	
+Rtl	Rtl.TopEq1	Rtl.TopEq.next_cfg_pinctrl_2	1	accepted	
+Rtl	Rtl.TopEq1	Rtl.TopEq.next_cfg_shiftctrl_3	1	accepted	
+Rtl	Rtl.TopEq1	Rtl.TopEq.next_imem_1	1	accepted	
+Rtl	Rtl.TopEq1	Rtl.TopEq.next_imem_29	1	accepted	
+Rtl	Rtl.TopEq1	Rtl.TopEq.next_imem_21	1	accepted	
+Rtl	Rtl.TopEq1	Rtl.TopEq.o_sm_1_u_sm_fdebug_clr	1	accepted	
+Rtl	Rtl.TopEq1	Rtl.TopEq.next_imem_25	1	accepted	
+Rtl	Rtl.TopEq1	Rtl.TopEq.next_cfg_clkdiv_1	1	accepted	
+Rtl	Rtl.TopEq1	Rtl.TopEq.o_sm_2_u_sm_restart	1	accepted	
+Rtl	Rtl.TopEq1	Rtl.TopEq.o_sm_0_u_sm_restart	1	accepted	
+Rtl	Rtl.TopEq2	Rtl.TopEq.next_imem_6	1	accepted	
+Rtl	Rtl.TopEq2	Rtl.TopEq.next_imem_22	1	accepted	
+Rtl	Rtl.TopEq2	Rtl.TopEq.next_cfg_clkdiv_2	1	accepted	
+Rtl	Rtl.TopEq2	Rtl.TopEq.o_sm_0_u_sm_clkdiv_restart	1	accepted	
+Rtl	Rtl.TopEq2	Rtl.TopEq.next_imem_14	1	accepted	
+Rtl	Rtl.TopEq2	Rtl.TopEq.next_cfg_execctrl_1	1	accepted	
+Rtl	Rtl.TopEq2	Rtl.TopEq.next_imem_30	1	accepted	
+Rtl	Rtl.TopEq2	Rtl.TopEq.next_imem_18	1	accepted	
+Rtl	Rtl.TopEq2	Rtl.TopEq.next_ch_irq_0	1	accepted	
+Rtl	Rtl.TopEq2	Rtl.TopEq.next_cfg_crcpoly_2	1	accepted	
+Rtl	Rtl.TopEq2	Rtl.TopEq.o_sm_2_u_sm_host_crc_we	1	accepted	
+Rtl	Rtl.TopEq2	Rtl.TopEq.o_sm_2_u_sm_pins_in	1	accepted	
+Rtl	Rtl.TopEq2	Rtl.TopEq.o_sm_2_u_sm_clkdiv_restart	1	accepted	
+Rtl	Rtl.TopEq2	Rtl.TopEq.o_sm_1_u_sm_rxf_re	1	accepted	
+Rtl	Rtl.TopEq2	Rtl.TopEq.next_cfg_pinctrl_3	1	accepted	
+Rtl	Rtl.TopEq2	Rtl.TopEq.next_cfg_shiftctrl_0	1	accepted	
+Rtl	Rtl.TopEq2	Rtl.TopEq.next_in_inv	1	accepted	
+Rtl	Rtl.TopEq2	Rtl.TopEq.o_sm_0_u_sm_host_crc_we	1	accepted	
+Rtl	Rtl.TopEq2	Rtl.TopEq.next_imem_2	1	accepted	
+Rtl	Rtl.TopEq2	Rtl.TopEq.o_sm_0_u_sm_pins_in	1	accepted	
+Rtl	Rtl.TopEq2	Rtl.TopEq.next_imem_10	1	accepted	
+Rtl	Rtl.TopEq2	Rtl.TopEq.o_sm_1_u_sm_host_pc_we	1	accepted	
+Rtl	Rtl.TopEq2	Rtl.TopEq.next_imem_26	1	accepted	
+Rtl	Rtl.TopEq3	Rtl.TopEq.next_imem_3	1	accepted	
+Rtl	Rtl.TopEq3	Rtl.TopEq.o_sm_0_u_sm_txf_we	1	accepted	
+Rtl	Rtl.TopEq3	Rtl.TopEq.next_imem_27	1	accepted	
+Rtl	Rtl.TopEq3	Rtl.TopEq.o_uio_out	0	accepted	
+Rtl	Rtl.TopEq3	Rtl.TopEq.next_imem_7	1	accepted	
+Rtl	Rtl.TopEq3	Rtl.TopEq.o_sm_2_u_sm_fdebug_clr	1	accepted	
+Rtl	Rtl.TopEq3	Rtl.TopEq.next_imem_19	1	accepted	
+Rtl	Rtl.TopEq3	Rtl.TopEq.o_sm_1_u_sm_restart	1	accepted	
+Rtl	Rtl.TopEq3	Rtl.TopEq.next_cfg_clkdiv_3	1	accepted	
+Rtl	Rtl.TopEq3	Rtl.TopEq.next_cfg_pinctrl_0	1	accepted	
+Rtl	Rtl.TopEq3	Rtl.TopEq.next_imem_15	1	accepted	
+Rtl	Rtl.TopEq3	Rtl.TopEq.o_sm_1_u_sm_host_exec_we	1	accepted	
+Rtl	Rtl.TopEq3	Rtl.TopEq.o_sm_2_u_sm_txf_we	1	accepted	
+Rtl	Rtl.TopEq3	Rtl.TopEq.next_cfg_shiftctrl_1	1	accepted	
+Rtl	Rtl.TopEq3	Rtl.TopEq.next_cfg_execctrl_2	1	accepted	
+Rtl	Rtl.TopEq3	Rtl.TopEq.next_sync2	0	accepted	
+Rtl	Rtl.TopEq3	Rtl.TopEq.next_sm_enable	1	accepted	
+Rtl	Rtl.TopEq3	Rtl.TopEq.next_imem_31	1	accepted	
+Rtl	Rtl.TopEq3	Rtl.TopEq.o_sm_0_u_sm_fdebug_clr	1	accepted	
+Rtl	Rtl.TopEq3	Rtl.TopEq.o_sm_1_u_sm_imem_data	1	accepted	
+Rtl	Rtl.TopEq3	Rtl.TopEq.next_imem_11	1	accepted	
+Rtl	Rtl.TopEq3	Rtl.TopEq.next_cfg_crcpoly_3	1	accepted	
+Rtl	Rtl.TopEq3	Rtl.TopEq.next_imem_23	1	accepted	
+Rtl	Rtl.ChipC	Rtl.Chip.eb	0	accepted	
+Rtl	Rtl.ChipC	Rtl.Chip.b_ex	0	accepted	
+Rtl	Rtl.ChipC	Rtl.Chip.drives	0	accepted	
+Rtl	Rtl.ChipC	Rtl.Chip.cfg_eq	16	accepted	
+Rtl	Rtl.ChipC	Rtl.Chip.run_mk	0	accepted	
+Rtl	Rtl.ChipC	Rtl.Chip.reg_eq	0	accepted	
+Rtl	Rtl.ChipC	Rtl.Chip.exec_trunc	7	accepted	
+Rtl	Rtl.ChipC	Rtl.Chip.fetch_eq	0	accepted	
+Rtl	Rtl.ChipC	Rtl.Chip.shift_trunc	9	accepted	
+Rtl	Rtl.SpecSimp	Rtl.Spec.tick_snd	0	accepted	
+Rtl	Rtl.SpecSimp	Rtl.Spec.tick_fst	0	accepted	
+Rtl	Rtl.SpecSimp	Rtl.Spec.fst_ite	0	accepted	
+Rtl	Rtl.SpecSimp	Rtl.Spec.core_snd	0	accepted	
+Rtl	Rtl.SpecSimp	Rtl.Spec.core_fst	0	accepted	
+Rtl	Rtl.SpecSimp	Rtl.Spec.snd_ite	0	accepted	
+Rtl	Rtl.Sm0_a	Rtl.Sm0Eq.exec_pending	1	accepted	
+Rtl	Rtl.Sm0_a	Rtl.Sm0Eq.delay	1	accepted	
+Rtl	Rtl.Sm0_a	Rtl.Sm0Eq.exec_valid	1	accepted	
+Rtl	Rtl.Sm0_a	Rtl.Sm0Eq.host_exec	1	accepted	
+Rtl	Rtl.Sm0_a	Rtl.Sm0Eq.pc	1	accepted	
+Rtl	Rtl.Sm0_a	Rtl.Sm0Eq.irq_set_done	1	accepted	
+Rtl	Rtl.Sm0_b	Rtl.Sm0Eq.stalled	1	accepted	
+Rtl	Rtl.Sm0_b	Rtl.Sm0Eq.out_u_tx_pop	1	accepted	
+Rtl	Rtl.Sm0_b	Rtl.Sm0Eq.out_irq_o	1	accepted	
+Rtl	Rtl.Sm0_b	Rtl.Sm0Eq.out_rxf_rdata	0	accepted	
+Rtl	Rtl.Sm0_b	Rtl.Sm0Eq.isr_cnt	1	accepted	
+Rtl	Rtl.Sm0_b	Rtl.Sm0Eq.f_txstall	1	accepted	
+Rtl	Rtl.Sm0_b	Rtl.Sm0Eq.out_instr_o	0	accepted	
+Rtl	Rtl.Sm0_b	Rtl.Sm0Eq.out_u_rx_push	1	accepted	
+Rtl	Rtl.Sm0_b	Rtl.Sm0Eq.out_u_rx_pop	1	accepted	
+Rtl	Rtl.Sm0_b	Rtl.Sm0Eq.out_u_tx_push	1	accepted	
+Rtl	Rtl.Sm0_b	Rtl.Sm0Eq.f_rxunder	1	accepted	
+Rtl	Rtl.Sm0_b	Rtl.Sm0Eq.osr_cnt	1	accepted	
+Rtl	Rtl.Sm0_b	Rtl.Sm0Eq.f_rxstall	1	accepted	
+Rtl	Rtl.Sm0_b	Rtl.Sm0Eq.div_count	1	accepted	
+Rtl	Rtl.Sm0_b	Rtl.Sm0Eq.f_txover	1	accepted	
+Rtl	Rtl.Sm0_c	Rtl.Sm0Eq.x	1	accepted	
+Rtl	Rtl.Sm0_c	Rtl.Sm0Eq.y	1	accepted	
+Rtl	Rtl.Sm0_d	Rtl.Sm0Eq.isr	1	accepted	
+Rtl	Rtl.Sm0_e	Rtl.Sm0Eq.osr	1	accepted	
+Rtl	Rtl.Sm0_f	Rtl.Sm0Eq.crc	1	accepted	
+Rtl	Rtl.Sm0_g	Rtl.Sm0Eq.out_pins_dir_o	1	accepted	
+Rtl	Rtl.Sm0_g	Rtl.Sm0Eq.out_pins_out_o	1	accepted	
+Rtl	Rtl.Sm0_h	Rtl.Sm0Eq.out_u_rx_wdata	1	accepted	
+Rtl	Rtl.Sm1_a	Rtl.Sm1Eq.pc	1	accepted	
+Rtl	Rtl.Sm1_a	Rtl.Sm1Eq.irq_set_done	1	accepted	
+Rtl	Rtl.Sm1_a	Rtl.Sm1Eq.host_exec	1	accepted	
+Rtl	Rtl.Sm1_a	Rtl.Sm1Eq.exec_valid	1	accepted	
+Rtl	Rtl.Sm1_a	Rtl.Sm1Eq.delay	1	accepted	
+Rtl	Rtl.Sm1_a	Rtl.Sm1Eq.exec_pending	1	accepted	
+Rtl	Rtl.Sm1_b	Rtl.Sm1Eq.div_count	1	accepted	
+Rtl	Rtl.Sm1_b	Rtl.Sm1Eq.f_txover	1	accepted	
+Rtl	Rtl.Sm1_b	Rtl.Sm1Eq.f_rxunder	1	accepted	
+Rtl	Rtl.Sm1_b	Rtl.Sm1Eq.out_u_tx_push	1	accepted	
+Rtl	Rtl.Sm1_b	Rtl.Sm1Eq.f_rxstall	1	accepted	
+Rtl	Rtl.Sm1_b	Rtl.Sm1Eq.osr_cnt	1	accepted	
+Rtl	Rtl.Sm1_b	Rtl.Sm1Eq.f_txstall	1	accepted	
+Rtl	Rtl.Sm1_b	Rtl.Sm1Eq.out_instr_o	0	accepted	
+Rtl	Rtl.Sm1_b	Rtl.Sm1Eq.isr_cnt	1	accepted	
+Rtl	Rtl.Sm1_b	Rtl.Sm1Eq.out_irq_o	1	accepted	
+Rtl	Rtl.Sm1_b	Rtl.Sm1Eq.out_rxf_rdata	0	accepted	
+Rtl	Rtl.Sm1_b	Rtl.Sm1Eq.out_u_tx_pop	1	accepted	
+Rtl	Rtl.Sm1_b	Rtl.Sm1Eq.out_u_rx_pop	1	accepted	
+Rtl	Rtl.Sm1_b	Rtl.Sm1Eq.out_u_rx_push	1	accepted	
+Rtl	Rtl.Sm1_b	Rtl.Sm1Eq.stalled	1	accepted	
+Rtl	Rtl.Sm1_c	Rtl.Sm1Eq.y	1	accepted	
+Rtl	Rtl.Sm1_c	Rtl.Sm1Eq.x	1	accepted	
+Rtl	Rtl.Sm1_d	Rtl.Sm1Eq.isr	1	accepted	
+Rtl	Rtl.Sm1_e	Rtl.Sm1Eq.osr	1	accepted	
+Rtl	Rtl.Sm1_f	Rtl.Sm1Eq.crc	1	accepted	
+Rtl	Rtl.Sm1_g	Rtl.Sm1Eq.out_pins_out_o	1	accepted	
+Rtl	Rtl.Sm1_g	Rtl.Sm1Eq.out_pins_dir_o	1	accepted	
+Rtl	Rtl.Sm1_h	Rtl.Sm1Eq.out_u_rx_wdata	1	accepted	
+Rtl	Rtl.Sm2_a	Rtl.Sm2Eq.exec_pending	1	accepted	
+Rtl	Rtl.Sm2_a	Rtl.Sm2Eq.delay	1	accepted	
+Rtl	Rtl.Sm2_a	Rtl.Sm2Eq.exec_valid	1	accepted	
+Rtl	Rtl.Sm2_a	Rtl.Sm2Eq.host_exec	1	accepted	
+Rtl	Rtl.Sm2_a	Rtl.Sm2Eq.pc	1	accepted	
+Rtl	Rtl.Sm2_a	Rtl.Sm2Eq.irq_set_done	1	accepted	
+Rtl	Rtl.Sm2_b	Rtl.Sm2Eq.stalled	1	accepted	
+Rtl	Rtl.Sm2_b	Rtl.Sm2Eq.out_u_tx_pop	1	accepted	
+Rtl	Rtl.Sm2_b	Rtl.Sm2Eq.out_rxf_rdata	0	accepted	
+Rtl	Rtl.Sm2_b	Rtl.Sm2Eq.out_irq_o	1	accepted	
+Rtl	Rtl.Sm2_b	Rtl.Sm2Eq.isr_cnt	1	accepted	
+Rtl	Rtl.Sm2_b	Rtl.Sm2Eq.out_instr_o	0	accepted	
+Rtl	Rtl.Sm2_b	Rtl.Sm2Eq.f_txstall	1	accepted	
+Rtl	Rtl.Sm2_b	Rtl.Sm2Eq.out_u_rx_push	1	accepted	
+Rtl	Rtl.Sm2_b	Rtl.Sm2Eq.out_u_rx_pop	1	accepted	
+Rtl	Rtl.Sm2_b	Rtl.Sm2Eq.out_u_tx_push	1	accepted	
+Rtl	Rtl.Sm2_b	Rtl.Sm2Eq.f_rxunder	1	accepted	
+Rtl	Rtl.Sm2_b	Rtl.Sm2Eq.osr_cnt	1	accepted	
+Rtl	Rtl.Sm2_b	Rtl.Sm2Eq.f_rxstall	1	accepted	
+Rtl	Rtl.Sm2_b	Rtl.Sm2Eq.div_count	1	accepted	
+Rtl	Rtl.Sm2_b	Rtl.Sm2Eq.f_txover	1	accepted	
+Rtl	Rtl.Sm2_c	Rtl.Sm2Eq.x	1	accepted	
+Rtl	Rtl.Sm2_c	Rtl.Sm2Eq.y	1	accepted	
+Rtl	Rtl.Sm2_d	Rtl.Sm2Eq.isr	1	accepted	
+Rtl	Rtl.Sm2_e	Rtl.Sm2Eq.osr	1	accepted	
+Rtl	Rtl.Sm2_f	Rtl.Sm2Eq.crc	1	accepted	
+Rtl	Rtl.Sm2_g	Rtl.Sm2Eq.out_pins_dir_o	1	accepted	
+Rtl	Rtl.Sm2_g	Rtl.Sm2Eq.out_pins_out_o	1	accepted	
+Rtl	Rtl.Sm2_h	Rtl.Sm2Eq.out_u_rx_wdata	1	accepted	
+Rtl	Rtl.Machine	Rtl.Bridge.regs_ext	0	accepted	
+Rtl	Rtl.Machine	Rtl.Bridge.machine_clock	0	accepted	
+Rtl	Rtl.Machine	Rtl.Bridge.push_room	0	accepted	
+Rtl	Rtl.Machine	Rtl.Bridge.ports_wire	0	accepted	
+Rtl	Rtl.Machine	Rtl.Bridge.machine_reset	0	accepted	
+Rtl	Rtl.ChipD	Rtl.Chip.irq_eq	0	accepted	
+Rtl	Rtl.ChipD	Rtl.Chip.view_eq	1	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.ChipD	Rtl.Chip.holds_reset	0	accepted	
+Rtl	Rtl.ChipD	Rtl.Chip.chip_clock	184	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.ChipD	Rtl.Chip.imem_eq	32	accepted	
+Rtl	Rtl.ChipE	Rtl.Chip.irq_holds	0	accepted	
+Rtl	Rtl.ChipE	Rtl.Chip.run_eq	187	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.ChipE	Rtl.Chip.sm_eq	0	accepted	
+Rtl	Rtl.ChipE	Rtl.Chip.outputs_eq	3	accepted	
+Rtl	Rtl.ChipE	Rtl.Chip.order0	10	accepted	
+Rtl	Rtl.ChipE	Rtl.Chip.outR_ports	0	accepted	
+Rtl	Rtl.ChipE	Rtl.Chip.wired_wires	30	accepted	
+Rtl	Rtl.ChipE	Rtl.Chip.step_holds	184	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.ChipE	Rtl.Chip.order2	10	accepted	
+Rtl	Rtl.ChipE	Rtl.Chip.order1	10	accepted	
+Rtl	Rtl.ChipF	Rtl.Chip.rtl_collect	187	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.ChipF	Rtl.Chip.collect_eq	0	accepted	
+Rtl	Rtl.ChipF	Rtl.Chip.fromReset_eq	187	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.ChipF	Rtl.Chip.ops_eq	0	accepted	
+Rtl	Rtl.ChipF	Rtl.Chip.rtl_ops	187	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.ChipF	Rtl.Chip.boot_holds	184	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.ChipF	Rtl.Chip.fedFromReset_eq	187	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.ChipF	Rtl.Chip.feed_eq	187	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.ChipI	Rtl.Chip.full_run_reset	188	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.ChipI	Rtl.Chip.one_strobe	1	accepted	
+Rtl	Rtl.ChipI	Rtl.Chip.full_run	188	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.ChipI	Rtl.Chip.full_clock	185	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.ChipJ	Rtl.Chip.view_ext	0	accepted	
+Rtl	Rtl.ChipJ	Rtl.Chip.spi_off	7	accepted	
+Rtl	Rtl.ChipJ	Rtl.Chip.spi_hold	1	accepted	
+Rtl	Rtl.ChipJ	Rtl.Chip.spi_sync	0	accepted	
+Rtl	Rtl.ChipJ	Rtl.Chip.spi_rise	1	accepted	
+Rtl	Rtl.ChipK	Rtl.Chip.St.to	0	accepted	
+Rtl	Rtl.ChipK	Rtl.Chip.bitsRun_append	0	accepted	
+Rtl	Rtl.ChipK	Rtl.Chip.opOf_none	0	accepted	
+Rtl	Rtl.ChipK	Rtl.Chip.two	0	accepted	
+Rtl	Rtl.ChipK	Rtl.Chip.spiRun_append	0	accepted	
+Rtl	Rtl.ChipK	Rtl.Chip.b1of	0	accepted	
+Rtl	Rtl.ChipK	Rtl.Chip.bb	0	accepted	
+Rtl	Rtl.ChipK	Rtl.Chip.bits_eq	2	accepted	
+Rtl	Rtl.ChipK	Rtl.Chip.St.step	0	accepted	
+Rtl	Rtl.ChipK	Rtl.Chip.write_bits	3	accepted	
+Rtl	Rtl.ChipK	Rtl.Chip.frame_eq	12	accepted	
+Rtl	Rtl.ChipK	Rtl.Chip.bit8	2	accepted	
+Rtl	Rtl.ChipK	Rtl.Chip.plain	0	accepted	
+Rtl	Rtl.ChipK	Rtl.Chip.data_bits	1	accepted	
+Rtl	Rtl.ChipK	Rtl.Chip.addr_bits	2	accepted	
+Rtl	Rtl.ChipL	Rtl.Chip.session_eq	12	accepted	
+Rtl	Rtl.ChipL	Rtl.Chip.ops_of_pins	12	accepted	
+Rtl	Rtl.ChipL	Rtl.Chip.pins_run	200	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.ChipL	Rtl.Chip.idle_reset	0	accepted	
+Rtl	Rtl.ChipL	Rtl.Chip.opsF_eq	0	accepted	
+Rtl	Rtl.ChipL	Rtl.Chip.rest_eq	7	accepted	
+Rtl	Rtl.ChipL	Rtl.Chip.spiIns_pins	0	accepted	
+Rtl	Rtl.ChipM	Rtl.Chip.full_clock'	185	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.ChipM	Rtl.Chip.onPins_eq	200	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.ChipM	Rtl.Chip.loop_eq	188	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.ChipM	Rtl.Chip.pinsWith_pads	0	accepted	
+Rtl	Rtl.ChipM	Rtl.Chip.pinsWith_host	0	accepted	
+Rtl	Rtl.ChipM	Rtl.Chip.loopIns_pins	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.atRest_blind	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.ready_eq	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.write_blind	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.Boots.sync	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.Blind.append	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.writesAt_ops	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.length_runCollect	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.Blind.one	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.beside_append	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.outsBefore_map	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.runL_later	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.chipBoot_blind	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.settles_sync	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.runL_append	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.beside_loopback	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.enable_blind	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.Boots.length	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.actsAt_at	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.blindClock_blind	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.onPins_peer	200	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.Boot	Rtl.Chip.onModel_run	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.onPins_collect	200	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.Boot	Rtl.Chip.onPins_loop	200	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.Boot	Rtl.Chip.Blind.nil	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.stepSM_view	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.runL_after	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.writesAt_early	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.ready_sync	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.steps_rest	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.push_rest	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.length_runL	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.onPins_run	200	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.Boot	Rtl.Chip.hostWrite_sync	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.runOps_nil	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.beside_high	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.settles_stim	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.beside_settles	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.pushes_blind	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.onPins_stim	200	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.Boot	Rtl.Chip.settles_blind	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.beside_peer	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.boot_blind	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.Blind.replicate	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.atRest_iff	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.length_session	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.runOps_runL	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.onPins_all	200	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.Boot	Rtl.Chip.pads_later	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.Boots.eq	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.pads_high	0	accepted	
+Rtl	Rtl.Boot	Rtl.Chip.runCollect_runL	0	accepted	
+Rtl	Rtl.ChipG	Rtl.Chip.b_uartRx	0	accepted	Rtl.Chip.b_uartRx._proof_1_1
+Rtl	Rtl.ChipG	Rtl.Chip.b_jtag	0	accepted	Rtl.Chip.b_jtag._proof_1_1
+Rtl	Rtl.ChipG	Rtl.Chip.rtl_ws2812	187	accepted	Rtl.Chip.view_eq Rtl.Chip.b_ws2812._proof_1_1
+Rtl	Rtl.ChipG	Rtl.Chip.rtl_i2c_write	187	accepted	Rtl.Chip.b_i2c._proof_1_1 Rtl.Chip.view_eq
+Rtl	Rtl.ChipG	Rtl.Chip.b_spi	0	accepted	Rtl.Chip.b_spi._proof_1_1
+Rtl	Rtl.ChipG	Rtl.Chip.b_ws2812	0	accepted	Rtl.Chip.b_ws2812._proof_1_1
+Rtl	Rtl.ChipG	Rtl.Chip.rtl_can_ack	187	accepted	Rtl.Chip.b_can._proof_1_1 Rtl.Chip.view_eq
+Rtl	Rtl.ChipG	Rtl.Chip.uartBoot_eq	0	accepted	
+Rtl	Rtl.ChipG	Rtl.Chip.rtl_jtag	187	accepted	Rtl.Chip.view_eq Rtl.Chip.b_jtag._proof_1_1
+Rtl	Rtl.ChipG	Rtl.Chip.rtl_uart_tx_div3	187	accepted	Rtl.Chip.rtl_uart_tx_div3._proof_1_1 Rtl.Chip.view_eq
+Rtl	Rtl.ChipG	Rtl.Chip.pads_eq	0	accepted	
+Rtl	Rtl.ChipG	Rtl.Chip.rtl_swd_write	187	accepted	Rtl.Chip.view_eq Rtl.Chip.b_swdW._proof_1_1
+Rtl	Rtl.ChipG	Rtl.Chip.b_nec	0	accepted	Rtl.Chip.b_nec._proof_1_1
+Rtl	Rtl.ChipG	Rtl.Chip.b_can	0	accepted	Rtl.Chip.b_can._proof_1_1
+Rtl	Rtl.ChipG	Rtl.Chip.rtl_uart_tx_div1	187	accepted	Rtl.Chip.view_eq Rtl.Chip.rtl_uart_tx_div1._proof_1_1
+Rtl	Rtl.ChipG	Rtl.Chip.rtl_i2c_read	187	accepted	Rtl.Chip.b_i2c._proof_1_1 Rtl.Chip.view_eq
+Rtl	Rtl.ChipG	Rtl.Chip.rtl_spi	187	accepted	Rtl.Chip.b_spi._proof_1_1 Rtl.Chip.view_eq
+Rtl	Rtl.ChipG	Rtl.Chip.rtl_nec	187	accepted	Rtl.Chip.view_eq Rtl.Chip.b_nec._proof_1_1
+Rtl	Rtl.ChipG	Rtl.Chip.rtl_can_tx	187	accepted	Rtl.Chip.b_can._proof_1_1 Rtl.Chip.view_eq
+Rtl	Rtl.ChipG	Rtl.Chip.b_ps2	0	accepted	Rtl.Chip.b_ps2._proof_1_1
+Rtl	Rtl.ChipG	Rtl.Chip.step_write	0	accepted	
+Rtl	Rtl.ChipG	Rtl.Chip.bootM_ready	0	accepted	
+Rtl	Rtl.ChipG	Rtl.Chip.b_swdW	0	accepted	Rtl.Chip.b_swdW._proof_1_1
+Rtl	Rtl.ChipG	Rtl.Chip.bootM_boot	0	accepted	
+Rtl	Rtl.ChipG	Rtl.Chip.b_i2c	0	accepted	Rtl.Chip.b_i2c._proof_1_1
+Rtl	Rtl.ChipH	Rtl.Chip.usbDrives_wires	0	accepted	
+Rtl	Rtl.ChipH	Rtl.Chip.usbLines_eq	0	accepted	
+Rtl	Rtl.ChipH	Rtl.Chip.uartRx_def	0	accepted	
+Rtl	Rtl.ChipH	Rtl.Chip.ps2_def	0	accepted	
+Rtl	Rtl.ChipH	Rtl.Chip.columns_map	0	accepted	
+Rtl	Rtl.ChipH	Rtl.Chip.usbBoot_eq	0	accepted	Rtl.Chip.usbBoot_eq._proof_1
+Rtl	Rtl.ChipH	Rtl.Chip.rtl_uart_rx	187	accepted	Rtl.Chip.b_uartRx._proof_1_1 Rtl.Chip.view_eq
+Rtl	Rtl.ChipH	Rtl.Chip.rtl_ps2	187	accepted	Rtl.Chip.b_ps2._proof_1_1 Rtl.Chip.view_eq
+Rtl	Rtl.ChipH	Rtl.Chip.usb_run	0	accepted	
+Rtl	Rtl.ChipH	Rtl.Chip.usb_tx_boot	0	accepted	Rtl.Chip.usbBoot_eq._proof_1
+Rtl	Rtl.ChipH	Rtl.Chip.rtl_usb_tx	187	accepted	Rtl.Chip.usbBoot_eq._proof_1 Rtl.Chip.view_eq
+Rtl	Rtl.ChipH	Rtl.Chip.usb_all	0	accepted	
+Rtl	Rtl.PinsCan	Rtl.Chip.can_boots	0	accepted	Rtl.Chip.can_boots._proof_1_1
+Rtl	Rtl.PinsCan	Rtl.Chip.can_runs	0	accepted	
+Rtl	Rtl.PinsCan	Rtl.Chip.can_boot_high	0	accepted	
+Rtl	Rtl.PinsCan	Rtl.Chip.nodeFor_eq	0	accepted	
+Rtl	Rtl.PinsCan	Rtl.Chip.canPins_eq	0	accepted	
+Rtl	Rtl.PinsCan	Rtl.Chip.can_boot_node	0	accepted	
+Rtl	Rtl.PinsCan	Rtl.Chip.beside_node	0	accepted	
+Rtl	Rtl.PinsCan	Rtl.Chip.can_boot_low	0	accepted	
+Rtl	Rtl.PinsCan	Rtl.Chip.node_pads	0	accepted	
+Rtl	Rtl.PinsCan	Rtl.Chip.beside_recessive	0	accepted	
+Rtl	Rtl.PinsCan	Rtl.Chip.pins_can_ack	200	accepted	Rtl.Chip.can_boots._proof_1_1 Rtl.Chip.view_eq
+Rtl	Rtl.PinsCan	Rtl.Chip.pins_can_tx	200	accepted	Rtl.Chip.can_boots._proof_1_1 Rtl.Chip.view_eq
+Rtl	Rtl.PinsCan	Rtl.Chip.canReady_at	0	accepted	Rtl.Chip.can_boots._proof_1_1
+Rtl	Rtl.ChipN	Rtl.Chip.pinsOf_eq	0	accepted	
+Rtl	Rtl.ChipN	Rtl.Chip.data_bits_out	19	accepted	
+Rtl	Rtl.ChipN	Rtl.Chip.sampled_bit	0	accepted	
+Rtl	Rtl.ChipN	Rtl.Chip.read_frame	53	accepted	
+Rtl	Rtl.ChipN	Rtl.Chip.Port.read	7	accepted	
+Rtl	Rtl.ChipN	Rtl.Chip.Port.rise	6	accepted	
+Rtl	Rtl.ChipN	Rtl.Chip.read_bit	25	accepted	
+Rtl	Rtl.ChipN	Rtl.Chip.Port.fall	7	accepted	
+Rtl	Rtl.ChipN	Rtl.Chip.data_bit	19	accepted	
+Rtl	Rtl.ChipN	Rtl.Chip.eight	0	accepted	
+Rtl	Rtl.ChipN	Rtl.Chip.select_run	14	accepted	
+Rtl	Rtl.ChipN	Rtl.Chip.release_run	8	accepted	
+Rtl	Rtl.ChipN	Rtl.Chip.Port.rise7	6	accepted	
+Rtl	Rtl.ChipN	Rtl.Chip.plain_read	0	accepted	
+Rtl	Rtl.ChipN	Rtl.Chip.command_bits	20	accepted	
+Rtl	Rtl.ChipN	Rtl.Chip.read_addr	2	accepted	
+Rtl	Rtl.ChipN	Rtl.Chip.first_bit	11	accepted	
+Rtl	Rtl.ChipN	Rtl.Chip.command_bit	20	accepted	
+Rtl	Rtl.ChipN	Rtl.Chip.Port.low	7	accepted	
+Rtl	Rtl.ChipN	Rtl.Chip.Port.quiet	5	accepted	
+Rtl	Rtl.ChipO	Rtl.Chip.shows_of	4	accepted	
+Rtl	Rtl.ChipO	Rtl.Chip.exec_word	1	accepted	
+Rtl	Rtl.ChipO	Rtl.Chip.shows_slot3	0	accepted	
+Rtl	Rtl.ChipO	Rtl.Chip.shift_word	1	accepted	
+Rtl	Rtl.ChipO	Rtl.Chip.rdata_eq	1	accepted	
+Rtl	Rtl.ChipO	Rtl.Chip.ofBool_b	0	accepted	
+Rtl	Rtl.ChipO	Rtl.Chip.pins_word	0	accepted	
+Rtl	Rtl.ChipO	Rtl.Chip.read_eq	12	accepted	
+Rtl	Rtl.ChipO	Rtl.Chip.ofBool_eq	0	accepted	
+Rtl	Rtl.ChipO	Rtl.Chip.slot3_next	5	accepted	
+Rtl	Rtl.ChipO	Rtl.Chip.slot3_reset	0	accepted	
+Rtl	Rtl.ChipO	Rtl.Chip.smOfAddr_none	1	accepted	
+Rtl	Rtl.ChipO	Rtl.Chip.slot_read	0	accepted	
+Rtl	Rtl.ChipO	Rtl.Chip.hostRead_eq	2	accepted	
+Rtl	Rtl.ChipO	Rtl.Chip.slot_addr	1	accepted	
+Rtl	Rtl.ChipP	Rtl.Chip.Between.one	0	accepted	
+Rtl	Rtl.ChipP	Rtl.Chip.loop_spi	0	accepted	
+Rtl	Rtl.ChipP	Rtl.Chip.length_spiRun	0	accepted	
+Rtl	Rtl.ChipP	Rtl.Chip.read_sees	255	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.ChipP	Rtl.Chip.quiet_rx	0	accepted	
+Rtl	Rtl.ChipP	Rtl.Chip.reads_rx	0	accepted	
+Rtl	Rtl.ChipP	Rtl.Chip.pins_read	258	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.ChipP	Rtl.Chip.readsM_rest	0	accepted	
+Rtl	Rtl.ChipP	Rtl.Chip.loop_slot3	5	accepted	
+Rtl	Rtl.ChipP	Rtl.Chip.tick_rx	0	accepted	
+Rtl	Rtl.ChipP	Rtl.Chip.rest_idle	7	accepted	
+Rtl	Rtl.ChipP	Rtl.Chip.misoOf_eq	0	accepted	
+Rtl	Rtl.ChipP	Rtl.Chip.stepSM_rx	0	accepted	
+Rtl	Rtl.ChipP	Rtl.Chip.loopF_append	0	accepted	
+Rtl	Rtl.ChipP	Rtl.Chip.session_run	258	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.ChipP	Rtl.Chip.length_wave	56	accepted	
+Rtl	Rtl.ChipP	Rtl.Chip.step_rx	0	accepted	
+Rtl	Rtl.ChipP	Rtl.Chip.reads_once	0	accepted	
+Rtl	Rtl.ChipP	Rtl.Chip.between_reset	0	accepted	
+Rtl	Rtl.ChipP	Rtl.Chip.loopIns_append	0	accepted	
+Rtl	Rtl.ChipP	Rtl.Chip.hostSees_eq	0	accepted	
+Rtl	Rtl.ChipP	Rtl.Chip.misoF_eq	0	accepted	
+Rtl	Rtl.ChipP	Rtl.Chip.act_spi	56	accepted	
+Rtl	Rtl.ChipP	Rtl.Chip.pop_rx	0	accepted	
+Rtl	Rtl.ChipP	Rtl.Chip.length_readFrame	0	accepted	
+Rtl	Rtl.ChipP	Rtl.Chip.mem_readBack	0	accepted	
+Rtl	Rtl.ChipP	Rtl.Chip.ite_rx	0	accepted	
+Rtl	Rtl.ChipP	Rtl.Chip.act_eq	249	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.ChipP	Rtl.Chip.runL_cons	0	accepted	
+Rtl	Rtl.ChipP	Rtl.Chip.acts_eq	258	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.ChipP	Rtl.Chip.hostRead_rxf	0	accepted	
+Rtl	Rtl.ChipP	Rtl.Chip.readsM_writes	0	accepted	
+Rtl	Rtl.ChipP	Rtl.Chip.readsM_read	0	accepted	
+Rtl	Rtl.ChipP	Rtl.Chip.sm_setSM	0	accepted	
+Rtl	Rtl.ChipP	Rtl.Chip.steps_rx	0	accepted	
+Rtl	Rtl.ChipP	Rtl.Chip.execOp_rx	0	accepted	
+Rtl	Rtl.PinsCrc	Rtl.Chip.crc_exec	0	accepted	
+Rtl	Rtl.PinsCrc	Rtl.Chip.pins_crc_stream	258	accepted	Rtl.Chip.crc_boots._proof_1_1 Rtl.Chip.crc_ready._proof_1_1 Rtl.Chip.view_eq
+Rtl	Rtl.PinsCrc	Rtl.Chip.shifts_run	0	accepted	
+Rtl	Rtl.PinsCrc	Rtl.Chip.crcBits_byte	0	accepted	
+Rtl	Rtl.PinsCrc	Rtl.Chip.crcBits_bytes	0	accepted	
+Rtl	Rtl.PinsCrc	Rtl.Chip.settled_words	0	accepted	
+Rtl	Rtl.PinsCrc	Rtl.Chip.crc_read	0	accepted	
+Rtl	Rtl.PinsCrc	Rtl.Chip.crc_push	0	accepted	
+Rtl	Rtl.PinsCrc	Rtl.Chip.Shifts.waits	0	accepted	
+Rtl	Rtl.PinsCrc	Rtl.Chip.settled_frame	0	accepted	
+Rtl	Rtl.PinsCrc	Rtl.Chip.waits_run	0	accepted	
+Rtl	Rtl.PinsCrc	Rtl.Chip.pins_crc_check	258	accepted	Rtl.Chip.crc_boots._proof_1_1 Rtl.Chip.crc_ready._proof_1_1 Rtl.Chip.view_eq
+Rtl	Rtl.PinsCrc	Rtl.Chip.crc_word	0	accepted	
+Rtl	Rtl.PinsCrc	Rtl.Chip.crc_tick	0	accepted	
+Rtl	Rtl.PinsCrc	Rtl.Chip.crc_boots	0	accepted	Rtl.Chip.crc_boots._proof_1_1
+Rtl	Rtl.PinsCrc	Rtl.Chip.exec_has	0	accepted	
+Rtl	Rtl.PinsCrc	Rtl.Chip.exec_waits	0	accepted	
+Rtl	Rtl.PinsCrc	Rtl.Chip.crc_step	0	accepted	
+Rtl	Rtl.PinsCrc	Rtl.Chip.crc_ready	0	accepted	Rtl.Chip.crc_ready._proof_1_1
+Rtl	Rtl.PinsCrc	Rtl.Chip.exec_shifts	0	accepted	
+Rtl	Rtl.PinsCrc	Rtl.Chip.crc_session	0	accepted	Rtl.Chip.crc_boots._proof_1_1 Rtl.Chip.crc_ready._proof_1_1
+Rtl	Rtl.PinsEdges	Rtl.Chip.pins_edges	200	accepted	Rtl.Chip.pins_edges._proof_1_1 Rtl.Chip.view_eq Rtl.Chip.pins_edges._proof_1_3
+Rtl	Rtl.PinsI2c	Rtl.Chip.i2c_run	200	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.PinsI2c	Rtl.Chip.slaveOf_later	0	accepted	
+Rtl	Rtl.PinsI2c	Rtl.Chip.beside_slave	0	accepted	
+Rtl	Rtl.PinsI2c	Rtl.Chip.pins_i2c_write	200	accepted	Rtl.Chip.pins_i2c_write._proof_1 Rtl.Chip.view_eq
+Rtl	Rtl.PinsI2c	Rtl.Chip.pins_i2c_read	200	accepted	Rtl.Chip.pins_i2c_write._proof_1 Rtl.Chip.view_eq
+Rtl	Rtl.PinsI2c	Rtl.Chip.slaveWith_pads	0	accepted	
+Rtl	Rtl.PinsI2cFast	Rtl.Chip.pins_i2c_fast_read	200	accepted	Rtl.Chip.pins_i2c_fast_write._proof_1 Rtl.Chip.view_eq
+Rtl	Rtl.PinsI2cFast	Rtl.Chip.pins_i2c_fast_write	200	accepted	Rtl.Chip.pins_i2c_fast_write._proof_1 Rtl.Chip.view_eq
+Rtl	Rtl.PinsI2cSniff	Rtl.Chip.pins_i2c_sniff_read	200	accepted	Rtl.Chip.i2c_sniff_boots._proof_1 Rtl.Chip.view_eq
+Rtl	Rtl.PinsI2cSniff	Rtl.Chip.pins_i2c_sniff_write	200	accepted	Rtl.Chip.i2c_sniff_boots._proof_1 Rtl.Chip.view_eq
+Rtl	Rtl.PinsI2cSniff	Rtl.Chip.i2c_sniff_boots	0	accepted	Rtl.Chip.i2c_sniff_boots._proof_1
+Rtl	Rtl.PinsI2cRestart	Rtl.Chip.pins_i2c_sniff_restart	200	accepted	Rtl.Chip.i2c_sniff_boots._proof_1 Rtl.Chip.view_eq
+Rtl	Rtl.PinsJtag	Rtl.Chip.sampleAtRises_append	0	accepted	
+Rtl	Rtl.PinsJtag	Rtl.Chip.jtag_run	200	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.PinsJtag	Rtl.Chip.pins_jtag_tdi	200	accepted	Rtl.Chip.view_eq Rtl.Chip.pins_jtag_tdi._proof_1_2
+Rtl	Rtl.PinsJtag	Rtl.Chip.pins_jtag_tms	200	accepted	Rtl.Chip.view_eq Rtl.Chip.pins_jtag_tms._proof_1_2
+Rtl	Rtl.PinsJtag	Rtl.Chip.pins_jtag_loopback_div2	200	accepted	Rtl.Chip.pins_jtag_loopback_div2._proof_1_2 Rtl.Chip.view_eq
+Rtl	Rtl.PinsNec	Rtl.Chip.pins_nec_div4	200	accepted	Rtl.Chip.pins_nec_div4._proof_1_3 Rtl.Chip.view_eq Rtl.Chip.pins_nec_div4._proof_1_1
+Rtl	Rtl.PinsNec	Rtl.Chip.nec_run	200	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.PinsNec	Rtl.Chip.pins_nec	200	accepted	Rtl.Chip.pins_nec._proof_1_3 Rtl.Chip.view_eq Rtl.Chip.pins_nec._proof_1_1
+Rtl	Rtl.PinsPs2	Rtl.Chip.pins_ps2_div2	200	accepted	Rtl.Chip.pins_ps2_div2._proof_1_3 Rtl.Chip.view_eq Rtl.Chip.pins_ps2_div2._proof_1_1
+Rtl	Rtl.PinsPs2	Rtl.Chip.pins_ps2	200	accepted	Rtl.Chip.pins_ps2._proof_1_3 Rtl.Chip.pins_ps2._proof_1_1 Rtl.Chip.view_eq
+Rtl	Rtl.PinsPs2	Rtl.Chip.ps2_run	200	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.PinsUart	Rtl.Chip.pins_uart_rx	200	accepted	Rtl.Chip.view_eq Rtl.Chip.pins_uart_rx._proof_3 Rtl.Chip.pins_uart_rx._proof_1
+Rtl	Rtl.PinsUart	Rtl.Chip.pins_uart_rx_div3	200	accepted	Rtl.Chip.pins_uart_rx_div3._proof_1 Rtl.Chip.pins_uart_rx_div3._proof_3 Rtl.Chip.view_eq
+Rtl	Rtl.PinsUart	Rtl.Chip.pins_uart_tx	200	accepted	Rtl.Chip.pins_uart_tx._proof_1 Rtl.Chip.view_eq
+Rtl	Rtl.PinsUart	Rtl.Chip.uart_tx_drives_of_check	0	accepted	
+Rtl	Rtl.PinsUart	Rtl.Chip.uart_tx_run	200	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.PinsUart	Rtl.Chip.pins_uart_tx_div3	200	accepted	Rtl.Chip.pins_uart_tx_div3._proof_1 Rtl.Chip.view_eq
+Rtl	Rtl.PinsUart	Rtl.Chip.uart_rx_run	200	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.PinsSpi	Rtl.Chip.spi_run	200	accepted	Rtl.Chip.view_eq Rtl.Chip.spi_run._proof_1_1
+Rtl	Rtl.PinsSpi	Rtl.Chip.pins_spi_loopback_div2	200	accepted	Rtl.Chip.view_eq Rtl.Chip.pins_spi_loopback_div2._proof_1_1
+Rtl	Rtl.PinsSpi	Rtl.Chip.pins_spi	200	accepted	Rtl.Chip.view_eq Rtl.Chip.spi_run._proof_1_1
+Rtl	Rtl.PinsSpi	Rtl.Chip.pins_spi_cs	200	accepted	Rtl.Chip.view_eq Rtl.Chip.spi_run._proof_1_1
+Rtl	Rtl.PinsSwd	Rtl.Chip.swd_run	200	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.PinsSwd	Rtl.Chip.swd_still	0	accepted	
+Rtl	Rtl.PinsSwd	Rtl.Chip.targetOf_later	0	accepted	
+Rtl	Rtl.PinsSwd	Rtl.Chip.pins_swd_write_div2	200	accepted	Rtl.Chip.pins_swd_write_div2._proof_1_2 Rtl.Chip.view_eq
+Rtl	Rtl.PinsSwd	Rtl.Chip.pins_swd_read	200	accepted	Rtl.Chip.pins_swd_read._proof_1_1 Rtl.Chip.view_eq
+Rtl	Rtl.PinsSwd	Rtl.Chip.pins_swd_write	200	accepted	Rtl.Chip.pins_swd_write._proof_1_2 Rtl.Chip.view_eq
+Rtl	Rtl.PinsUsb	Rtl.Chip.pins_usb_tx	200	accepted	Rtl.Chip.view_eq Rtl.Chip.usb_boots._proof_1
+Rtl	Rtl.PinsUsb	Rtl.Chip.usb_boots	0	accepted	Rtl.Chip.usb_boots._proof_1
+Rtl	Rtl.PinsUsb	Rtl.Chip.usb_received	0	accepted	
+Rtl	Rtl.PinsUsb	Rtl.Chip.usb_session	200	accepted	Rtl.Chip.view_eq Rtl.Chip.usb_boots._proof_1
+Rtl	Rtl.PinsUsb	Rtl.Chip.pins_usb_loopback	200	accepted	Rtl.Chip.view_eq Rtl.Chip.usb_boots._proof_1
+Rtl	Rtl.PinsSpiTarget	Rtl.Chip.pins_spi_target	200	accepted	Rtl.Chip.pins_spi_target._proof_1 Rtl.Chip.view_eq
+Rtl	Rtl.PinsRead	Rtl.Chip.pins_read_ps2	258	accepted	Rtl.Chip.pins_ps2._proof_1_3 Rtl.Chip.pins_ps2._proof_1_1 Rtl.Chip.view_eq
+Rtl	Rtl.PinsRead	Rtl.Chip.pins_read_jtag_loopback_div2	258	accepted	Rtl.Chip.pins_jtag_loopback_div2._proof_1_2 Rtl.Chip.view_eq
+Rtl	Rtl.PinsRead	Rtl.Chip.pins_read_uart	258	accepted	Rtl.Chip.view_eq Rtl.Chip.pins_uart_rx._proof_3 Rtl.Chip.pins_uart_rx._proof_1
+Rtl	Rtl.PinsRead	Rtl.Chip.pins_read_usb	258	accepted	Rtl.Chip.view_eq Rtl.Chip.usb_boots._proof_1
+Rtl	Rtl.PinsRead	Rtl.Chip.pins_read_i2c_fast	258	accepted	Rtl.Chip.pins_i2c_fast_write._proof_1 Rtl.Chip.view_eq
+Rtl	Rtl.PinsRead	Rtl.Chip.pins_read_spi_target	258	accepted	Rtl.Chip.pins_spi_target._proof_1 Rtl.Chip.view_eq
+Rtl	Rtl.PinsRead	Rtl.Chip.pins_read_i2c_sniff	258	accepted	Rtl.Chip.i2c_sniff_boots._proof_1 Rtl.Chip.view_eq
+Rtl	Rtl.PinsRead	Rtl.Chip.pins_read_swd	258	accepted	Rtl.Chip.pins_swd_read._proof_1_1 Rtl.Chip.view_eq
+Rtl	Rtl.PinsRead	Rtl.Chip.pins_read_i2c	258	accepted	Rtl.Chip.pins_i2c_write._proof_1 Rtl.Chip.view_eq
+Rtl	Rtl.PinsRead	Rtl.Chip.pins_read_can	258	accepted	Rtl.Chip.can_boots._proof_1_1 Rtl.Chip.view_eq
+Rtl	Rtl.PinsRead	Rtl.Chip.pins_read_edges	258	accepted	Rtl.Chip.pins_edges._proof_1_1 Rtl.Chip.view_eq Rtl.Chip.pins_edges._proof_1_3
+Rtl	Rtl.PinsRead	Rtl.Chip.pins_read_nec	258	accepted	Rtl.Chip.pins_nec._proof_1_3 Rtl.Chip.view_eq Rtl.Chip.pins_nec._proof_1_1
+Rtl	Rtl.PinsRead	Rtl.Chip.pins_read_spi_loopback_div2	258	accepted	Rtl.Chip.view_eq Rtl.Chip.pins_spi_loopback_div2._proof_1_1
+Rtl	Rtl.PinsWs2812	Rtl.Chip.ws2812_drives_pins	200	accepted	Rtl.Chip.view_eq
+Rtl	Rtl.PinsWs2812	Rtl.Chip.pins_ws2812_div3	200	accepted	Rtl.Chip.pins_ws2812_div3._proof_1_1 Rtl.Chip.view_eq
+Rtl	Rtl.PinsWs2812	Rtl.Chip.pins_ws2812	200	accepted	Rtl.Chip.pins_ws2812._proof_1_1 Rtl.Chip.view_eq
+RtlPins	RtlPins	Rtl.Chip.emitted_names	0	accepted	
+RtlPins	RtlPins	Rtl.Chip.emitted	0	accepted	
+Wave	Wave.Mix	Wave.mix_cons	0	accepted	
+Wave	Wave.Mix	Wave.mix_shiftIn	0	accepted	
+Wave	Wave.Mix	Wave.affine_movApply	0	accepted	
+Wave	Wave.Mix	Wave.Odd.map₂	0	accepted	
+Wave	Wave.Mix	Wave.execIn_mix	0	accepted	
+Wave	Wave.Mix	Wave.lowMask_bit	0	accepted	
+Wave	Wave.Mix	Wave.mix_shiftOut_fst	0	accepted	
+Wave	Wave.Mix	Wave.rotateRight_xor	0	accepted	
+Wave	Wave.Mix	Wave.mix_one	0	accepted	
+Wave	Wave.Mix	Wave.execWait_mix	0	accepted	
+Wave	Wave.Mix	Wave.mix_shiftOut_snd	0	accepted	
+Wave	Wave.Mix	Wave.inSource_mix	0	accepted	
+Wave	Wave.Mix	Wave.affine_bool	0	accepted	
+Wave	Wave.Mix	Wave.mix_writeOutPins	0	accepted	
+Wave	Wave.Mix	Wave.affine_rotateRight	0	accepted	
+Wave	Wave.Mix	Wave.affine_shiftOut_snd	0	accepted	
+Wave	Wave.Mix	Wave.mix_xor	0	accepted	
+Wave	Wave.Mix	Wave.movSource_mix	0	accepted	
+Wave	Wave.Mix	Wave.mix_nonzero	0	accepted	
+Wave	Wave.Mix	Wave.mix_writePins	0	accepted	
+Wave	Wave.Mix	Wave.nonzero_spec	0	accepted	
+Wave	Wave.Mix	Wave.execPush_mix	0	accepted	
+Wave	Wave.Mix	Wave.affine_shiftOut_fst	0	accepted	
+Wave	Wave.Mix	Wave.mix_zero	0	accepted	
+Wave	Wave.Mix	Wave.Odd.map	0	accepted	
+Wave	Wave.Mix	Wave.execSet_mix	0	accepted	
+Wave	Wave.Mix	Wave.headD_mix	0	accepted	
+Wave	Wave.Mix	Wave.applySideSet_mix	0	accepted	
+Wave	Wave.Mix	Wave.tick_mix	0	accepted	
+Wave	Wave.Mix	Wave.sameFlag_spec	0	accepted	
+Wave	Wave.Mix	Wave.execJmp_mix	0	accepted	
+Wave	Wave.Mix	Wave.refill_mix	0	accepted	
+Wave	Wave.Mix	Wave.mix_rep	0	accepted	
+Wave	Wave.Mix	Wave.execIrq_mix	0	accepted	
+Wave	Wave.Mix	Wave.affine_crcFeed	0	accepted	
+Wave	Wave.Mix	Wave.Odd.const	0	accepted	
+Wave	Wave.Mix	Wave.affine_writePins	0	accepted	
+Wave	Wave.Mix	Wave.affine_shiftIn	0	accepted	
+Wave	Wave.Mix	Wave.execOut_mix	0	accepted	
+Wave	Wave.Mix	Wave.execPull_mix	0	accepted	
+Wave	Wave.Mix	Wave.mix_crcFeed	0	accepted	
+Wave	Wave.Mix	Wave.rotateLeft_xor	0	accepted	
+Wave	Wave.Mix	Wave.same_spec	0	accepted	
+Wave	Wave.Mix	Wave.movApply_mix	0	accepted	
+Wave	Wave.Mix	Wave.mix_flag	0	accepted	
+Wave	Wave.Mix	Wave.mix_writeSetPins	0	accepted	
+Wave	Wave.Mix	Wave.execMov_mix	0	accepted	
+Wave	Wave.Mix	Wave.execOp_mix	0	accepted	
+Wave	Wave.Run	Wave.parity_select	0	accepted	
+Wave	Wave.Run	Wave.parity_congr	0	accepted	
+Wave	Wave.Run	Wave.runMarked_join	0	accepted	
+Wave	Wave.Run	Wave.runRows_single	0	accepted	
+Wave	Wave.Run	Wave.runMarked_plain	0	accepted	
+Wave	Wave.Run	Wave.getLsbD_shown	0	accepted	
+Wave	Wave.Run	Wave.machine_mix	0	accepted	
+Wave	Wave.Run	Wave.tryClock_mix	0	accepted	
+Wave	Wave.Run	Wave.orbit_closed	0	accepted	
+Wave	Wave.Run	Wave.each_spec	0	accepted	
+Wave	Wave.Run	Wave.advance_rest	0	accepted	
+Wave	Wave.Run	Wave.getLsbD_mix	0	accepted	
+Wave	Wave.Run	Wave.parity_const	0	accepted	
+Wave	Wave.Run	Wave.and_rep_mix	0	accepted	
+Wave	Wave.Run	Wave.runMarked_stretch	0	accepted	
+Wave	Wave.Run	Wave.runRow_add	0	accepted	
+Wave	Wave.Run	Wave.runRows_sound	0	accepted	
+Wave	Wave.Run	Wave.Row.eq_of_same	0	accepted	
+Wave	Wave.Run	Wave.steadyPads_spec	0	accepted	
+Wave	Wave.Run	Wave.Stretch.map	0	accepted	
+Wave	Wave.Run	Wave.runRow_sound	0	accepted	
+Wave	Wave.Run	Wave.runRow_rest	0	accepted	
+Wave	Wave.Run	Wave.orbits_closed	0	accepted	
+Wave	Wave.Run	Wave.view_mix	0	accepted	
+Wave	Wave.Run	Wave.pads_mix	0	accepted	
+Wave	Wave.Run	Wave.Closed.run	0	accepted	
+Wave	Wave.Run	Wave.clock_mix	0	accepted	
+Wave	Wave.Run	Wave.outs_mix	0	accepted	
+Wave	Wave.Run	Wave.tryClock_rest	0	accepted	
+Wave	Wave.Run	Wave.stretch_joinFrom	0	accepted	
+Wave	Wave.Run	Wave.runRows_one	0	accepted	
+Wave	Wave.Run	Wave.runRows_cons	0	accepted	
+Wave	Wave.Run	Wave.skipRow_eq	0	accepted	
+Wave	Wave.Run	Wave.advance_mix	0	accepted	
+Wave	Wave.Drawing	Wave.testBit_pack_level	0	accepted	
+Wave	Wave.Drawing	Wave.parity_level	0	accepted	
+Wave	Wave.Drawing	Wave.mix_spread	0	accepted	
+Wave	Wave.Drawing	Wave.parity_xor	0	accepted	
+Wave	Wave.Drawing	Wave.everyLane_eq	0	accepted	
+Wave	Wave.Drawing	Wave.getLsbD_wordOf	0	accepted	
+Wave	Wave.Drawing	Wave.Odd.mono	0	accepted	
+Wave	Wave.Drawing	Wave.parity_lanes	0	accepted	
+Wave	Wave.Drawing	Wave.parity_cons	0	accepted	
+Wave	Wave.Drawing	Wave.lanes_odd	0	accepted	
+Wave	Wave.Check	Wave.Drawing.level_norm	0	accepted	
+Wave	Wave.Check	Wave.along_range	0	accepted	
+Wave	Wave.Check	Wave.Drawing.cell_norm	0	accepted	
+Wave	Wave.Check	Wave.mach_mix	0	accepted	
+Wave	Wave.Check	Wave.Drawing.mem_insAt	0	accepted	
+Wave	Wave.Check	Wave.alongC_upTo	0	accepted	
+Wave	Wave.Check	Wave.getLsbD_maskOf	0	accepted	
+Wave	Wave.Check	Wave.mix_of	0	accepted	
+Wave	Wave.Check	Wave.demands_of_row	0	accepted	
+Wave	Wave.Check	Wave.look_below	0	accepted	
+Wave	Wave.Check	Wave.Drawing.used_len	0	accepted	
+Wave	Wave.Check	Wave.getLsbD_outBits	0	accepted	
+Wave	Wave.Check	Wave.AlongC.mono	0	accepted	
+Wave	Wave.Check	Wave.alongC_from	0	accepted	
+Wave	Wave.Check	Wave.push_mix	0	accepted	
+Wave	Wave.Check	Wave.skip_eq	0	accepted	
+Wave	Wave.Check	Wave.heard_below	0	accepted	
+Wave	Wave.Check	Wave.Drawing.mem_outsAt	0	accepted	
+Wave	Wave.Check	Wave.choose_free	0	accepted	
+Wave	Wave.Check	Wave.heard_at	0	accepted	
+Wave	Wave.Check	Wave.Drawing.okAt_mono	0	accepted	
+Wave	Wave.Check	Wave.Drawing.len_eq	0	accepted	
+Wave	Wave.Check	Wave.Drawing.shown_congr	0	accepted	
+Wave	Wave.Check	Wave.Cell.below_mono	0	accepted	
+Wave	Wave.Check	Wave.Drawing.stretch_rows	0	accepted	
+Wave	Wave.Check	Wave.Drawing.allows_congr	0	accepted	
+Wave	Wave.Check	Wave.Drawing.bitsFrom_eq	0	accepted	
+Wave	Wave.Check	Wave.mem_upTo	0	accepted	
+Wave	Wave.Check	Wave.rows_shown	0	accepted	
+Wave	Wave.Check	Wave.Drawing.cell_below	0	accepted	
+Wave	Wave.Check	Wave.Drawing.column_shown	0	accepted	
+Wave	Wave.Check	Wave.demands_below	0	accepted	
+Wave	Wave.Check	Wave.segment_out	0	accepted	
+Wave	Wave.Check	Wave.Drawing.le_bitsFrom	0	accepted	
+Wave	Wave.Check	Wave.Drawing.normList_eq	0	accepted	
+Wave	Wave.Check	Wave.total_segment	0	accepted	
+Wave	Wave.Check	Wave.Along.append	0	accepted	
+Wave	Wave.Check	Wave.Drawing.markedFast_eq	0	accepted	
+Wave	Wave.Check	Wave.Line.cellAt_eq	0	accepted	
+Wave	Wave.Check	Wave.begin_mix	0	accepted	
+Wave	Wave.Check	Wave.alongC_segments	0	accepted	
+Wave	Wave.Check	Wave.shown_of_demands	0	accepted	
+Wave	Wave.Check	Wave.wordOf_congr	0	accepted	
+Wave	Wave.Check	Wave.exists_bits	0	accepted	
+Wave	Wave.Check	Wave.Drawing.rowsFast_eq	0	accepted	
+Wave	Wave.Check	Wave.segment_ext	0	accepted	
+Wave	Wave.Sound	Wave.Drawing.total_rows	0	accepted	
+Wave	Wave.Sound	Wave.foldl_push_congr	0	accepted	
+Wave	Wave.Sound	Wave.Drawing.of_check	0	accepted	
+Wave	Wave.Sound	Wave.allBelow_spec	0	accepted	
+Wave	Wave.Sound	Wave.Level.below_mono	0	accepted	
+Wave	Wave.Sound	Wave.Drawing.total_upTo	0	accepted	
+Wave	Wave.Sound	Wave.Drawing.sound	0	accepted	
+Wave	Wave.Sound	Wave.Drawing.rows_sound	0	accepted	
+Wave	Wave.Sound	Wave.total_append	0	accepted	
+Wave	Wave.Pins	Wave.extAt_later	0	accepted	
+Wave	Wave.Pins	Wave.Drawing.on_pins	200	accepted	Rtl.Chip.view_eq
+Wave	Wave.Pins	Wave.runCollect_out	0	accepted	
+Wave	Wave.Pins	Wave.switched_eq	0	accepted	
+Wave	Wave.Pins	Wave.Drawing.exists_input	0	accepted	
+Wave	Wave.Pins	Wave.Drawing.clocks_le	0	accepted	
+Wave	Wave.Pins	Wave.Drawing.start_le	0	accepted	
+Wave	Wave.Follow	Wave.sm_like	0	accepted	
+Wave	Wave.Follow	Wave.Kept.ite	0	accepted	
+Wave	Wave.Follow	Wave.Runs.follows	0	accepted	
+Wave	Wave.Follow	Wave.Of.like	0	accepted	
+Wave	Wave.Follow	Wave.like_like	0	accepted	
+Wave	Wave.Follow	Wave.Kept.to	0	accepted	
+Wave	Wave.Follow	Wave.steps_solo	0	accepted	
+Wave	Wave.Follow	Wave.Follows.with_fifos	0	accepted	
+Wave	Wave.Follow	Wave.Runs.of	0	accepted	
+Wave	Wave.Follow	Wave.tick_follows	0	accepted	
+Wave	Wave.Follow	Wave.turn_follows	0	accepted	
+Wave	Wave.Follow	Wave.Kept.trans	0	accepted	
+Wave	Wave.Follow	Wave.sent_succ	0	accepted	
+Wave	Wave.Follow	Wave.taken_succ	0	accepted	
+Wave	Wave.Follow	Wave.Runs.clean	0	accepted	
+Wave	Wave.Follow	Wave.afterWrite_clean	0	accepted	
+Wave	Wave.Follow	Wave.tick_kept	0	accepted	
+Wave	Wave.Follow	Wave.execOp_kept	0	accepted	
+Wave	Wave.Follow	Wave.spin_kept	0	accepted	
+Wave	Wave.Follow	Wave.hostRead_like	0	accepted	
+Wave	Wave.Follow	Wave.Runs.kept	0	accepted	
+Wave	Wave.Follow	Wave.afterRead_clean	0	accepted	
+Wave	Wave.Follow	Wave.taken_add	0	accepted	
+Wave	Wave.Follow	Wave.execOp_follows	0	accepted	
+Wave	Wave.Follow	Wave.Kept.refl	0	accepted	
+Wave	Wave.Follow	Wave.Solo.like	0	accepted	
+Wave	Wave.Follow	Wave.turn_clean	0	accepted	
+Wave	Wave.Follow	Wave.Of.step	0	accepted	
+Wave	Wave.Follow	Wave.sent_add	0	accepted	
+Wave	Wave.Follow	Wave.step_like	0	accepted	
+Wave	Wave.Home	Wave.afterWrite_same	0	accepted	
+Wave	Wave.Home	Wave.Waits.tick_empty	0	accepted	
+Wave	Wave.Home	Wave.afterRead_same	0	accepted	
+Wave	Wave.Home	Wave.isPull_spec	0	accepted	
+Wave	Wave.Home	Wave.Waits.tick_full	0	accepted	
+Wave	Wave.Home	Wave.Similar.write	0	accepted	
+Wave	Wave.Home	Wave.Waits.step_osr	0	accepted	
+Wave	Wave.Home	Wave.homeL_mix	0	accepted	
+Wave	Wave.Home	Wave.Similar.read	0	accepted	
+Wave	Wave.Home	Wave.put_mix	0	accepted	
+Wave	Wave.Home	Wave.Waits.at_pull	0	accepted	
+Wave	Wave.Home	Wave.Similar.trans	0	accepted	
+Wave	Wave.Home	Wave.homeLevel_below	0	accepted	
+Wave	Wave.Home	Wave.listens_spec	0	accepted	
+Wave	Wave.Home	Wave.Waits.turn_full	0	accepted	
+Wave	Wave.Home	Wave.home_congr	0	accepted	
+Wave	Wave.Home	Wave.Home.rest	0	accepted	
+Wave	Wave.Home	Wave.waits_spec	0	accepted	
+Wave	Wave.Home	Wave.homeLevel_congr	0	accepted	
+Wave	Wave.Home	Wave.homeOK_home	0	accepted	
+Wave	Wave.Frames	Wave.looks_lt	0	accepted	
+Wave	Wave.Frames	Wave.Drawing.Again.stream	0	accepted	
+Wave	Wave.Frames	Wave.frameAt_apart	0	accepted	
+Wave	Wave.Frames	Wave.arriving_words	0	accepted	
+Wave	Wave.Frames	Wave.Runs.from	0	accepted	
+Wave	Wave.Frames	Wave.Drawing.restsAt_shown	0	accepted	
+Wave	Wave.Frames	Wave.Drawing.Again.rests	0	accepted	
+Wave	Wave.Frames	Wave.Drawing.Again.run	0	accepted	
+Wave	Wave.Frames	Wave.Drawing.quiet_spec	0	accepted	
+Wave	Wave.Frames	Wave.pushes_like	0	accepted	
+Wave	Wave.Frames	Wave.looks_spec	0	accepted	
+Wave	Wave.Frames	Wave.arriving_split	0	accepted	
+Wave	Wave.Frames	Wave.readyAt_mono	0	accepted	
+Wave	Wave.Frames	Wave.taken_from	0	accepted	
+Wave	Wave.Frames	Wave.alone_runs	0	accepted	
+Wave	Wave.Frames	Wave.Drawing.Again.frame	0	accepted	
+Wave	Wave.Frames	Wave.Waits.wait	0	accepted	
+Wave	Wave.Frames	Wave.sent_from	0	accepted	
+Wave	Wave.Frames	Wave.Drawing.still_shown	0	accepted	
+Wave	Wave.Frames	Wave.Of.outputs	0	accepted	
+Wave	Wave.Frames	Wave.Drawing.again_spec	0	accepted	
+Wave	Wave.Stream	Wave.arrivals_apart	0	accepted	
+Wave	Wave.Stream	Wave.home_self	0	accepted	
+Wave	Wave.Stream	Wave.comes_append	0	accepted	
+Wave	Wave.Stream	Wave.takes_append	0	accepted	
+Wave	Wave.Stream	Wave.taken_during	0	accepted	
+Wave	Wave.Stream	Wave.during_runs	0	accepted	
+Wave	Wave.Stream	Wave.boot_split	0	accepted	
+Wave	Wave.Stream	Wave.comes_acts	0	accepted	
+Wave	Wave.Stream	Wave.bootThen_run	258	accepted	Rtl.Chip.view_eq
+Wave	Wave.Stream	Wave.arrivals_late	0	accepted	
+Wave	Wave.Stream	Wave.fair_acts	0	accepted	
+Wave	Wave.Stream	Wave.Drawing.frames_on_pins	258	accepted	Rtl.Chip.view_eq
+Wave	Wave.Stream	Wave.length_acts	0	accepted	
+Wave	Wave.Stream	Wave.of_self	0	accepted	
+Wave	Wave.Stream	Wave.comes_rest	0	accepted	
+Wave	Wave.Stream	Wave.takes_acts	0	accepted	
+Wave	Wave.Stream	Wave.session_run	258	accepted	Rtl.Chip.view_eq
+Wave	Wave.Stream	Wave.readsOf_map	0	accepted	
+Wave	Wave.Stream	Wave.during_out	0	accepted	
+Wave	Wave.Stream	Wave.takes_nothing	0	accepted	
+Wave	Wave.Stream	Wave.arriving_comes	0	accepted	
+Wave	Wave.Stream	Wave.runL_env	0	accepted	
+Wave	Wave.Listen	Wave.hears_stream	0	accepted	
+Wave	Wave.Listen	Wave.coming_words	0	accepted	
+Wave	Wave.Listen	Wave.InTime.none	0	accepted	
+Wave	Wave.Listen	Wave.pushes_mix	0	accepted	
+Wave	Wave.Listen	Wave.restL_mix	0	accepted	
+Wave	Wave.Listen	Wave.Piece.run	0	accepted	
+Wave	Wave.Listen	Wave.hears_on_pins	258	accepted	Rtl.Chip.view_eq
+Wave	Wave.Listen	Wave.Hears.reading	0	accepted	
+Wave	Wave.Listen	Wave.Piece.of_check	0	accepted	
+Wave	Wave.Listen	Wave.InTurn.later	0	accepted	
+Wave	Wave.Listen	Wave.InTurn.mono	0	accepted	
+Wave	Wave.Listen	Wave.restOK_rest	0	accepted	
+Wave	Wave.Listen	Wave.mach_put	0	accepted	
+Wave	Wave.Listen	Wave.coming_add	0	accepted	
+Wave	Wave.Listen	Wave.split_early	0	accepted	
+Wave	Wave.Listen	Wave.Piece.heard	0	accepted	
+Wave	Wave.Listen	Wave.coming_late	0	accepted	
+Wave	Wave.Link	Wave.Drawing.highUntil_joined	0	accepted	
+Wave	Wave.Link	Wave.Drawing.arrives	200	accepted	Rtl.Chip.view_eq
+Wave	Wave.Link	Wave.Drawing.Fits.congr	0	accepted	
+Wave	Wave.Link	Wave.Drawing.getLsbD_idle	0	accepted	
+Wave	Wave.Link	Wave.Drawing.Shows.fits	0	accepted	
+Wave	Wave.Link	Wave.Drawing.extAt_joined	0	accepted	
+Wave	Wave.Link	Wave.Drawing.start_heard	0	accepted	
+Wave	Wave.Link	Wave.Cell.Shown.allows	0	accepted	
+Wave	Wave.Link	Wave.Cell.steady_allows	0	accepted	
+Wave	Wave.Link	Wave.Drawing.sends_iff	0	accepted	
+Wave	Wave.Link	Wave.Drawing.getLsbD_wires	0	accepted	
+Wave	Wave.Page	Wave.Says.and	0	accepted	
+Wave	Wave.Page	Wave.Reads.says	0	accepted	
+Wave	Wave.Page	Wave.Reads.one	0	accepted	
+Wave	Wave.Meets	Wave.Piece.on_pins	200	accepted	Rtl.Chip.view_eq
+Wave	Wave.Meets	Wave.Piece.repeats	258	accepted	Rtl.Chip.view_eq
+Wave	Wave.Meets	Wave.Piece.arrives	200	accepted	Rtl.Chip.view_eq
+Wave	Wave.Uart	Wave.Uart.tx_loads	0	accepted	Wave.Uart.tx_loads._proof_1_1
+Wave	Wave.Uart	Wave.Uart.uart_rx_drawn	200	accepted	Rtl.Chip.view_eq Wave.Uart.rx_loads._proof_1_1
+Wave	Wave.Uart	Wave.Uart.rx_loads	0	accepted	Wave.Uart.rx_loads._proof_1_1
+Wave	Wave.Uart	Wave.Uart.rx_check	0	accepted	
+Wave	Wave.Uart	Wave.Uart.rx_hears	0	accepted	
+Wave	Wave.Uart	Wave.Uart.tx_check	0	accepted	
+Wave	Wave.Uart	Wave.Uart.uart_tx_drawn	200	accepted	Rtl.Chip.view_eq Wave.Uart.tx_loads._proof_1_1
+Wave	Wave.Uart	Wave.Uart.uart_rx_stream	258	accepted	Rtl.Chip.view_eq Wave.Uart.rx_loads._proof_1_1
+Wave	Wave.TwoBytes	Wave.TwoBytes.again	0	accepted	
+Wave	Wave.TwoBytes	Wave.TwoBytes.frames	258	accepted	Wave.TwoBytes.loads._proof_1_1 Rtl.Chip.view_eq
+Wave	Wave.TwoBytes	Wave.TwoBytes.two_bytes_heard	258	accepted	Rtl.Chip.view_eq Wave.Uart.rx_loads._proof_1_1
+Wave	Wave.TwoBytes	Wave.TwoBytes.two_bytes	258	accepted	Wave.TwoBytes.loads._proof_1_1 Rtl.Chip.view_eq
+Wave	Wave.TwoBytes	Wave.TwoBytes.loads	0	accepted	Wave.TwoBytes.loads._proof_1_1
+Wave	Wave.Address	Wave.Address.device_hears	0	accepted	
+Wave	Wave.Address	Wave.Address.every_byte	0	accepted	
+Wave	Wave.Address	Wave.Address.loads	0	accepted	Wave.Address.loads._proof_1_1
+Wave	Wave.Address	Wave.Address.only_when_called	258	accepted	Rtl.Chip.view_eq Wave.Address.loads._proof_1_1
+Wave	Wave.Address	Wave.Address.answers	258	accepted	Rtl.Chip.view_eq Wave.Address.loads._proof_1_1
+Wave	Wave.Tolerance	Wave.Uart.rxFrame_cells	0	accepted	
+Wave	Wave.Tolerance	Wave.Uart.rxFrame_nonempty	0	accepted	
+Wave	Wave.Tolerance	Wave.Uart.rxFrame_shape	0	accepted	
+Wave	Wave.Tolerance	Wave.Uart.getLsbD_rxAt	0	accepted	
+Wave	Wave.Tolerance	Wave.Uart.uart_rx_tolerates	200	accepted	Rtl.Chip.view_eq Wave.Uart.rx_loads._proof_1_1
+Wave	Wave.Tolerance	Wave.Uart.rxFrame_start	0	accepted	
+Wave	Wave.Gapless	Wave.Runs.unlost	0	accepted	
+Wave	Wave.Gapless	Wave.execOp_mute	0	accepted	
+Wave	Wave.Gapless	Wave.Drawing.fed_on_pins	258	accepted	Rtl.Chip.view_eq
+Wave	Wave.Gapless	Wave.feed_acts	0	accepted	
+Wave	Wave.Gapless	Wave.KeepsUp.queue	0	accepted	
+Wave	Wave.Gapless	Wave.spin_delay	0	accepted	
+Wave	Wave.Gapless	Wave.mute_spec	0	accepted	
+Wave	Wave.Gapless	Wave.Drawing.Again.fed	0	accepted	
+Wave	Wave.Gapless	Wave.filled_keepsUp	0	accepted	
+Wave	Wave.Gapless	Wave.Waits.spin_full	0	accepted	
+Wave	Wave.Gapless	Wave.readsOf_nothing	0	accepted	
+Wave	Wave.Gapless	Wave.turn_room	0	accepted	
+Wave	Wave.Gapless	Wave.Waits.hold	0	accepted	
+Wave	Wave.Gapless	Wave.Similar.waits_as	0	accepted	
+Wave	Wave.Gapless	Wave.feed_keepsUp	0	accepted	
+Wave	Wave.Gapless	Wave.lasting_feed	0	accepted	
+Wave	Wave.Gapless	Wave.Drawing.gapless_on_pins	258	accepted	Rtl.Chip.view_eq
+Wave	Wave.Gapless	Wave.Drawing.Again.gapless	0	accepted	
+Wave	Wave.Gapless	Wave.tick_mute	0	accepted	
+Wave	Wave.Gapless	Wave.arrivals_feed	0	accepted	
+Wave	Wave.Gapless	Wave.supply_split	0	accepted	
+Wave	Wave.Gapless	Wave.Waits.unlost	0	accepted	
+Wave	Wave.Gapless	Wave.Waits.turn_holding	0	accepted	
+Wave	Wave.Gapless	Wave.turn_unlost	0	accepted	
+Wave	Wave.Player	Wave.Player.plays_every	0	accepted	
+Wave	Wave.Player	Wave.Player.one_again	0	accepted	
+Wave	Wave.Player	Wave.Player.frame_start	0	accepted	
+Wave	Wave.Player	Wave.Player.one_fed	258	accepted	Rtl.Chip.view_eq Wave.Player.one_loads._proof_1_1
+Wave	Wave.Player	Wave.Player.eight_plays	258	accepted	Rtl.Chip.view_eq Wave.Player.eight_loads._proof_1_1
+Wave	Wave.Player	Wave.Player.eight_again	0	accepted	
+Wave	Wave.Player	Wave.Player.every_waveform_eight_fed	258	accepted	Rtl.Chip.view_eq Wave.Player.eight_loads._proof_1_1
+Wave	Wave.Player	Wave.Player.every_waveform	258	accepted	Rtl.Chip.view_eq Wave.Player.one_loads._proof_1_1
+Wave	Wave.Player	Wave.Player.one_loads	0	accepted	Wave.Player.one_loads._proof_1_1
+Wave	Wave.Player	Wave.Player.every_waveform_eight	258	accepted	Rtl.Chip.view_eq Wave.Player.eight_loads._proof_1_1
+Wave	Wave.Player	Wave.Player.wordsOf_bit	0	accepted	
+Wave	Wave.Player	Wave.Player.one_plays	258	accepted	Rtl.Chip.view_eq Wave.Player.one_loads._proof_1_1
+Wave	Wave.Player	Wave.Player.frame_shown	0	accepted	
+Wave	Wave.Player	Wave.Player.plays	258	accepted	Rtl.Chip.view_eq
+Wave	Wave.Player	Wave.Player.wordOf_bits	0	accepted	
+Wave	Wave.Player	Wave.Player.length_wordsOf	0	accepted	
+Wave	Wave.Player	Wave.Player.eight_loads	0	accepted	Wave.Player.eight_loads._proof_1_1
+Wave	Wave.Player	Wave.Player.plays_fed	258	accepted	Rtl.Chip.view_eq
+Wave	Wave.Player	Wave.Player.every_waveform_fed	258	accepted	Rtl.Chip.view_eq Wave.Player.one_loads._proof_1_1
+Wave	Wave.Player	Wave.Player.eight_fed	258	accepted	Rtl.Chip.view_eq Wave.Player.eight_loads._proof_1_1
+Wave	Wave.Drift	Wave.Drawing.sureCell_allows	0	accepted	
+Wave	Wave.Drift	Wave.first_of	0	accepted	
+Wave	Wave.Drift	Wave.Drawing.start_from	0	accepted	
+Wave	Wave.Drift	Wave.Drift.steady	0	accepted	
+Wave	Wave.Drift	Wave.Drawing.start_heardApart	0	accepted	
+Wave	Wave.Drift	Wave.Drawing.at_after	0	accepted	
+Wave	Wave.Drift	Wave.Drawing.cell_before_edge	0	accepted	
+Wave	Wave.Drift	Wave.Drawing.at_before	0	accepted	
+Wave	Wave.Drift	Wave.Drawing.edge_pos	0	accepted	
+Wave	Wave.Clocks	Wave.Piece.arrives_apart	200	accepted	Rtl.Chip.view_eq
+Wave	Wave.Clocks	Wave.Drawing.Shows.fits_apart	0	accepted	
+Wave	Wave.Clocks	Wave.Drawing.arrives_apart	200	accepted	Rtl.Chip.view_eq
+Pio	Pio.Exec	Pio.and_lowMask	0	accepted	
+Pio	Pio.Exec	Pio.in_eq	0	accepted	
+Pio	Pio.Exec	Pio.bits_le	0	accepted	
+Pio	Pio.Exec	Pio.mov_eq	0	accepted	
+Pio	Pio.Exec	Pio.rxDepth_eq	0	accepted	
+Pio	Pio.Exec	Pio.out_eq	0	accepted	
+Pio	Pio.Exec	Pio.getLsbD_low	0	accepted	
+Pio	Pio.Exec	Pio.jmp_eq	0	accepted	
+Pio	Pio.Exec	Pio.apply_directions	0	accepted	
+Pio	Pio.Exec	Pio.extract_zero	0	accepted	
+Pio	Pio.Exec	Pio.lowMask_out	0	accepted	
+Pio	Pio.Exec	Pio.irq_eq	0	accepted	
+Pio	Pio.Exec	Pio.getLsbD_lowMask	0	accepted	
+Pio	Pio.Exec	Pio.lowMask_five	0	accepted	
+Pio	Pio.Exec	Pio.cases3	0	accepted	
+Pio	Pio.Exec	Pio.writeSet_eq	0	accepted	
+Pio	Pio.Exec	Pio.push_eq	0	accepted	
+Pio	Pio.Exec	Pio.pull_eq	0	accepted	
+Pio	Pio.Exec	Pio.apply_nothing	0	accepted	
+Pio	Pio.Exec	Pio.wait_eq	0	accepted	
+Pio	Pio.Exec	Pio.flagOf_eq	0	accepted	
+Pio	Pio.Exec	Pio.set_eq	0	accepted	
+Pio	Pio.Exec	Pio.shiftIn_eq	0	accepted	
+Pio	Pio.Exec	Pio.bits_pos	0	accepted	
+Pio	Pio.Exec	Pio.put_zero	0	accepted	
+Pio	Pio.Exec	Pio.txDepth_eq	0	accepted	
+Pio	Pio.Exec	Pio.shiftOut_eq	0	accepted	
+Pio	Pio.Exec	Pio.apply_levels	0	accepted	
+Pio	Pio.Exec	Pio.writeOut_eq	0	accepted	
+Pio	Pio.Exec	Pio.full_iff	0	accepted	
+Pio	Pio.Exec	Pio.cases2	0	accepted	
+Pio	Pio.Tick	Pio.delay_eq	0	accepted	
+Pio	Pio.Tick	Pio.refill_off	0	accepted	
+Pio	Pio.Tick	Pio.refill_of_not_due	0	accepted	
+Pio	Pio.Tick	Pio.tick_attempt	0	accepted	
+Pio	Pio.Tick	Pio.refill_with	0	accepted	
+Pio	Pio.Tick	Pio.clean_of_manual	0	accepted	
+Pio	Pio.Tick	Pio.fill_self	0	accepted	
+Pio	Pio.Tick	Pio.refill_refill	0	accepted	
+Pio	Pio.Tick	Pio.exec_eq	0	accepted	
+Pio	Pio.Tick	Pio.read_refill	0	accepted	
+Pio	Pio.Tick	Pio.put_put	0	accepted	
+Pio	Pio.Tick	Pio.pins_none	0	accepted	
+Pio	Pio.Tick	Pio.tick_eq	0	accepted	
+Pio	Pio.Tick	Pio.execute_fill	0	accepted	
+Pio	Pio.Tick	Pio.finish_fill	0	accepted	
+Pio	Pio.Tick	Pio.isPull_eq	0	accepted	
+Pio	Pio.Tick	Pio.not_due_refill	0	accepted	
+Pio	Pio.Tick	Pio.pull_refill	0	accepted	
+Pio	Pio.Tick	Pio.Same.fields	0	accepted	
+Pio	Pio.Tick	Pio.finish_eq	0	accepted	
+Pio	Pio.Tick	Pio.refill_of_due	0	accepted	
+Pio	Pio.Tick	Pio.same_iff	0	accepted	
+Pio	Pio.Tick	Pio.refill_comm	0	accepted	
+Pio	Pio.Tick	Pio.side_eq	0	accepted	
+Pio	Pio.Tick	Pio.decode_op	0	accepted	
+Pio	Pio.Tick	Pio.not_due_cycle	0	accepted	
+Pio	Pio.Tick	Pio.chip_side	0	accepted	
+Pio	Pio.Tick	Pio.writeSide_eq	0	accepted	
+Pio	Pio.Every	Pio.hostRead_rxf	0	accepted	
+Pio	Pio.Every	Pio.Block.get_filled	0	accepted	
+Pio	Pio.Every	Pio.refill_push	0	accepted	
+Pio	Pio.Every	Pio.Agree.served	0	accepted	
+Pio	Pio.Every	Pio.Agree.write	0	accepted	
+Pio	Pio.Every	Pio.SameMachine.tx	0	accepted	
+Pio	Pio.Every	Pio.agree_ofChip	0	accepted	
+Pio	Pio.Every	Pio.getLsbD_flag	0	accepted	
+Pio	Pio.Every	Pio.Agree.put	0	accepted	
+Pio	Pio.Every	Pio.sm_setSM	0	accepted	
+Pio	Pio.Every	Pio.merge_flags	0	accepted	
+Pio	Pio.Every	Pio.execute_flags	0	accepted	
+Pio	Pio.Every	Pio.clock_flags	0	accepted	
+Pio	Pio.Every	Pio.Agree.clock	0	accepted	
+Pio	Pio.Every	Pio.Agree.calmClock	0	accepted	
+Pio	Pio.Every	Pio.unseen	0	accepted	
+Pio	Pio.Every	Pio.stepSM_eq	0	accepted	
+Pio	Pio.Every	Pio.divide_eq	0	accepted	
+Pio	Pio.Every	Pio.get_put	0	accepted	
+Pio	Pio.Every	Pio.every	0	accepted	
+Pio	Pio.Every	Pio.Agree.map	0	accepted	
+Pio	Pio.Every	Pio.Agree.filled	0	accepted	
+Pio	Pio.Every	Pio.Agree.machines	0	accepted	
+Pio	Pio.Every	Pio.write_instr	0	accepted	
+Pio	Pio.Every	Pio.Agree.promptClock	0	accepted	
+Pio	Pio.Every	Pio.tick_frame	0	accepted	
+Pio	Pio.Every	Pio.flagOf_lt	0	accepted	
+Pio	Pio.Inputs	Pio.clock_gpios	0	accepted	
+Pio	Pio.Inputs	Pio.getLsbD_pins	0	accepted	
+Pio	Pio.Inputs	Pio.Block.clock_get	0	accepted	
+Pio	Pio.Inputs	Pio.Machine.clock_gpios	0	accepted	
+Pio	Pio.Inputs	Pio.Inlet.seen_after	0	accepted	
+Pio	Pio.Inputs	Pio.Block.gpios_filled	0	accepted	
+Pio	Pio.Inputs	Pio.execute_gpios	0	accepted	
+Pio	Pio.Inputs	Pio.prompt_gpios	0	accepted	
+Pio	Pio.Inputs	Pio.same_all	0	accepted	
+Pio	Pio.Inputs	Pio.getLsbD_one	0	accepted	
+Pio	Pio.Inputs	Pio.Block.machines_gpios	0	accepted	
+Pio	Pio.Inputs	Pio.or_and_zero	0	accepted	
+Pio	Pio.Inputs	Pio.low_pins	0	accepted	
+Pio	Pio.Inputs	Pio.gpios_fetched	0	accepted	
+Pio	Pio.Inputs	Pio.calm_gpios	0	accepted	
+Pio	Pio.Inputs	Pio.Block.gpios_served	0	accepted	
+Pio	Pio.Inputs	Pio.gpios_refill	0	accepted	
+Pio	Pio.Inputs	Pio.same_bit	0	accepted	
+Pio	Pio.Manual	Pio.every_manual	0	accepted	
+Pio	Pio.Manual	Pio.Block.clock_turns	0	accepted	
+Pio	Pio.Manual	Pio.Manual.clock	0	accepted	
+Pio	Pio.Manual	Pio.movOperation_isSome	0	accepted	
+Pio	Pio.Manual	Pio.mov_isSome	0	accepted	
+Pio	Pio.Manual	Pio.execute_keeps	0	accepted	
+Pio	Pio.Manual	Pio.movSource_isSome	0	accepted	
+Pio	Pio.Manual	Pio.Manual.clock_some	0	accepted	
+Pio	Pio.Manual	Pio.withSide_turns	0	accepted	
+Pio	Pio.Manual	Pio.movTo_isSome	0	accepted	
+Pio	Pio.Manual	Pio.Block.get_served	0	accepted	
+Pio	Pio.Manual	Pio.refill_fetches	0	accepted	
+Pio	Pio.Manual	Pio.clock_turns	0	accepted	
+Pio	Pio.Manual	Pio.execute_isSome	0	accepted	
+Pio	Pio.Manual	Pio.put_off	0	accepted	
+Pio	Pio.Manual	Pio.execute_turns	0	accepted	
+Pio	Pio.Manual	Pio.Manual.calm	0	accepted	
+Pio	Pio.Manual	Pio.withSide_clear	0	accepted	
+Pio	Pio.Manual	Pio.fetches_start	0	accepted	
+Pio	Pio.Manual	Pio.clock_fetches	0	accepted	
+Pio	Pio.Manual	Pio.agree_start	0	accepted	
+Pio	Pio.Verilog	Pio.board_inputs	0	accepted	
+Pio	Pio.Verilog	Pio.step_rest	0	accepted	
+Pio	Pio.Verilog	Pio.steady_on_pins	258	accepted	Rtl.Chip.view_eq
+Pio	Pio.Verilog	Pio.Manual.calmClock	0	accepted	
+Pio	Pio.Verilog	Pio.every_on_pins	258	accepted	Rtl.Chip.view_eq
+Pio	Pio.Verilog	Pio.Act.ops	0	accepted	
+Pio	Pio.Verilog	Pio.write_imem	0	accepted	
+Pio	Pio.Verilog	Pio.write_config	0	accepted	
+Pio	Pio.Verilog	Pio.busReads_append	0	accepted	
+Pio	Pio.Verilog	Pio.foldl_set	0	accepted	
+Pio	Pio.Verilog	Pio.writes_blind	0	accepted	
+Pio	Pio.Verilog	Pio.levelsAt_chip	0	accepted	
+Pio	Pio.Verilog	Pio.inputs_on_pins	258	accepted	Rtl.Chip.view_eq
+Pio	Pio.Verilog	Pio.Agree.ports	0	accepted	
+Pio	Pio.Verilog	Pio.Carries.clock	0	accepted	
+Pio	Pio.Verilog	Pio.inputs_on_pins_of	258	accepted	Rtl.Chip.view_eq
+Pio	Pio.Verilog	Pio.ahead_arrive	0	accepted	
+Pio	Pio.Verilog	Pio.arrive_stimulus	0	accepted	
+Pio	Pio.Verilog	Pio.Act.mem_bus	0	accepted	
+Pio	Pio.Verilog	Pio.Manual.onBoard	0	accepted	
+Pio	Pio.Verilog	Pio.tells_some	0	accepted	
+Pio	Pio.Verilog	Pio.board_eq	0	accepted	
+Pio	Pio.Verilog	Pio.getLsbD_inputs	0	accepted	
+Pio	Pio.Verilog	Pio.prompt_on_pins	258	accepted	Rtl.Chip.view_eq
+Pio	Pio.Verilog	Pio.levelsAt_earlier	0	accepted	
+Pio	Pio.Verilog	Pio.Manual.inputs_on_pins	258	accepted	Rtl.Chip.view_eq
+Pio	Pio.Verilog	Pio.Manual.chip_on_pins	258	accepted	Rtl.Chip.view_eq
+Pio	Pio.Verilog	Pio.board_turns	0	accepted	
+Pio	Pio.Verilog	Pio.Ahead.clock	0	accepted	
+Pio	Pio.Verilog	Pio.Agree.enable	0	accepted	
+Pio	Pio.Verilog	Pio.writes_loadAll	0	accepted	
+Pio	Pio.Verilog	Pio.Tells.append	0	accepted	
+Pio	Pio.Verilog	Pio.readsM_eq	0	accepted	
+Pio	Pio.Verilog	Pio.prompt_chip_on_pins	258	accepted	Rtl.Chip.view_eq
+Pio	Pio.Verilog	Pio.calm_chip_on_pins	258	accepted	Rtl.Chip.view_eq
+Pio	Pio.Verilog	Pio.loadAll_quiet	0	accepted	
+Pio	Pio.Verilog	Pio.chip_on_pins	258	accepted	Rtl.Chip.view_eq
+Pio	Pio.Verilog	Pio.Agree.reads	0	accepted	
+Pio	Pio.Verilog	Pio.writes_queue	0	accepted	
+Pio	Pio.Verilog	Pio.on_pins	258	accepted	Rtl.Chip.view_eq
+Pio	Pio.Verilog	Pio.levelsAt_inputs	0	accepted	
+Pio	Pio.Verilog	Pio.map_quiet	0	accepted	
+Pio	Pio.Verilog	Pio.follows_prompt	0	accepted	
+Pio	Pio.Verilog	Pio.busReads_quiet	0	accepted	
+Pio	Pio.Verilog	Pio.calm_on_pins	258	accepted	Rtl.Chip.view_eq
+Pio	Pio.Verilog	Pio.Agree.sees	0	accepted	
+Pio	Pio.Verilog	Pio.follows_calm	0	accepted	
+Pio	Pio.Verilog	Pio.onBoard_steady	0	accepted	
+Pio	Pio.Verilog	Pio.board_steady	0	accepted	
+Pio	Pio.Verilog	Pio.no_force	0	accepted	
+Pio	Pio.Verilog	Pio.loads_start	0	accepted	
+Pio	Pio.Verilog	Pio.setSM_setSM	0	accepted	
+Pio	Pio.Verilog	Pio.Manual.on_pins	258	accepted	Rtl.Chip.view_eq
+Pio	Pio.Verilog	Pio.writes_append	0	accepted	
+Pio	Pio.Verilog	Pio.Manual.blind_steady	0	accepted	
+Pio	Pio.Verilog	Pio.board_manual	0	accepted	
+Pio	Pio.Verilog	Pio.writes_txW	0	accepted	
+Pio	Pio.Verilog	Pio.flatMap_three	0	accepted	
+Pio	Pio.Verilog	Pio.levelsAt_pads	0	accepted	
+Pio	Pio.Verilog	Pio.Carries.arrive	0	accepted	
+Pio	Pio.Verilog	Pio.arrive_append	0	accepted	
+Pio	Pio.Verilog	Pio.queue_quiet	0	accepted	
+Pio	Pio.Verilog	Pio.blind_on_pins	258	accepted	Rtl.Chip.view_eq
+Pio	Pio.Verilog	Pio.loads_of_boots	0	accepted	
+Pio	Pio.Session	Pio.Block.norm_eq	0	accepted	
+Pio	Pio.Session	Pio.Inlet.norm_eq	0	accepted	
+Pio	Pio.Session	Pio.board_told	0	accepted	
+Pio	Pio.Session	Pio.onBoard_told	0	accepted	
+Pio	Pio.Session	Pio.State.norm_eq	0	accepted	
+Pio	Pio.Session	Pio.arrive_still	0	accepted	
+Pio	Pio.Session	Pio.forceWords_eq	0	accepted	
+Pio	Pio.Differences	Pio.differs_autopull	0	accepted	
+Pio	Pio.Differences	Pio.readback_on_pins	258	accepted	Rtl.Chip.view_eq
+Pio	Pio.Differences	Pio.differs_irq	0	accepted	
+Pio	Pio.Differences	Pio.differs_clear	0	accepted	
+Pio	Pio.Differences	Pio.differs_autopush	0	accepted	
+Pio	Pio.Differences	Pio.differs_readback	0	accepted	
+Pio	Pio.Differences	Pio.differs_divider	0	accepted	
+Pio	Pio.Differences	Pio.differs_input	0	accepted	
+Pio	Pio.Differences	Pio.differs_room	0	accepted	
+Pio	Pio.Programs	Pio.runsAlike	258	accepted	Rtl.Chip.view_eq
+Pio	Pio.Programs	Pio.runsAlike_all	258	accepted	Rtl.Chip.view_eq
+Pio	Pio.Programs	Pio.plain_words	0	accepted	
+Pio	Pio.Programs	Pio.memory_words	0	accepted	
+Pio	Pio.Programs	Pio.gpiosOf_blind	0	accepted	
+Pio	Pio.Programs	Pio.plain_steady	0	accepted	
+Pio	Pio.Shipped	Pio.Ready.manual	0	accepted	
+Pio	Pio.Shipped	Pio.shipped_listens	0	accepted	Pio.shipped_listens._proof_1_1
+Pio	Pio.Shipped	Pio.gets_ws2812	0	accepted	
+Pio	Pio.Shipped	Pio.gets_spi	0	accepted	
+Pio	Pio.Shipped	Pio.gets_on_pins	258	accepted	Rtl.Chip.view_eq
+Pio	Pio.Shipped	Pio.image_prompt_on_pins	258	accepted	Rtl.Chip.view_eq
+Pio	Pio.Shipped	Pio.shipped_isPio	0	accepted	Pio.shipped_pio._proof_1_1
+Pio	Pio.Shipped	Pio.shipped_pio	0	accepted	Pio.shipped_pio._proof_1_1
+Pio	Pio.Shipped	Pio.image_on_pins	258	accepted	Rtl.Chip.view_eq
+Pio	Pio.Shipped	Pio.image_inputs_on_pins	258	accepted	Rtl.Chip.view_eq
+Pio	Pio.Shipped	Pio.gets_jtag	0	accepted	
+Pio	Pio.Shipped	Pio.shipped_ready	0	accepted	Pio.shipped_ready._proof_1_1
+Pio	Pio.Shipped	Pio.shipped_on_pins	258	accepted	Rtl.Chip.view_eq Pio.shipped_pio._proof_1_1
+Pio	Pio.Shipped	Pio.image_chip_on_pins	258	accepted	Rtl.Chip.view_eq

@@ -1,0 +1,18 @@
+# Z80 CPU: I/O write cycle (OUT) to a peripheral with two address lines (i, j): T1, T2, TW, T3; data (a to h) from the middle of T1 to the end of T3, /IORQ and /WR low from the start of T2 to the middle of T3
+# Z80 CPU manual at 2.5 MHz: a T state is 400 ns = 10 clocks, a cell is half of it
+cell 5
+out   0 d0      ..?aaaaaaa?.
+out   1 d1      ..?bbbbbbb?.
+out   2 d2      ..?ccccccc?.
+out   3 d3      ..?ddddddd?.
+out   4 d4      ..?eeeeeee?.
+out   5 d5      ..?fffffff?.
+out   6 d6      ..?ggggggg?.
+out   7 d7      ..?hhhhhhh?.
+out   8 a0      ??iiiiiiii??
+out   9 a1      ??jjjjjjjj??
+out  10 iorq_n  ----_____---
+out  11 wr_n    ----_____---
+out  12 rd_n    ------------
+out  13 mreq_n  ------------
+out  14 m1_n    ------------

@@ -1,0 +1,4 @@
+# modified Miller, NFC-A reader to card: a short frame (REQA, WUPA) of start, 7 bits LSB first, end; the host codes each data bit as two letters: if the first (a, c, .. o) is 0 there is a pause at the start of the bit, if the second (b, d, .. n) is 0 a pause in its middle
+# ISO 14443-2 at 106 kbit/s: a bit is 128/fc = 9.44 us = 236 clocks, the pause 59 clocks = 2.36 us (2.06 to 3.0 us); REQA 0x26 is a to o = 011010110110110
+cell 59
+out   1 data  ----_---a-b-c-d-e-f-g-h-i-j-k-l-m-n-o-----------

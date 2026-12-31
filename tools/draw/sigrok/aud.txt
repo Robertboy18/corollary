@@ -1,0 +1,9 @@
+# Renesas AUD branch trace: idle 0011, command 1011 (a 32-bit address follows), eight nibbles with nAUDSYNC low, A3-A0 first, idle again.
+# AUDCK runs all the time at a rate that follows the CPU clock, here 3.125 MHz; the lines are taken when it rises (sigrok decoder), so here they change when it falls.
+cell 4
+out   0 audata0  ------aaeeiimmqquuyy22----
+out   1 audata1  ------bbffjjnnrrvvzz33----
+out   2 audata2  ______ccggkkoossww0044____
+out   3 audata3  ____--ddhhllppttxx1155____
+out   4 audck    _-_-_-_-_-_-_-_-_-_-_-_-_-
+out   5 naudsync ------________________----

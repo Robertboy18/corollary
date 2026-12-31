@@ -1,0 +1,123 @@
+import Lean
+import Std.Tactic.BVDecide.Reflect
+
+/-!
+# Checking proof dependencies
+
+Two commands that make a build fail. `check` does if a theorem depends on an axiom that it doesn't
+accept, and `checkImports` if there is a file that `check` never sees.
+
+`Corollary/Axioms.lean` runs both on the library `Corollary`, and `KernelProofs.lean` runs `check`
+on its own theorems. The proof about the Verilog uses it too (`Rtl.lean`, `RtlPins.lean`), and there
+the axioms of `bv_decide` are accepted as well, and counted. `Pio.lean`, `Wave.lean` and the files
+that `draw` writes do the same, because their theorems rest on that proof. The tests of the check
+are in `Corollary/Axioms.lean` and `Rtl.lean`.
+-/
+
+namespace Corollary.Axioms
+
+open Lean Elab Command
+
+/-- The three axioms of Lean's logic. Any theorem may depend on them. -/
+def standard : List Name := [``propext, ``Classical.choice, ``Quot.sound]
+
+/-- Is this the statement of an axiom that `bv_decide` adds? `bv_decide` proves facts about bits by
+asking a SAT solver, a program that searches for a counterexample and, if there is none, writes down
+why: a certificate. Lean then runs its own checker on the certificate, as compiled code, and if that
+says `true` it adds the axiom `verifyBVExpr e c = true`: "the checker accepts the certificate `c`
+for the formula `e`". The rest, from there to the goal, is an ordinary proof.
+
+We look at what the axiom says and not at its name, so one that says anything else doesn't pass. We
+don't run the checker again, and we can't tell who declared the axiom: one of this form that
+somebody wrote by hand would pass. That is why `check` has to be told in which modules to accept
+them. -/
+def isCertificate (type : Expr) : Bool :=
+  type.isAppOfArity ``Eq 3 && type.appArg!.isConstOf ``Bool.true &&
+    type.appFn!.appArg!.isAppOfArity ``Std.Tactic.BVDecide.Reflect.verifyBVExpr 2
+
+/-- Goes through every theorem of every imported module whose name starts with `root`, and of the
+file that is being built. It throws one error that lists each axiom outside `standard` that one of
+them depends on, each `axiom` declared there, and each name in `required` that isn't a theorem.
+
+If all is well it says how many theorems it has seen: first the ones that are written in the sources
+(a row of a table that begins with a name counts), then the ones that Lean or one of our commands
+has generated, such as the fields of structures that are propositions.
+
+An axiom that passes `isCertificate` is fine too if its module's name starts with one of
+`certificates`, and the report counts these. A name in `required` stands for whatever theorem has
+it. What that theorem says is for its reader. -/
+def check (root : Name) (required : List Name := []) (certificates : List Name := []) :
+    CommandElabM Unit := do
+  let env ← getEnv
+  let home (a : Name) : Name :=
+    ((env.getModuleIdxFor? a).bind (env.header.moduleNames[·]?)).getD env.mainModule
+  let accepted (a : Name) : Bool :=
+    certificates.any (·.isPrefixOf (home a)) && (env.find? a).any (isCertificate ·.type)
+  let mut mods : Array (Name × Array ConstantInfo) := #[]
+  for (m, d) in env.header.moduleNames.zip env.header.moduleData do
+    if root.isPrefixOf m then mods := mods.push (m, d.constants)
+  mods := mods.push (env.mainModule, env.constants.map₂.foldl (fun cs _ c => cs.push c) #[])
+  let mut errs : Array MessageData := #[]
+  let mut thms : NameSet := {}
+  let mut certs : NameSet := {}
+  let mut written : Nat := 0
+  let mut generated : Nat := 0
+  for (m, cs) in mods do
+    for c in cs.qsort (fun a b => a.name.lt b.name) do
+      let name := privateToUserName c.name
+      match c with
+      | .axiomInfo _ =>
+          unless accepted c.name do errs := errs.push m!"the axiom {name} is declared in {m}"
+      | .thmInfo _ =>
+          thms := thms.insert c.name
+          let ranges ← findDeclarationRanges? c.name
+          if !env.isProjectionFn c.name && ranges.any (fun r => r.selectionRange.pos != r.range.pos) then
+            written := written + 1
+          else generated := generated + 1
+          for a in ← collectAxioms c.name do
+            if standard.contains a then continue
+            if accepted a then certs := certs.insert a
+            else errs := errs.push m!"{name} depends on the axiom {a}"
+      | _ => pure ()
+  for n in required do
+    unless thms.contains n do
+      errs := errs.push m!"{n} is required, but it is not a theorem checked here"
+  unless errs.isEmpty do
+    throwError "axiom check failed under {root}:{indentD (MessageData.joinSep errs.toList "\n")}"
+  let which := if !certificates.isEmpty then m!"propext, Classical.choice, Quot.sound and those that \
+    bv_decide adds for the certificates it had compiled code check, {certs.size} in all." else
+    m!"propext, Classical.choice and Quot.sound."
+  logInfo m!"axiom check under {root}: {written} theorems in {mods.size} modules \
+    ({generated} more generated by Lean) depend on no axiom other than {which}"
+
+/-- Fails unless every file in the directory of the modules `root.…` is imported by the file that is
+being built, because `check` only walks what is imported. It looks for that directory next to the
+file, then one level up, and so on. -/
+def checkImports (root : Name) : CommandElabM Unit := do
+  let env ← getEnv
+  let file ← IO.FS.realPath (← getFileName)
+  let mut dir := file
+  repeat
+    let some up := dir.parent | throwError "axiom check: no directory {root} beside or above {file}"
+    dir := up
+    if ← (up / root.toString).isDir then break
+  dir := dir / root.toString
+  let mut missing : Array Name := #[]
+  for f in ← dir.walkDir do
+    if f.extension == some "lean" && f != file then
+      let rel := (f.withExtension "").components.drop dir.components.length
+      let m := rel.foldl Name.str root
+      unless env.header.moduleNames.contains m do missing := missing.push m
+  unless missing.isEmpty do
+    throwError "axiom check: these modules are not imported by {file.fileName.getD ""}, so their \
+      theorems would not be checked; add an import for each:\
+      {indentD (MessageData.joinSep ((missing.qsort Name.lt).toList.map (m!"import {·}")) "\n")}"
+
+/-- `sandbox c₁ … cₙ end_sandbox` runs the commands and then forgets them, so that an axiom planted
+for a test never reaches the library. -/
+scoped syntax (name := sandbox) "sandbox" ppLine (command ppLine)* "end_sandbox" : command
+
+elab_rules : command
+  | `(sandbox $cs* end_sandbox) => withoutModifyingEnv (cs.forM elabCommand)
+
+end Corollary.Axioms

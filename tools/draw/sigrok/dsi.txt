@@ -1,0 +1,4 @@
+# DSI lighting control: start bit, one byte with the dimmer level (bit 7 first), four stop bits, Manchester code.
+# 1200 baud: a half bit is 833.3 us = 20833 clocks.  Idle low, start bit low-high, a one is high-low, a zero low-high (all from the sigrok decoder with its default polarity, active high).
+cell 20833
+out   0 dsi ___-hHgGfFeEdDcCbBaA________

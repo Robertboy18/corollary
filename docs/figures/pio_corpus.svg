@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 346" width="960" height="346" role="img" aria-labelledby="t d">
+<title id="t">Other people&#x27;s PIO programs on Corollary</title>
+<desc id="d">Of 1,480 distinct programs in 1,500 PIO files picked at random from GitHub, 1,415 are accepted with their instruction words unchanged. In eight of these a directive that joins FIFOs is dropped, and 81 get a warning about a GPIO above 19 in the configuration of the conversion. That says that the chip has the instructions of these programs, not that they do their job on it. 688 of them can run next to an RP2040 emulator, and each of these ran once, for 960 clocks. In 688 of these runs seven output pins, X, Y, ISR, OSR and the level of the RX FIFO are the same in every clock, and so are the received words (674 with the emulator as published). An output pin moves in 302 of them. For 1,396 of the accepted programs there is a theorem that the chip does on its pins what the RP2040&#x27;s datasheet says, for 867 of these if both see the same level on a pin whenever the program looks at it. Autopull and autopush are off in all of this.</desc>
+<style>
+.card{fill:#fff}.box{fill:#f3f3f3;stroke:#c2c2c2}.key{fill:#e9f2fc;stroke:#257de0}.slot{fill:#fff;stroke:#c2c2c2}.edge{fill:none;stroke:#c2c2c2;stroke-width:1.5}
+.wire{fill:none;stroke:#666;stroke-width:1.3}.tip{fill:#666}.bus{fill:none;stroke:#dedede;stroke-width:9}.chip{fill:none;stroke:#257de0;stroke-width:2}.thin{stroke-width:1.3}.zoom{fill:#257de0;fill-opacity:.05;stroke:#c2c2c2}
+.bar{fill:#257de0}.axis{fill:none;stroke:#c2c2c2}
+text{font:12px system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#191919}
+.name{font-size:13px;font-weight:600}.small{font-size:11px}.soft{fill:#666}.mid{text-anchor:middle}.end{text-anchor:end}
+.data{fill:#e9f2fc;stroke:#257de0;stroke-width:2;stroke-linejoin:round}
+.code{font-family:"DejaVu Sans Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.5px}.big{font-size:15px}
+@media (prefers-color-scheme:dark){
+.card{fill:#191919}.box{fill:#262626;stroke:#474747}.key{fill:#1c2b3b;stroke:#338ced}.slot{fill:#191919;stroke:#474747}.edge{stroke:#474747}
+.wire{stroke:#9c9c9c}.tip{fill:#9c9c9c}.bus{stroke:#363636}.chip{stroke:#338ced}.zoom{fill:#338ced;fill-opacity:.07;stroke:#474747}.data{fill:#1c2b3b;stroke:#338ced}
+.bar{fill:#338ced}.axis{stroke:#474747}text{fill:#efefef}.soft{fill:#9c9c9c}}
+</style>
+<rect class="card" width="960" height="346" rx="6"/>
+<text class="end" x="248" y="28">distinct programs in 1,500 files</text>
+<text class="end small soft" x="248" y="43">picked at random from GitHub</text>
+<path class="bar" d="M260 18H686.0q4 0 4 4V36q0 4 -4 4H260Z"/>
+<text class="name" x="698" y="34">1,480</text>
+<text class="end" x="248" y="74">accepted, instruction words unchanged</text>
+<text class="end small soft" x="248" y="89">by tools/pio2corollary.py</text>
+<path class="bar" d="M260 64H667.1q4 0 4 4V82q0 4 -4 4H260Z"/>
+<text class="name" x="679.1" y="80">1,415</text>
+<text class="small soft" x="725.1" y="80">53 of the other 65 need an RP2350</text>
+<text class="end" x="248" y="120">can run next to an RP2040 emulator</text>
+<text class="end small soft" x="248" y="135">one run each, on the Verilog</text>
+<path class="bar" d="M260 110H455.9q4 0 4 4V128q0 4 -4 4H260Z"/>
+<text class="name" x="467.9" y="126">688</text>
+<text class="small soft" x="513.9" y="126">an output pin moves in 302; the other 727 were not run</text>
+<text class="end" x="248" y="166">equal to the emulator</text>
+<text class="end small soft" x="248" y="181">in everything compared, see below</text>
+<path class="bar" d="M260 156H455.9q4 0 4 4V174q0 4 -4 4H260Z"/>
+<text class="name" x="467.9" y="172">688</text>
+<text class="small soft" x="513.9" y="172">with two errors in the emulator corrected; 674 as published</text>
+<text class="end" x="248" y="212">with a theorem, checked by Lean</text>
+<text class="end small soft" x="248" y="227">the pins do what the datasheet says</text>
+<path class="bar" d="M260 202H661.6q4 0 4 4V220q0 4 -4 4H260Z"/>
+<text class="name" x="673.6" y="218">1,396</text>
+<text class="small soft" x="719.6" y="218">for 867 a condition on the run</text>
+<path class="axis" d="M260 10V240"/>
+<text class="small soft" x="260" y="261">Accepted: the chip has the instructions of the program. That doesn't say that the program does its job on it.</text>
+<text class="small soft" x="260" y="278">Eight lose a directive that joins FIFOs, and 81 get a warning about a GPIO above 19 in the conversion's configuration.</text>
+<text class="small soft" x="260" y="295">Compared: seven output pins, X, Y, ISR, OSR and the level of the RX FIFO in each of 960 clocks, and the received words.</text>
+<text class="small soft" x="260" y="312">The PIO's automatic FIFO transfers, autopull and autopush, are off in the runs and in the theorems.</text>
+<text class="small soft" x="260" y="329">The condition: whenever the program looks at a pin, the chip and the RP2040 see the same level there.</text>
+</svg>

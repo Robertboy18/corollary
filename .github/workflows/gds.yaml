@@ -1,0 +1,144 @@
+# Make the layout of the chip from the Verilog in src/, with Tiny Tapeout's own action, and check
+# it. GDS is the file format in which a layout goes to the factory.
+#
+# The checks are Tiny Tapeout's precheck, our test suite on the netlist of the layout (the list of
+# its cells and wires), a comparison of this netlist with the Verilog, and the scenarios with the
+# delays of the cells and wires.
+name: gds
+
+# A layout takes hours, so only a change to one of these files starts it: the design, the datasheet
+# page, everything the gate level test reads (the harness, the scenarios, the firmware, the host
+# driver and the example scripts), and the scripts that look at the netlist.
+on:
+  push:
+    paths:
+      - 'src/**'
+      - 'info.yaml'
+      - 'docs/info.md'
+      - 'test/**'
+      - 'scenarios/**'
+      - 'firmware/**'
+      - 'host/**'
+      - 'examples/**'
+      - 'tools/netlist/**'
+      - '.github/workflows/gds.yaml'
+  workflow_dispatch:
+
+jobs:
+  gds:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: checkout repo
+        uses: actions/checkout@v6
+        with:
+          submodules: recursive
+
+      - name: Build GDS
+        uses: TinyTapeout/tt-gds-action@ttihp27a
+        with:
+          pdk: ihp-sg13cmos5l
+
+  precheck:
+    needs: gds
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Run Tiny Tapeout Precheck
+        uses: TinyTapeout/tt-gds-action/precheck@ttihp27a
+
+  gl_test:
+    needs: gds
+    runs-on: ubuntu-24.04
+    steps:
+      - name: checkout repo
+        uses: actions/checkout@v6
+        with:
+          submodules: recursive
+
+      - name: GL test
+        uses: TinyTapeout/tt-gds-action/gl_test@ttihp27a
+
+  # Is the netlist of this layout the circuit of the Verilog? equal.py compares the two register by
+  # register, for all states at once. Then it plants four changes, one at a time, asks again, and
+  # fails if it notices none of them (tools/netlist/README.md).
+  netlist:
+    needs: gds
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - name: checkout repo
+        uses: actions/checkout@v6
+
+      - name: Get the netlist of the layout
+        uses: actions/download-artifact@v8
+        with:
+          name: tt_submission
+          path: ${{ runner.temp }}/layout
+
+      - name: Compare it with the Verilog
+        run: |
+          python3 -m venv "$RUNNER_TEMP/yv"
+          "$RUNNER_TEMP/yv/bin/pip" install yowasp-yosys==0.55.0.0.post944
+          export YOSYS="$RUNNER_TEMP/yv/bin/yowasp-yosys"
+          tools/netlist/pdk.sh "$RUNNER_TEMP/pdk"
+          python3 tools/netlist/equal.py "$RUNNER_TEMP/layout/tt_submission/tt_um_robertboy18_corollary.v" \
+            "$RUNNER_TEMP/pdk/sg13cmos5l_stdcell_typ_1p20V_25C.lib" --plant 4 --seed "$GITHUB_RUN_NUMBER" --jobs 2
+
+  # The scenarios on this netlist with the delays of its cells and wires, once for the slowest chip
+  # and once for the fastest (that depends on voltage, temperature and the factory). Icarus Verilog
+  # needs most of an hour to read the delays. The run fails if a path through a cell or a wire has
+  # no number in the delay file, and the step before it takes such numbers away to see that it does.
+  delays:
+    needs: gds
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - corner: slow
+            sdf: nom_slow_1p08V_125C
+          - corner: fast
+            sdf: nom_fast_1p32V_m40C
+    steps:
+      - name: checkout repo
+        uses: actions/checkout@v6
+
+      - name: Install iverilog
+        run: |
+          wget -q https://github.com/TinyTapeout/iverilog/releases/download/v13.0/iverilog_13.0-1_amd64.deb
+          sudo apt-get update -y
+          sudo apt-get install -y ./iverilog_13.0-1_amd64.deb
+
+      - name: Get the netlist of the layout
+        uses: actions/download-artifact@v8
+        with:
+          name: tt_submission
+          path: ${{ runner.temp }}/layout
+
+      - name: Get its delays
+        uses: actions/download-artifact@v8
+        with:
+          name: GDS_logs
+          path: ${{ runner.temp }}/logs
+
+      - name: Take delays away from the file, one at a time, and see that the check stops
+        run: |
+          tools/netlist/pdk.sh "$RUNNER_TEMP/pdk"
+          python3 tools/netlist/test_delays.py "$RUNNER_TEMP/layout/tt_submission/tt_um_robertboy18_corollary.v" "$RUNNER_TEMP/pdk" \
+            "$RUNNER_TEMP"/logs/runs/wokwi/final/sdf/${{ matrix.sdf }}/*.sdf
+
+      - name: Play the scenarios
+        run: |
+          tools/netlist/pdk.sh "$RUNNER_TEMP/pdk"
+          python3 tools/netlist/delays.py "$RUNNER_TEMP/layout/tt_submission/tt_um_robertboy18_corollary.v" "$RUNNER_TEMP/pdk" \
+            "$RUNNER_TEMP"/logs/runs/wokwi/final/sdf/${{ matrix.sdf }}/*.sdf ${{ matrix.corner }}
+
+  # A web page that shows the layout.
+  viewer:
+    needs: gds
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write # to deploy to Pages
+      id-token: write # to verify the deployment originates from an appropriate source
+    steps:
+      - uses: TinyTapeout/tt-gds-action/viewer@ttihp27a

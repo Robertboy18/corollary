@@ -1,0 +1,4 @@
+# EM4205/EM4305 reader, field on = high: first field stop, a zero, command Read Word (100 and parity 1), address a..d, two zeros, parity e; the field stays on for the answer.
+# 125 kHz field: field stop 56 periods, a bit is 32 periods, a zero switches the field off for the second 16. Cell 8 periods = 64 us.
+cell 1600
+out   0 field ----_______--__------__--__------aa--bb--cc--dd--__--__--ee----------------

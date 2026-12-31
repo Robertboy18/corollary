@@ -1,0 +1,4 @@
+# DALI control device: forward frame of a start bit (one), address byte (p to i) and data byte (h to a), MSB first, two stop bits; Manchester, a one is low then high; the line idles high
+# IEC 62386: 1200 bit/s, half a bit is 416.67 us = 10417 clocks
+cell 10417
+out   1 dali  ----_-PpOoNnMmLlKkJjIiHhGgFfEeDdCcBbAa------

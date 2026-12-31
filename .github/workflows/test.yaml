@@ -1,0 +1,188 @@
+# Run the Verilog in a simulator, Icarus Verilog, and compare it with what the Lean model says.
+# "test" is the suite of the repository, "faults" asks whether our checks would notice a broken
+# circuit, "sigrok" gives the waveforms to protocol decoders that other people wrote, and "fuzz"
+# plays random programs, other ones on each run.
+name: test
+on: [push, workflow_dispatch]
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v6
+        with:
+          submodules: recursive
+
+      # Icarus Verilog 13, the same build that Tiny Tapeout's gate level action installs.
+      - name: Install iverilog
+        shell: bash
+        run: |
+          wget -q https://github.com/TinyTapeout/iverilog/releases/download/v13.0/iverilog_13.0-1_amd64.deb
+          sudo apt-get update -y
+          sudo apt-get install -y ./iverilog_13.0-1_amd64.deb
+
+      # Python and cocotb, which runs the tests.
+      - name: Setup python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+
+      - name: Install Python packages
+        shell: bash
+        run: pip install -r test/requirements.txt
+
+      - name: Run tests
+        run: |
+          cd test
+          python -m unittest -v test_unit
+          make clean
+          make
+          # make succeeds even if a test fails, so check_results looks at results.xml. It also fails if
+          # that file is missing
+          python -m cocotb_tools.check_results results.xml
+
+      - name: Host driver under MicroPython (Unix port)
+        shell: bash
+        run: |
+          sudo apt-get install -y build-essential libffi-dev pkg-config
+          git clone --depth 1 --branch v1.29.0 https://github.com/micropython/micropython /tmp/micropython
+          make -C /tmp/micropython/mpy-cross -j"$(nproc)"
+          make -C /tmp/micropython/ports/unix submodules
+          make -C /tmp/micropython/ports/unix -j"$(nproc)"
+          /tmp/micropython/ports/unix/build-standard/micropython host/smoke.py
+
+      - name: Test Summary
+        uses: test-summary/action@v2.4
+        with:
+          paths: "test/results.xml"
+        if: always()
+
+      - name: upload waveform and test results
+        if: success() || failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: test-results
+          path: |
+            test/tb.fst
+            test/results.xml
+            test/output/*
+
+  # Plant random faults in the circuit of the Verilog, one at a time and other ones on each run, and
+  # see which checks find them (tools/netlist/README.md). This fails if a fault stays open, that is,
+  # neither found nor shown to change nothing.
+  faults:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v6
+
+      - name: Plant 511 faults
+        run: |
+          python3 -m venv "$RUNNER_TEMP/yv"
+          "$RUNNER_TEMP/yv/bin/pip" install yowasp-yosys==0.55.0.0.post944
+          YOSYS="$RUNNER_TEMP/yv/bin/yowasp-yosys" python3 tools/netlist/faults.py --faults 511 --states 20000 --seed "$GITHUB_RUN_NUMBER" --jobs 4
+
+      # The gds workflow does the same with the delay file of the layout.
+      - name: Does the run with delays notice a missing one? Four made-up cells
+        run: python3 tools/netlist/test_delays.py
+
+  # sigrok is an open source logic analyzer with decoders for many protocols. They read the drawings
+  # that have a theorem, the recorded pins of the shipped programs (tools/draw/SIGROK.md), and CAN
+  # frames that the Verilog plays from a recording (tools/draw/replay/README.md). The last step
+  # plays the waveforms of Jane Street's Hardcaml tests (tools/draw/hardcaml/README.md).
+  sigrok:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v6
+
+      - name: Build sigrok's decoders
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install -y libglib2.0-dev python3-dev
+          tools/draw/decode/library.sh "$RUNNER_TEMP/sigrok"
+
+      - name: Play the drawings to them, and compare the outcome with the committed table
+        run: |
+          python3 tools/draw/decode/decode.py "$RUNNER_TEMP/sigrok" --jobs 4 --out "$RUNNER_TEMP/decoded.tsv"
+          diff tools/draw/decoded.tsv "$RUNNER_TEMP/decoded.tsv"
+          python3 tools/draw/decode/decode.py "$RUNNER_TEMP/sigrok" rgb_led_ws281x --drawings tools/draw/decode/corrected
+          python3 tools/draw/decode/decode.py "$RUNNER_TEMP/sigrok" --shipped
+
+      - name: Install iverilog
+        run: |
+          wget -q https://github.com/TinyTapeout/iverilog/releases/download/v13.0/iverilog_13.0-1_amd64.deb
+          sudo apt-get install -y ./iverilog_13.0-1_amd64.deb
+
+      - name: Play random waveforms and CAN frames on the Verilog, other ones on each run
+        run: |
+          python3 tools/draw/replay/replay.py check --words 300 --seed "$GITHUB_RUN_NUMBER"
+          python3 tools/draw/replay/replay.py can "$RUNNER_TEMP/sigrok" --frames 20 --seed "$GITHUB_RUN_NUMBER"
+
+      - name: Play the waveforms in Jane Street's public Hardcaml repositories, and compare the pins with the text there
+        run: |
+          python3 tools/draw/hardcaml/expect.py fetch "$RUNNER_TEMP/hardcaml"
+          python3 tools/draw/hardcaml/expect.py public "$RUNNER_TEMP/hardcaml"
+          git diff --exit-code tools/draw/hardcaml/public_results.tsv
+
+  # Random scenarios and one-clock vectors. The Lean model makes new ones on each run, and they
+  # aren't committed.
+  fuzz:
+    runs-on: ubuntu-24.04
+    # This takes six and a half minutes on GitHub's runner.
+    timeout-minutes: 60
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v6
+
+      - name: Install iverilog
+        shell: bash
+        run: |
+          wget -q https://github.com/TinyTapeout/iverilog/releases/download/v13.0/iverilog_13.0-1_amd64.deb
+          sudo apt-get update -y
+          sudo apt-get install -y ./iverilog_13.0-1_amd64.deb
+
+      - name: Setup python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+
+      - name: Install Python packages
+        shell: bash
+        run: pip install -r test/requirements.txt
+
+      - name: Install elan
+        run: |
+          curl -sSfL https://github.com/leanprover/elan/releases/latest/download/elan-x86_64-unknown-linux-gnu.tar.gz | tar xz
+          ./elan-init -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Build the model executable
+        working-directory: lean
+        run: lake build corollary
+
+      - name: Extra random scenarios, generated here and not committed
+        run: |
+          SEED0=$(( GITHUB_RUN_NUMBER * 100 ))
+          (cd lean && lake exe corollary fuzz "$SEED0" 24 "$RUNNER_TEMP/wide")
+          cd test
+          make clean
+          COROLLARY_SCENARIOS="$RUNNER_TEMP/wide" make COCOTB_TEST_MODULES=test FST=-none
+          python -m cocotb_tools.check_results results.xml
+
+      - name: One-clock differential test of corollary_sm against the model
+        run: |
+          cd test/tick
+          make N=100000 SEED="$GITHUB_RUN_NUMBER"
+          python -m cocotb_tools.check_results results.xml
+
+      - name: Upload results
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: fuzz-results
+          path: |
+            test/results.xml
+            test/tick/results.xml

@@ -1,0 +1,6 @@
+# TDM audio (DSP mode), a frame with two channels of 16 bits: frame sync is high for one bit clock, the first channel starts with the next one, high bit first.
+# Bit clock 1.5625 MHz, 8 clocks for each half: 48.8 kHz for frames of 32 bits.  Frame sync and data change when the clock falls and are taken when it rises (sigrok default).
+cell 8
+out   0 clock _-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-
+out   1 frame __--__________________________________________________________________
+out   2 data  ????554433221100zzyyxxwwvvuuttssrrqqppoonnmmllkkjjiihhggffeeddccbbaa??

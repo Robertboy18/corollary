@@ -1,0 +1,5 @@
+# PDI programmer: instruction STCS (110 0 and a register number, bits a to d) and its data byte (bits f to m), each start, 8 bits LSB first, even parity (e, n) from the host, two stop bits
+# PDI_CLK 2.08 MHz, 12 clocks a bit (XMEGA manual: up to 10 MHz, and it never stops); the programmer changes PDI_DATA after the falling edge, the device reads it at the rising edge
+cell 3
+out   0 pdi_clk   __--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--
+out   1 pdi_data  --------?___?aaa?bbb?ccc?ddd?_______?-------?eee?-------?___?fff?ggg?hhh?iii?jjj?kkk?lll?mmm?nnn?---------------

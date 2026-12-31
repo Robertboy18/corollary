@@ -1,0 +1,19 @@
+; i2c
+00 008c  do_nack:    jmp y-- entry_point
+01 c030              irq wait 0 rel
+02 e027  do_byte:    set x, 7
+03 6781  bitloop:    out pindirs, 1 [7]
+04 ba42              nop side 1 [2]
+05 24a1              wait 1 pin 1 [4]
+06 4701              in pins, 1 [7]
+07 1743              jmp x-- bitloop side 0 [7]
+08 6781              out pindirs, 1 [7]
+09 bf42              nop side 1 [7]
+10 27a1              wait 1 pin 1 [7]
+11 12c0              jmp pin do_nack side 0 [2]
+12 6026  entry_point:out x, 6
+13 6041              out y, 1
+14 0022              jmp !x do_byte
+15 6060              out null, 32
+16 60f0  do_exec:    out exec, 16
+17 0050  wrap_end:   jmp x-- do_exec

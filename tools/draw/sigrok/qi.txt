@@ -1,0 +1,4 @@
+# Qi power receiver: packet with a one-byte message: preamble of 11 ones, header, message, checksum, each start (0), 8 bits LSB first, odd parity, stop (1); biphase, an edge starts every bit, a one has a second edge in its middle
+# 2 kHz, half a bit is 250 us; a letter is the level in the second half of a data bit, from the host (it changes for a zero and stays for a one); the parity bit always ends at the level of the start bit
+cell 6250
+out   1 qi  ___-_-_-_-_-_-_-_-_-_-_-_--_aAbBcCdDeEfFgGhH-_-__-iIjJkKlLmMnNoOpP_-_--_qQrRsStTuUvVwWxX-_-___

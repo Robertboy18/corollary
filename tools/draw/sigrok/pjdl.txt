@@ -1,0 +1,4 @@
+# PJDL sender, mode 1: frame initializer (three times a high pad and a low bit) and one byte: pad, low bit, 8 bits LSB first; the wire is released before and after and idles low through its pull-down
+# PJDL 4.1: data bit 44 us, pad 116 us, so a cell is 4 us
+cell 100
+out   2 data  ...........-----------------------------___________-----------------------------___________-----------------------------___________-----------------------------___________aaaaaaaaaaabbbbbbbbbbbcccccccccccdddddddddddeeeeeeeeeeefffffffffffggggggggggghhhhhhhhhhh...........

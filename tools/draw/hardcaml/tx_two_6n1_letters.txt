@@ -1,0 +1,4 @@
+# tx_two_6n1: picture 7 of test/test_uart.ml in janestreet/hardcaml_hobby_boards_kernel (MIT License, see THIRD_PARTY_NOTICES.md), without its reset clock
+# 217 clocks for a bit are 115200 baud at 25 MHz
+cell 217
+out 1 txd -_abcdef---_ghijkl-

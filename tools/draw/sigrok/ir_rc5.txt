@@ -1,0 +1,4 @@
+# RC-5 remote control as it leaves an IR receiver (low = burst): two start bits, toggle l, address k..g, command f..a, most significant first. A one is high, then low.
+# Philips RC-5: 1.778 ms a bit, cell is half a bit, 889 us (64 periods of 36 kHz a bit; the carrier itself is not on this wire).
+cell 22222
+out   0 ir -----_-_lLkKjJiIhHgGfFeEdDcCbBaA----

@@ -1,0 +1,4 @@
+# Morse code, the word PARIS and the space after it: 50 units, the word by which the speed is defined. Fixed, because the length of a letter depends on the letter.
+# ITU-R M.1677-1: dash 3 units, gap 1, between letters 3, between words 7. 12 words a minute: unit = cell = 100 ms.
+cell 2500000
+out   0 key __-_---_---_-___-_---___-_---_-___-_-___-_-_-_______

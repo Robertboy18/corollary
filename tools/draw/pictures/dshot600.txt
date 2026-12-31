@@ -1,0 +1,3 @@
+# DShot600 motor command: 16 bits, high for 3/8 of a bit for a zero and for 6/8 for a one; 40 clocks per bit are 625 kbit/s
+cell 5
+out  1 esc __---ppp__---ooo__---nnn__---mmm__---lll__---kkk__---jjj__---iii__---hhh__---ggg__---fff__---eee__---ddd__---ccc__---bbb__---aaa____

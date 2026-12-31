@@ -1,0 +1,1 @@
+{"config":{"clkdiv":1,"crcpoly":3988292384,"execctrl":0,"pinctrl":335544320,"shiftctrl":102414},"entry":0,"in_inv":0,"init":[],"init_pinctrl":null,"listing":"00 6061              out null, 1","name":"crc_stream","oe_inv":0,"origin":0,"out_inv":0,"pins":{},"relocatable":true,"words":[24673],"wrap":[0,0]}

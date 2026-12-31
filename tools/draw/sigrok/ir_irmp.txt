@@ -1,0 +1,4 @@
+# One of the protocols of the IRMP library: Nokia NRC17.  Pre-pulse, start bit (a one), command (8), address (4), subcode (4), low bit first; a one is burst-pause.
+# As an IR receiver puts it out: low while there is a 38 kHz burst.  Pre-pulse 500 us, pause 2.5 ms, half bits of 500 us = 12500 clocks (the usual descriptions of NRC17).
+cell 12500
+out   0 ir ---_-----_-AaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPp------

@@ -1,0 +1,5 @@
+; ws2812
+00 6221  bitloop:    out x, 1 side 0 [2]
+01 1123              jmp !x do_zero side 1 [1]
+02 1400              jmp bitloop side 1 [4]
+03 a442  do_zero:    nop side 0 [4]

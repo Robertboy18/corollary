@@ -1,0 +1,6 @@
+# Any waveform: eight clocks on four pins at 25 MHz, and every level is a letter of its own. One theorem for all 4,294,967,296 of them.
+cell 1
+out  8 p0  _abcdefgh
+out  9 p1  _ijklmnop
+out 10 p2  _qrstuvwx
+out 11 p3  _yz012345

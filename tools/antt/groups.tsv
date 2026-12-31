@@ -1,0 +1,7 @@
+# One row for each run: its name; the theorems (a module, X.* for the modules below X, or a theorem with its parts); a module beside this file with other proofs of some theorems; definitions that count as irreducible
+quick	Corollary.Proofs.Crc		
+model	Corollary.* KernelProofs		
+model2	Corollary.Proofs.uart_rx_rejects_bad_stop Corollary.Proofs.uartRxBadStop.eq_1 Corollary.Proofs.uart_full_duplex Corollary.Proofs.uart_rx_modbus Corollary.Proofs.i2c_pec_read Corollary.Proofs.swd_request_fields Corollary.Proofs.Pioasm.uart_rx Corollary.Proofs.Pioasm.usb_edge Corollary.Proofs.Pioasm.nec_rx Corollary.Proofs.Pioasm.usb_nrzi Corollary.Proofs.Pioasm.i2c	Split	Corollary.Proofs.runCollect,Corollary.Proofs.runPads,Corollary.Proofs.runFeed,Corollary.Proofs.runOps,Corollary.Proofs.i2cRun,Corollary.ChipState.step,Corollary.ChipState.hostWrite
+rtl	Rtl.* RtlPins	Split	
+rtl2	Rtl.Chip.pins_can_ack Rtl.Chip.pins_read_can	Split	Corollary.Proofs.runCollect,Corollary.Lanes.World.run,Corollary.ChipState.step,Corollary.ChipState.hostWrite
+wave	Wave.* Draw Pio.*	Split	

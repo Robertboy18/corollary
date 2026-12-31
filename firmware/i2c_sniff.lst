@@ -1,0 +1,14 @@
+; i2c_sniff
+00 4021  bit:        in x, 1
+01 2020  low:        wait 0 pin 0
+02 20a0              wait 1 pin 0
+03 e021              set x, 1
+04 00c6              jmp pin watch
+05 e020              set x, 0
+06 a0e8  watch:      mov osr, !pins
+07 6041              out y, 1
+08 0080              jmp y-- bit
+09 6041              out y, 1
+10 00a6              jmp x!=y watch
+11 a0ca              mov isr, !y
+12 8000  wrap_end:   push noblock

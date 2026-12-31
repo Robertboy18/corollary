@@ -1,0 +1,5 @@
+# Step/direction input of a motor driver: direction a, then 16 step pulses, one full step at 1/16 microstepping. The driver moves at the rising edge of STEP.
+# A4988/DRV8825: pulse high and low at least 1.9 us, DIR valid 650 ns before and after the edge. Here 3125 pulses a second (about 1 turn a second), cell 160 us.
+cell 4000
+out   0 step __-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-__
+out   1 dir  ?aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa?

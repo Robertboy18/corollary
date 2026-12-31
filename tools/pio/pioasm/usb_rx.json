@@ -1,0 +1,176 @@
+{
+	"pioASMVersion": "2.3.1",
+	"publicSymbols": {
+		"IRQ_RX_BS_ERR": 1,
+		"IRQ_RX_EOP": 2,
+		"IRQ_RX_START": 3,
+		"DECODER_TRIGGER": 4
+	},
+	"programs": [
+		{
+			"name": "usb_edge_detector",
+			"pioVersion": 0,
+			"wrapTarget": 3,
+			"wrap": 9,
+			"origin": -1,
+			"usedGPIORanges": 0,
+			"publicSymbols": {
+			},
+			"publicLabels": {
+			},
+			"in": null,
+			"out": null,
+			"setCount": null,
+			"sideset": null,
+			"movStatus": null,
+			"fifoConfig": null,
+			"clockDiv": null,
+			"instructions": [
+				{"hex": "C022", "instruction": "irq    wait 2"},
+				{"hex": "00C1", "instruction": "jmp    pin, 1"},
+				{"hex": "C103", "instruction": "irq    nowait 3               [1]"},
+				{"hex": "C104", "instruction": "irq    nowait 4               [1]"},
+				{"hex": "00CC", "instruction": "jmp    pin, 12"},
+				{"hex": "00CC", "instruction": "jmp    pin, 12"},
+				{"hex": "00CC", "instruction": "jmp    pin, 12"},
+				{"hex": "00CC", "instruction": "jmp    pin, 12"},
+				{"hex": "00CC", "instruction": "jmp    pin, 12"},
+				{"hex": "00CC", "instruction": "jmp    pin, 12"},
+				{"hex": "A126", "instruction": "mov    x, isr                 [1]"},
+				{"hex": "0040", "instruction": "jmp    x--, 0"},
+				{"hex": "A1C3", "instruction": "mov    isr, null              [1]"},
+				{"hex": "C004", "instruction": "irq    nowait 4"},
+				{"hex": "4001", "instruction": "in     pins, 1"},
+				{"hex": "00CA", "instruction": "jmp    pin, 10"},
+				{"hex": "0006", "instruction": "jmp    6"}
+			],
+			"codeBlocks": [
+
+			],
+			"langOpts": [
+
+			]
+		},
+		{
+			"name": "usb_edge_detector_debug",
+			"pioVersion": 0,
+			"wrapTarget": 3,
+			"wrap": 9,
+			"origin": -1,
+			"usedGPIORanges": 0,
+			"publicSymbols": {
+			},
+			"publicLabels": {
+			},
+			"in": null,
+			"out": null,
+			"setCount": null,
+			"sideset": {"size": 1, "optional": false, "pindirs": false},
+			"movStatus": null,
+			"fifoConfig": null,
+			"clockDiv": null,
+			"instructions": [
+				{"hex": "C022", "instruction": "irq    wait 2          side 0"},
+				{"hex": "10C1", "instruction": "jmp    pin, 1          side 1"},
+				{"hex": "C103", "instruction": "irq    nowait 3        side 0 [1]"},
+				{"hex": "C104", "instruction": "irq    nowait 4        side 0 [1]"},
+				{"hex": "10CC", "instruction": "jmp    pin, 12         side 1"},
+				{"hex": "10CC", "instruction": "jmp    pin, 12         side 1"},
+				{"hex": "10CC", "instruction": "jmp    pin, 12         side 1"},
+				{"hex": "10CC", "instruction": "jmp    pin, 12         side 1"},
+				{"hex": "10CC", "instruction": "jmp    pin, 12         side 1"},
+				{"hex": "10CC", "instruction": "jmp    pin, 12         side 1"},
+				{"hex": "B126", "instruction": "mov    x, isr          side 1 [1]"},
+				{"hex": "1040", "instruction": "jmp    x--, 0          side 1"},
+				{"hex": "B1C3", "instruction": "mov    isr, null       side 1 [1]"},
+				{"hex": "C004", "instruction": "irq    nowait 4        side 0"},
+				{"hex": "4001", "instruction": "in     pins, 1         side 0"},
+				{"hex": "00CA", "instruction": "jmp    pin, 10         side 0"},
+				{"hex": "1006", "instruction": "jmp    6               side 1"}
+			],
+			"codeBlocks": [
+
+			],
+			"langOpts": [
+
+			]
+		},
+		{
+			"name": "usb_nrzi_decoder",
+			"pioVersion": 0,
+			"wrapTarget": 0,
+			"wrap": 6,
+			"origin": -1,
+			"usedGPIORanges": 0,
+			"publicSymbols": {
+			},
+			"publicLabels": {
+			},
+			"in": null,
+			"out": null,
+			"setCount": null,
+			"sideset": null,
+			"movStatus": null,
+			"fifoConfig": null,
+			"clockDiv": null,
+			"instructions": [
+				{"hex": "E046", "instruction": "set    y, 6"},
+				{"hex": "20C4", "instruction": "wait   1 irq, 4"},
+				{"hex": "0066", "instruction": "jmp    !y, 6"},
+				{"hex": "00C7", "instruction": "jmp    pin, 7"},
+				{"hex": "0028", "instruction": "jmp    !x, 8"},
+				{"hex": "4061", "instruction": "in     null, 1"},
+				{"hex": "A029", "instruction": "mov    x, ~x"},
+				{"hex": "0025", "instruction": "jmp    !x, 5"},
+				{"hex": "40E1", "instruction": "in     osr, 1"},
+				{"hex": "0081", "instruction": "jmp    y--, 1"}
+			],
+			"codeBlocks": [
+
+			],
+			"langOpts": [
+
+			]
+		},
+		{
+			"name": "usb_nrzi_decoder_debug",
+			"pioVersion": 0,
+			"wrapTarget": 0,
+			"wrap": 6,
+			"origin": -1,
+			"usedGPIORanges": 0,
+			"publicSymbols": {
+			},
+			"publicLabels": {
+			},
+			"in": null,
+			"out": null,
+			"setCount": null,
+			"sideset": {"size": 2, "optional": true, "pindirs": false},
+			"movStatus": null,
+			"fifoConfig": null,
+			"clockDiv": null,
+			"instructions": [
+				{"hex": "E046", "instruction": "set    y, 6"},
+				{"hex": "20C4", "instruction": "wait   1 irq, 4"},
+				{"hex": "0066", "instruction": "jmp    !y, 6"},
+				{"hex": "00C7", "instruction": "jmp    pin, 7"},
+				{"hex": "1028", "instruction": "jmp    !x, 8           side 0"},
+				{"hex": "4061", "instruction": "in     null, 1"},
+				{"hex": "A029", "instruction": "mov    x, ~x"},
+				{"hex": "1825", "instruction": "jmp    !x, 5           side 1"},
+				{"hex": "40E1", "instruction": "in     osr, 1"},
+				{"hex": "0081", "instruction": "jmp    y--, 1"}
+			],
+			"codeBlocks": [
+				{
+					"lang": "c-sdk",
+					"contents": "#include \"hardware/clocks.h\"\n#include \"sdk_compat.h\"\nstatic inline void usb_rx_fs_program_init(PIO pio, uint sm, uint offset, uint pin_dp, uint pin_dm, int pin_debug) {\n  if (pin_dp < pin_dm) {\n    pio_sm_set_consecutive_pindirs(pio, sm, pin_dp, 2, false);\n  } else {\n    pio_sm_set_consecutive_pindirs(pio, sm, pin_dm, 2, false);\n  }\n  gpio_pull_down(pin_dp);\n  gpio_pull_down(pin_dm);\n  gpio_set_inover(pin_dp, GPIO_OVERRIDE_INVERT);\n  gpio_set_inover(pin_dm, GPIO_OVERRIDE_INVERT);\n  pio_sm_config c;\n  if (pin_debug < 0) {\n    c = usb_nrzi_decoder_program_get_default_config(offset);\n  } else {\n    c = usb_nrzi_decoder_debug_program_get_default_config(offset);\n    pio_sm_set_pins_with_mask64(pio, sm, 0, 1ull << pin_debug);\n    pio_sm_set_pindirs_with_mask64(pio, sm, 1ull << pin_debug, 1ull << pin_debug);\n    pio_gpio_init(pio, pin_debug);\n    sm_config_set_sideset_pins(&c, pin_debug);\n  }\n  sm_config_set_in_pins(&c, pin_dp);  // for WAIT, IN\n  sm_config_set_jmp_pin(&c, pin_dp);  // for JMP\n  // Shift to right, autopull enabled, 8bit\n  sm_config_set_in_shift(&c, true, true, 8);\n  sm_config_set_fifo_join(&c, PIO_FIFO_JOIN_RX);\n  pio_sm_init(pio, sm, offset, &c);\n  pio_sm_exec(pio, sm, pio_encode_mov_not(pio_osr, pio_null));\n  pio_sm_set_enabled(pio, sm, false);\n}\nstatic inline void eop_detect_fs_program_init(PIO pio, uint sm, uint offset,\n                                           uint pin_dp, uint pin_dm, bool is_fs, int pin_debug) {\n  pio_sm_config c;\n  if (pin_debug < 0) {\n    c = usb_edge_detector_program_get_default_config(offset);\n  } else {\n    c = usb_edge_detector_debug_program_get_default_config(offset);\n    pio_sm_set_pins_with_mask64(pio, sm, 0, 1ull << pin_debug);\n    pio_sm_set_pindirs_with_mask64(pio, sm, 1ull << pin_debug, 1ull << pin_debug);\n    pio_gpio_init(pio, pin_debug);\n    sm_config_set_sideset_pins(&c, pin_debug);\n  }\n  sm_config_set_in_pins(&c, pin_dp);  // for WAIT, IN\n  sm_config_set_jmp_pin(&c, pin_dm);  // for JMP\n  sm_config_set_in_shift(&c, false, false, 8);\n  float div;\n  if (is_fs) {\n    div = (float)clock_get_hz(clk_sys) / (96000000);\n  } else {\n    div = (float)clock_get_hz(clk_sys) / (12000000);\n  }\n  sm_config_set_clkdiv(&c, div);\n  pio_sm_init(pio, sm, offset, &c);\n  pio_sm_set_enabled(pio, sm, true);\n}\n"
+				}
+			],
+			"langOpts": [
+
+			]
+		}
+	]
+}

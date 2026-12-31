@@ -1,0 +1,141 @@
+{
+	"pioASMVersion": "2.3.1",
+	"publicSymbols": {
+		"IRQ_TX_EOP": 0
+	},
+	"programs": [
+		{
+			"name": "usb_tx_dpdm",
+			"pioVersion": 0,
+			"wrapTarget": 1,
+			"wrap": 4,
+			"origin": -1,
+			"usedGPIORanges": 0,
+			"publicSymbols": {
+				"FJ_LK": 1
+			},
+			"publicLabels": {
+			},
+			"in": null,
+			"out": null,
+			"setCount": null,
+			"sideset": {"size": 2, "optional": false, "pindirs": false},
+			"movStatus": null,
+			"fifoConfig": null,
+			"clockDiv": null,
+			"instructions": [
+				{"hex": "C700", "instruction": "irq    nowait 0        side 0 [7]"},
+				{"hex": "6BA2", "instruction": "out    pc, 2           side 1 [3]"},
+				{"hex": "EB80", "instruction": "set    pindirs, 0      side 1 [3]"},
+				{"hex": "73A2", "instruction": "out    pc, 2           side 2 [3]"},
+				{"hex": "E883", "instruction": "set    pindirs, 3      side 1"}
+			],
+			"codeBlocks": [
+
+			],
+			"langOpts": [
+
+			]
+		},
+		{
+			"name": "usb_tx_pre_dpdm",
+			"pioVersion": 0,
+			"wrapTarget": 1,
+			"wrap": 4,
+			"origin": -1,
+			"usedGPIORanges": 0,
+			"publicSymbols": {
+			},
+			"publicLabels": {
+			},
+			"in": null,
+			"out": null,
+			"setCount": null,
+			"sideset": {"size": 2, "optional": false, "pindirs": false},
+			"movStatus": null,
+			"fifoConfig": null,
+			"clockDiv": null,
+			"instructions": [
+				{"hex": "CF00", "instruction": "irq    nowait 0        side 1 [7]"},
+				{"hex": "6BA2", "instruction": "out    pc, 2           side 1 [3]"},
+				{"hex": "EB80", "instruction": "set    pindirs, 0      side 1 [3]"},
+				{"hex": "73A2", "instruction": "out    pc, 2           side 2 [3]"},
+				{"hex": "E883", "instruction": "set    pindirs, 3      side 1"}
+			],
+			"codeBlocks": [
+
+			],
+			"langOpts": [
+
+			]
+		},
+		{
+			"name": "usb_tx_dmdp",
+			"pioVersion": 0,
+			"wrapTarget": 1,
+			"wrap": 4,
+			"origin": -1,
+			"usedGPIORanges": 0,
+			"publicSymbols": {
+				"FJ_LK": 2
+			},
+			"publicLabels": {
+			},
+			"in": null,
+			"out": null,
+			"setCount": null,
+			"sideset": {"size": 2, "optional": false, "pindirs": false},
+			"movStatus": null,
+			"fifoConfig": null,
+			"clockDiv": null,
+			"instructions": [
+				{"hex": "C700", "instruction": "irq    nowait 0        side 0 [7]"},
+				{"hex": "73A2", "instruction": "out    pc, 2           side 2 [3]"},
+				{"hex": "F380", "instruction": "set    pindirs, 0      side 2 [3]"},
+				{"hex": "6BA2", "instruction": "out    pc, 2           side 1 [3]"},
+				{"hex": "F083", "instruction": "set    pindirs, 3      side 2"}
+			],
+			"codeBlocks": [
+
+			],
+			"langOpts": [
+
+			]
+		},
+		{
+			"name": "usb_tx_pre_dmdp",
+			"pioVersion": 0,
+			"wrapTarget": 1,
+			"wrap": 4,
+			"origin": -1,
+			"usedGPIORanges": 0,
+			"publicSymbols": {
+			},
+			"publicLabels": {
+			},
+			"in": null,
+			"out": null,
+			"setCount": null,
+			"sideset": {"size": 2, "optional": false, "pindirs": false},
+			"movStatus": null,
+			"fifoConfig": null,
+			"clockDiv": null,
+			"instructions": [
+				{"hex": "D700", "instruction": "irq    nowait 0        side 2 [7]"},
+				{"hex": "73A2", "instruction": "out    pc, 2           side 2 [3]"},
+				{"hex": "F380", "instruction": "set    pindirs, 0      side 2 [3]"},
+				{"hex": "6BA2", "instruction": "out    pc, 2           side 1 [3]"},
+				{"hex": "F083", "instruction": "set    pindirs, 3      side 2"}
+			],
+			"codeBlocks": [
+				{
+					"lang": "c-sdk",
+					"contents": "#include \"hardware/clocks.h\"\n#include \"sdk_compat.h\"\n  static void __no_inline_not_in_flash_func(usb_tx_configure_pins)(PIO pio, uint sm, uint pin_dp, uint pin_dm) {\n    if (pin_dp < pin_dm) {\n      pio_sm_set_out_pins(pio, sm, pin_dp, 2);\n      pio_sm_set_set_pins(pio, sm, pin_dp, 2);\n      pio_sm_set_sideset_pins(pio, sm, pin_dp);\n    } else {\n      pio_sm_set_out_pins(pio, sm, pin_dm, 2);\n      pio_sm_set_set_pins(pio, sm, pin_dm, 2);\n      pio_sm_set_sideset_pins(pio, sm, pin_dm);\n    }\n  }\n  static inline void usb_tx_fs_program_init(PIO pio, uint sm, uint offset,\n                                         uint pin_dp, uint pin_dm) {\n    pio_sm_set_pins_with_mask64(pio, sm, (1ull << pin_dp), ((1ull << pin_dp) | (1ull << pin_dm)));\n    gpio_pull_down(pin_dp);\n    gpio_pull_down(pin_dm);\n    pio_gpio_init(pio, pin_dp);\n    pio_gpio_init(pio, pin_dm);\n    pio_sm_config c = usb_tx_dpdm_program_get_default_config(offset);\n    // shifts to left, autopull, 8bit\n    sm_config_set_out_shift(&c, false, true, 8);\n    sm_config_set_fifo_join(&c, PIO_FIFO_JOIN_TX);\n    // run at 48MHz\n    // clk_sys should be multiply of 12MHz\n    float div = (float)clock_get_hz(clk_sys) / (48000000UL);\n    sm_config_set_clkdiv(&c, div);\n    pio_sm_init(pio, sm, offset + 1, &c);\n    usb_tx_configure_pins(pio, sm, pin_dp, pin_dm);\n    pio_sm_set_enabled(pio, sm, true);\n  }\n  static inline void usb_tx_ls_program_init(PIO pio, uint sm, uint offset,\n                                         uint pin_dp, uint pin_dm) {\n    pio_sm_set_pins_with_mask64(pio, sm, (1ull << pin_dm), ((1ull << pin_dp) | (1ull << pin_dm)));\n    gpio_pull_down(pin_dp);\n    gpio_pull_down(pin_dm);\n    pio_gpio_init(pio, pin_dp);\n    pio_gpio_init(pio, pin_dm);\n    pio_sm_config c = usb_tx_dmdp_program_get_default_config(offset);\n    // shifts to left, autopull, 8bit\n    sm_config_set_out_shift(&c, false, true, 8);\n    sm_config_set_fifo_join(&c, PIO_FIFO_JOIN_TX);\n    // run at 6MHz\n    // clk_sys should be multiply of 12MHz\n    float div = (float)clock_get_hz(clk_sys) / (6000000UL);\n    sm_config_set_clkdiv(&c, div);\n    pio_sm_init(pio, sm, offset + 1, &c);\n    usb_tx_configure_pins(pio, sm, pin_dp, pin_dm);\n    pio_sm_set_enabled(pio, sm, true);\n  }\n"
+				}
+			],
+			"langOpts": [
+
+			]
+		}
+	]
+}

@@ -1,0 +1,5 @@
+# 74HC595 shift register: eight bits, then one pulse on the storage clock
+cell 2
+out  0 ser   ??hhggffeeddccbbaa????
+out  1 srclk ___-_-_-_-_-_-_-_-____
+out  2 rclk  ___________________-__

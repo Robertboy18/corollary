@@ -1,0 +1,5 @@
+; set_scl_sda
+00 f780              set pindirs, 0 side 0 [7]
+01 f781              set pindirs, 1 side 0 [7]
+02 ff80              set pindirs, 0 side 1 [7]
+03 ff81              set pindirs, 1 side 1 [7]

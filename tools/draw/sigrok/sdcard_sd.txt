@@ -1,0 +1,5 @@
+# SD card, CMD7 (select card) from the host: start bit 0, 1 for host, index 000111, card address RCA (w to h), 16 stuff bits 0, CRC7 (g to a, host), end bit 1, high bit first.
+# CLK 3.125 MHz (default speed allows up to 25 MHz), 4 clocks for each half; CMD changes when CLK falls, the card takes it when CLK rises, then the host lets go of CMD.
+cell 4
+out   0 clk ___-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-___
+out   1 cmd ..__--______------wwvvuuttssrrqqppoonnmmllkkjjiihh________________________________ggffeeddccbbaa--...

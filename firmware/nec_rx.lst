@@ -1,0 +1,10 @@
+; nec_rx
+00 e03e  next_burst: set x, 30
+01 2020              wait 0 pin 0
+02 00c7  burst_loop: jmp pin data_bit
+03 0042              jmp x-- burst_loop
+04 a0c3              mov isr, null
+05 20a0              wait 1 pin 0
+06 0000              jmp next_burst
+07 ae42  data_bit:   nop [14]
+08 4001              in pins, 1

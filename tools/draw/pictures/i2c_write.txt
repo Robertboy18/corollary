@@ -1,0 +1,5 @@
+# I2C: start, one byte, the acknowledge bit of the device (bit i), stop
+cell 8
+pull 3 scl  ---__--__--__--__--__--__--__--__--__--__----
+pull 2 sda  --_?hhh?ggg?fff?eee?ddd?ccc?bbb?aaa?---?___--
+in   2 ack  -----------------------------------?iii?-----

@@ -1,0 +1,3 @@
+# 8N1 at 115200 baud with the 25 MHz clock of the chip: 217 clocks per bit
+cell 217
+out  1 tx --_abcdefgh---

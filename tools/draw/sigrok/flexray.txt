@@ -1,0 +1,4 @@
+# FlexRay, a whole static frame without payload: slot 1, sync and startup bits set, header CRC 0x1bc (fixed for the slot); the cycle count (6 bits) and the frame CRC (24 bits) come from the host.
+# 5 Mbit/s, 5 clocks per bit (10 Mbit/s would be 2.5).  TSS of 5 bits, FSS, a high-low pair before each byte, FES low-high, 11 bits channel idle delimiter (FlexRay 3.0.1).
+cell 5
+out   0 txd --_____--___---___-________--_________-__--_-----___3210zy-_xwvutsrq-_ponmlkji-_hgfedcba_------------

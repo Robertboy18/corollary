@@ -1,0 +1,4 @@
+# PWM, one period of 32 steps: low, high, then 30 steps that the host sets to k ones and then zeros, so the pulse is 1 + k steps long (3 % to 97 %).
+# 25.2 kHz, 31 clocks per step: the usual rate for fans (Intel 4-wire fan specification: 25 kHz, 21 to 28 kHz allowed).
+cell 31
+out   0 pwm _-abcdefghijklmnopqrstuvwxyz0123

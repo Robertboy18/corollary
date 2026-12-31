@@ -1,0 +1,11 @@
+; usb_nrzi
+00 e046  set_y:      set y, 6
+01 20c4  irq_wait:   wait 1 irq 4
+02 0066              jmp !y flip
+03 00c7              jmp pin pin_high
+04 0028  pin_low:    jmp !x k1
+05 4061  j1:         in null, 1
+06 a029  flip:       mov x, !x
+07 0025  pin_high:   jmp !x j1
+08 40e1  k1:         in osr, 1
+09 0081              jmp y-- irq_wait

@@ -1,0 +1,12 @@
+read_verilog -sv corollary_fifo.sv corollary_sm.sv corollary_host_spi.sv tt_um_robertboy18_corollary.sv
+hierarchy -top tt_um_robertboy18_corollary
+proc
+opt_expr
+opt_muxtree
+opt_reduce
+opt_merge
+opt_expr
+wreduce
+opt_clean
+stat
+write_json top.json

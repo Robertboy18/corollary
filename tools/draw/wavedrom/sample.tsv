@@ -1,0 +1,320 @@
+blob	repository	path	outcome
+4f3495e20dcedc9766beca0eb031a29964e71582	BrendanJamesLynskey/FPGA_Design_Agent	results/218_coverage_sva/partA/as_run/p3_crc_engine_a_evidence.json	not a diagram: no signal list
+a855fda2f89ee38172c8a7c8cd06802f04f5c539	jbirky/parallax-presentations	client/src/i18n/locales/zh/graphs.json	not a diagram: no signal list
+03f8e344d21cd1c3100533f07b0bb7f86d7d7ce5	sskrc/RAG-System-2	apps/frontend-web/e2e/viewer-smoke.samples.json	not a diagram: no signal list
+b1c41350b40ef819038a045817c64213a3149341	TYOCT-13/iverilog-ai-lab	docs/review/agent-new-holdout-prereg-review-2026-10-05/r2/fixtures/manifest-event_accumulator.reset.json	not a diagram: no signal list
+d297171a6be66d49bac21971319b2c17777c5149	idanzaguri/ovip	verif/ovip_axi/wavedrom/data_start_ev_before_addr.json5	001
+13eeaeae646148237a0f863aeeb5dd2d2ae365eb	Wilsman/cultist-circle	config/i18n/ko.json5	not a diagram: no signal list
+4b9813144a17ed4dbd757bd843fde0a1d998e066	alplabai/signex	crates/signex-wavedrom/testdata/upstream/over_under_18.json5	002
+4de5ba70ac157617cd0dd8bac126f6e22af41825	chenhuowei/AIBaton	src/renderer/services/i18n/locales/ja-JP/preview.json	not a diagram: no signal list
+d625de60ff9a7388a2a0f88583c931fac55e17b2	BrendanJamesLynskey/FPGA_Design_Agent	results/218_coverage_sva/partA/post_hoc_replay/p1_clkmeter_b_evidence.json	not a diagram: no signal list
+abd45f0f51251bf5a8ea730adb80b6a9d4710d9c	qybaihe/mu	desktop/packages/desktop/src/renderer/services/i18n/locales/tr-TR/preview.json	not a diagram: no signal list
+79acbca0855ef2a24d2f8484dab2133087ec017d	TyberiusPrime/uv2nix_hammer_overrides	todo/todo.json	not a diagram: no signal list
+92148c5cb824531c87237860229fb9b66650303d	SparshKaushik/trackawesomelist	kitspace/awesome-electronics/week/feed.json	not a diagram: no signal list
+cd8a09790349a206e1c20267dbd9b1bfffa8687f	Mi-V-Ecosystem/SoftConsole-Documentation	SoftConsole-v2021.1/_images/wavedrom-52d9a05e-4e5e-47fd-ad0f-593c6b9503a9.json5	003
+b3758f4db3a1bfc8d605674f983ccd7e883cb419	TyberiusPrime/uv2nix_hammer_overrides	todo/input/poetry2nix_build_systems.json	not a diagram: no signal list
+4d8382805cad20fd26254d73be15b0076cabc8a4	siliconpeasant/soc_agent_skill	wavedrom-gen/skills/wavedrom-gen/examples/qspi-quad-io-read.json5	004
+e0bb5065d00372edf6d53a1bf7c685d4a27e6a67	wassname/llm-moral-foundations2	data/steering/_suffixes.json5	not a diagram: no signal list
+232ea2f0ae8bdf2260b842611e8f6c98f8b939a7	xyz349925756/Typora-Mid	resources/plugin/global/locales/en.json	not a diagram: no signal list
+ff0671d3044e4344340a90e4383efc3b146786ea	Little-W/mini_tflm_dsa	docs/rtl_manual/figures/timing/long-npu-gemm-conv-job1-quantization.json5	005
+0428961e54c7d263bc99d43304a1347bdbdf19ea	ThalesMMS/Logisim-Evolution-Mobile	localization/translations/es.json	not a diagram: no signal list
+d7d6ae7a19dd2880e880f7369a348d2012e6cd2b	joaofbmaia/wiggle	examples/tutorial/6-period-phase.json5	006
+77d2a9f7d7ece9b0ca597d680aa3aadd3bee0b9c	microsoft/cheriot-kudu	doc/integration/wavedrom/data_basic.json5	007
+9ac81107283ca7decfb59fd375cc25ed54dc4eb0	bmpenuelas/markdown-preview-wavedrom	package-lock.json	not a diagram: no signal list
+d932bd8ca33f5beafc4281a163aa000533ef1a6c	frankxaio/dv-interview-lab	data/solutions/handbook-chipverify.json	not a diagram: no signal list
+2dff43bd55073771329ac424464df48e8d26a641	Wilsman/cultist-circle	config/i18n/ru.json5	not a diagram: no signal list
+e79141cac29eaef4872ffbfe4af68e7cecc10a9a	animelove23/b2	experiments/01_initial_pilot150/results/dependency_versions.json	not a diagram: no signal list
+b67ca92e0e0f368a8151390321c06f5de31f0eab	squid-protocol/temporal-crucible	docs/laws_draw/jsts.json	not a diagram: no signal list
+6bba8b3c9b9825cdef9feee53e68e289643e498f	w1gx/VHDL-CAN-Controller	src/app/can_led/doc/can_led_modes.json5	008
+dbc214860cef456fbed529a166043d10b77a8b70	frankxaio/dv-interview-lab	data/manual/1p3a-asic.json	not a diagram: no signal list
+cfb502edfd9f90e8c6fadba31cc95b340f0eb73e	TYOCT-13/iverilog-ai-lab	docs/review/agent-new-holdout-prereg-review-2026-10-05/r2/fixtures/manifest-schema.json	not a diagram: no signal list
+2b1ec6b7db6b59befb8cad30d1b265e67b221c2f	Rerurate514/riebeckite	website/package.json	not a diagram: no signal list
+62a7789a7103a60eb5afe9f51b741d6eaf72f405	Take-Me1010/vscode-hovering-dictionary	data/dict/t.json5	not a diagram: no signal list
+82fa9a3fe079a31f989375dda258d18632896702	chenhuowei/AIBaton	src/renderer/services/i18n/locales/zh-CN/preview.json	not a diagram: no signal list
+021723d25b6b4f23ff28ed76bba798360fb34033	TYOCT-13/iverilog-ai-lab	docs/review/agent-new-holdout-prereg-review-2026-10-05/r2/fixtures/manifest-references_sha.json	not a diagram: no signal list
+e716c5cd6b034592538add5d09b4aa104ebd4719	xlihub/KiBuddy	packages/desktop/src/renderer/services/i18n/locales/ru-RU/preview.json	not a diagram: no signal list
+a01b86e0cb81d4451528f8177548901542aff2e9	abidranesh/typosquat_-_mal_package_tracker	data/baselines/pypi-top.json	not a diagram: no signal list
+97112af9d892efbcd6afc9dc3d9efb51f9ebddeb	Wilsman/cultist-circle	config/i18n/pl.json5	not a diagram: no signal list
+67060f0afe7e910e4a8c5c4b18b6b66ab477fa23	jbirky/parallax-presentations	client/src/i18n/locales/en/graphs.json	not a diagram: no signal list
+566e04d90fcc2fe24cc84a6f77980b69c7603302	stephenry/c	docs/wave.json5	009
+565bb2738dc302844eb6af6d7c5e2c19d1905ecf	vicanso/charts-rs-web	examples/diagrams.json	not a diagram: no signal list
+5146b31521e1c156d417f731e6c64ac2d545892d	RetroCoreLabs/NDInsight	Reference-Manuals/ND-06.016.01_NORD-100_Input_Output_System.figures/p128-fig-IV.2.5.wavedrom-pass.json	010
+bb51da3a0d00203550c1967eb6a7d7ee2e34b767	Ghua8088/py-cast	requirements.lock.json	not a diagram: no signal list
+299037630156dee810ffd48957951088932f2724	thewenneur/vhdl-fmt-lint	editors/vscode/schemas/vfl.schema.json	not a diagram: no signal list
+a7590632ed5b078679d0d4fb696ee7d915febcce	RCoeurjoly/poetry2nix-testing	merged_build_systems.json	not a diagram: no signal list
+84b361aeffe28743e3a29d6bbc8aa556431474b4	TYOCT-13/iverilog-ai-lab	docs/review/agent-new-holdout-prereg-review-2026-10-05/r2/fixtures/manifest-event_accumulator.default_parameters.json	not a diagram: no signal list
+ddd6002f602c383676095543209d25cad6c15652	2nd1st/open-visualize	data/catalog/bit-field.json	not a diagram: no signal list
+b598f120f60569d7f9354656cb5113df95dfb100	kosmits-ai/skills-update-study	data/full_v2/raw/skill_pages/page_00057.json	not a diagram: no signal list
+713aa3fbb324052958b5959bc618ad1c15c846b0	rokzitko/PulsePins	docs/wavedrom/streamer/no_strobe_final.json5	011
+b659f28e6ce086cbe810119430909638ba96b16c	SparshKaushik/trackawesomelist	kitspace/awesome-electronics/feed.json	not a diagram: no signal list
+f3014e992344e03f9bbf7bafd3404257fbade82a	Take-Me1010/vscode-hovering-dictionary	data/dict/b.json5	not a diagram: no signal list
+d294130e0b01eec1672c9680bd0356c6ca53c636	hongadz/apb_uart_spi	docs/img/wave/W2_apb_read_stat.json5	012
+c13098b83b1d8c9cb5ab321b2444522a0104b425	xlihub/KiBuddy	packages/desktop/src/renderer/services/i18n/locales/ja-JP/preview.json	not a diagram: no signal list
+66368cfb09dd21d4804c0259d1eb9bac95bdc6f3	ciniml/fpga_samples	doc/package-lock.json	not a diagram: no signal list
+5541c05c23a80dcfe2fa023d9281e20d673d26a5	Wilsman/cultist-circle	config/i18n/tr.json5	not a diagram: no signal list
+fd6d788758f29361fb5b87db5e84de8b06d43d7d	yuzutech/kroki.io	assets/examples/data.json	not a diagram: no signal list
+7f9419b41b23e5bb6588126db8382cb864470290	robtaylor/apb-formal	docs/spec/waveforms/fig3-5-read-wait.json5	013
+d772697ee58acf8db4792417253f5cbc44dc53a3	mcsaver/oscpu	.github/task-runs/2026-07-28-rv64core-study-manual/subagent-contracts/final-study-manual-adversarial-review.json	not a diagram: no signal list
+8a9cf56dcb391e8c0a3b5a0d796714562b18f500	mcsaver/oscpu	.github/task-runs/2026-07-28-rv64core-study-manual/subagent-contracts/memory-control-integration-study-review.json	not a diagram: no signal list
+f61c6965320926a4af3c108c8501da7db39f32ec	kebag-logic/milan-fpga	ci/image/exec-audit.json	not a diagram: no signal list
+d9930e22590f10ed5ae2498d8f9ce933ea3f37e9	coastalwhite/wavedrom-rs	tests/states/undefined.json5	014
+2dd6b3ae97d43729890e998e30c75d2827a03c43	engineerwaseem121-dot/10xengineers-eda	package.json	not a diagram: no signal list
+2e8dc761b9a784ad17e618c6ef105e134c46e1e4	blakeaaronroberts/blakeaaronroberts.github.io	tools/figure-editor/test/fixtures/figures-golden.json	not a diagram: no signal list
+23ef3b9dfd74fe84d6b45e180a83a37d30987b72	yunrr/obsidian-translations	plugins/iGx-2YEOWgrhDlhYPaXcUe6j40Z3g4Ih.json	not a diagram: no signal list
+90d21c8dc1e5f5246ef9d160bd444bd7e4a069af	jbirky/parallax-presentations	client/src/i18n/locales/de/graphs.json	not a diagram: no signal list
+4d9ba1133ef43e9d02d3aaf2d9ab787c9c53cf86	PirateKing44/Uriel-OSS	apps/aionui/packages/desktop/src/renderer/services/i18n/locales/ja-JP/preview.json	not a diagram: no signal list
+915ce14c1717191f6c3ee72386a52d7140507d94	tenstorrent/tt-oca-harness-aou	DOC/MAS/wavedrom/rx-half-flit-cancel.json5	015
+a179aae64f15c941a449300d38e321ad207ee5ac	chenhuowei/AIBaton	src/renderer/services/i18n/locales/uk-UA/preview.json	not a diagram: no signal list
+3370e5c524aa7e84de6e67e92b5cf8536a5f2c62	onon1101/dotfiles	vscode-extensions/extensions/sterben.fpga-support-0.3.2/snippets/svlog.json	not a diagram: no signal list
+a65d03a748af18e1f6b115cfb802b106a3a307d7	frankxaio/dv-interview-lab	data/manual/adv-verilog-sv-100.json	not a diagram: no signal list
+4059fc38095532923f2652d1309b17e1fffae60e	TienThuan29/aionui-extraction	playground/docs/props.generated.json	not a diagram: no signal list
+6db5e3808f91fb929d048f5280b7fefd8569ae19	ThalesMMS/Logisim-Evolution-Mobile	localization/translations/ja.json	not a diagram: no signal list
+ead26b2b120effe8304adf88e55bae98e8087f34	fossi-foundation/orconf	2019/schedule.json	not a diagram: no signal list
+96c56fce9a92deba34ce506a87b96b6e2032a7bc	YuanGrid/YuanRDMA	code/github/surf/protocols/saci/saci2/doc/SACIv2Waveforms.json	016
+0ec0d4207c91fce0f1bad54912e16a00956240e6	Badel2/comphdl	package-lock.json	not a diagram: no signal list
+e5e45abd4e26efc353affda388eb44df3d227c51	gbatariwah/radmcqs	content/succeeding-in-the-new-frcr-part-2a-exam/cardiothoracic-and-vascular.json5	not a diagram: no signal list
+b018900aca9f9e297f93b109a5a1f831aeedb126	howardlau1999/autograder-web	package-lock.json	not a diagram: no signal list
+0b7314cf1878f364a92a83707760e6dd2d834795	DonsonHH/Digital-Electronics-s-16bit-CPU	Pre6_CPU集成与验证/配套源文件/图源/r3/baseline_waveform.json5	017
+eb6611975643697fe68fb0aaf016a044c4a82b80	frankxaio/dv-interview-lab	data/manual/uvm-coding-sprint.json	not a diagram: no signal list
+fae006236881b76bccfaa95e939d68bdc678c86f	ferdinandkeil/thab_weichendekoder	docs/diagrams/dcc_bits.json5	018
+46d54cc4003b821505b6cf752b1d132be92e2531	iwanconysetiadi/open-lecturer	packages/desktop/src/renderer/services/i18n/locales/ko-KR/preview.json	not a diagram: no signal list
+703a2cba391ab0c084730ebddb84219b463951af	kunichiko/X68k-KeplerX-PCB	doc/x68000-write-bus-cycle.json5	019
+93d38d25c2e1eb25834c7861bfcf457cc2dc003f	0r0chic0/VerilogAI	frontend/package-lock.json	not a diagram: no signal list
+a3689d44ad896f964819a81a25c863dc18591bfd	timo-braungardt/nSPI_Memory_Controller	documentation/waveforms/SPIController_read_burst_paused.json5	020
+5cdf374be8971b90710583d1941dc2aae5f66b4f	ZhouDreams/sram_ctl	waform/manager-wavedrom.json	021
+15642d14d1041272713225dad50cf8b8ff8e0053	Xtbreak/Paper2Talk	AionUi/packages/desktop/src/renderer/services/i18n/locales/tr-TR/preview.json	not a diagram: no signal list
+f66362ebba85ec2a36f89581f56907ebfd7c71f2	gbatariwah/radmcqs	content/review-of-radiologic-physics/ultrasound-i.json5	not a diagram: no signal list
+a5a7cb3c901fa229d4804cce616407c8ad25705e	TYOCT-13/iverilog-ai-lab	benchmarks/rtl_style_maintenance_20261007/verification/original-run/diagram-encoding-r1/encoding_equivalence.json	not a diagram: no signal list
+ace4ca7d0382d43adb3d6d696df860e932c82c31	kocean9-freedom/voyager-chatgpt-personal	src/locales/fr/messages.json	not a diagram: no signal list
+a4ebd89490a89231a70ef7ce0fdeb42baf575ca3	tianrking/Marcato	package-lock.json	not a diagram: no signal list
+3d46fb128b9068b72de8a83dd4ca511276f9dde0	chenhuowei/AIBaton	src/renderer/services/i18n/locales/de-DE/preview.json	not a diagram: no signal list
+189bf3a74c1e92f4e5e3a62e86af843cbfac943f	frankxaio/dv-interview-lab	data/manual/sva-review.json	not a diagram: no signal list
+6c1aad42a5f76e3f3887f64abde949cc0a382273	wallento/wavedrompy	test/files/tutorial_9.json	022
+f18929c25f7bb95eebe848fb544e196ecc58e0fc	chenhuowei/AIBaton	src/renderer/services/i18n/locales/fa-IR/preview.json	not a diagram: no signal list
+61ded7e7c2ae86d466a62afe044392c18d495d19	PandeCode/hermes	snippets/typst.json	not a diagram: no signal list
+b8cafbb2d5fdccf232640ea6854b3197a5d204ef	ThalesMMS/Logisim-Evolution-Mobile	localization/translations/pl.json	not a diagram: no signal list
+caaef2f022dd1442ff8e22ba7f0ca5bca7c7bb14	confused-Techie/atom-package-collection	src/markdown-preview-enhanced-with-litvis.json	not a diagram: no signal list
+02e11ae9a574792ba51cead56ef7369413b89d18	Wilsman/cultist-circle	config/i18n/it.json5	not a diagram: no signal list
+1ae3d9fd3ef8104eae43634907ef167f03983f39	stvflowers/CosmosAIGraph	impl/data/entities/entities_doc.json	not a diagram: no signal list
+60ecbc00c8409fd522e01915b76095b880e86061	PandeCode/hermes	snippets/c.json	not a diagram: no signal list
+8ba68a3ac2138ba2d373ddbc2afc57ab0b54311f	BrendanJamesLynskey/FPGA_Design_Agent	results/218_coverage_sva/partA/post_hoc_replay/p2_bram_rom_a_evidence.json	not a diagram: no signal list
+3b5ab52166dc34ae17c6e3f13edc625e6662bef4	imihajlow/ccpu	doc/waveforms/ps2/send_begin.json	023
+3707dc4908d95aaffa1013d002dfe815e38d0992	iwanconysetiadi/open-lecturer	packages/desktop/src/renderer/services/i18n/locales/fa-IR/preview.json	not a diagram: no signal list
+507e79a50808a3ed36626349a0b40d9230daf575	buncram/cram-soc	candidate/docs/_images/wavedrom-124f71d3-449c-4f10-b893-1800c17cda63.json5	024
+d234bd99cee3429a0ade1afb59f03cd77420cd45	frankxaio/dv-interview-lab	data/solutions/hwinterview.json	not a diagram: no signal list
+7244d4ceb4981dd7d15b6a377a428442d3fc12b4	xerohour/windows93-fork	c/users/windows93/music/bytebeat/tags.json5	not a diagram: no signal list
+e815319b0359aa7b907df1aaa6ddc8c960d4a136	lazaroMB/crest	crates/adapters/formats/tests/fixtures/wave.json5	025
+0cdfa39d63995168e5238bcec4a4a7a001e46306	kuanghl/kuanghl.github.io	_posts/json/signal-arcs.json5	026
+c652e4a1922d8b1ca30551edc96377d323da113c	AMClavero/My_First_Book	diagram_sources/manifest.json	not a diagram: no signal list
+6f22415740d74b0caf4de9292d1dcd4f484715a7	gbatariwah/radmcqs	content/final-frcr-2a/test-paper-1.json5	not a diagram: no signal list
+d3dcc13e302851f8868dec105c7838ad13bb0cec	danielsimonjr/SciengJS	test/corpus/wavedrom/bad/expected.json	not a diagram: no signal list
+bb24629b8669412fcbedfd362baced57297fa3ee	ongchonghian/universal-diagram-editor	evals/results/2026-11-25-chat-gemini-3.8-flash.json	not a diagram: no signal list
+8c259fcf88799df64c4585d4eed09521ba00ab9c	lheywang/sphinx-rtl	examples/db_nda.json	not a diagram: no signal list
+72f033b7fd7022b004ff017b63aa325d582651a3	nelsonafn/riscv-small	doc/figs/wave/t11-posting-hazards.json5	027
+c0358f12c997c4a3b740a442287fbf828351db74	benjaminjamesxyz/learner	assets/lessons.json	not a diagram: no signal list
+6c38165cbaa2077c6c6248addb2a57c25d4da07f	pseudobun/dotfiles	paw/config.json5	not a diagram: no signal list
+73616321efcfc2f5bec4828e4225b8e5113e8dd9	chenhuowei/AIBaton	src/renderer/services/i18n/locales/tr-TR/preview.json	not a diagram: no signal list
+778a2116579d02411ed88d4c9da031819d212f1d	mgmobrien/observatory-public	src/lib/data/plugin-profiles/obsidian-wavedrom.json	not a diagram: no signal list
+4d3c43aab248c73afffa2c695705cb09d155e304	Ernest-CM/Rindaps	data/raw/index.json	not a diagram: no signal list
+81ebf027eb5c30aefc1485f66bbe331baf5448a4	FallingColors/HexMod	Common/src/main/resources/assets/hexcasting/lang/en_us.flatten.json5	not a diagram: no signal list
+9fae9af1f34164c0d1ed70fbb125d58515f194ba	frankxaio/dv-interview-lab	data/solutions/tongxin-a.json	not a diagram: no signal list
+b95d955c034c08e2ab404e0c476699753af0303b	evansm7/mic-hw	doc/mic_apb.json	028
+0145e2847e053b0c669a7e178c02377627db7735	ongchonghian/universal-diagram-editor	evals/cases/kroki.json	not a diagram: no signal list
+412ceb011787f5bb2e056dfaeac4f6c1dda88570	TYOCT-13/iverilog-ai-lab	docs/review/agent-new-holdout-prereg-review-2026-10-05/r2/fixtures/manifest-valid_data_pipeline.reset.json	not a diagram: no signal list
+1663fd1fb1d36452ad27ecc12a2fb351db991adc	gbatariwah/radmcqs	content/frcr-physics-mcqs-in-clinical-radiology/examination-1.json5	not a diagram: no signal list
+f0dcde777559b98cb087c1fb73b39a341ac4d720	TyberiusPrime/uv2nix_hammer_overrides	todo/input/nixpkgs_24.05.json	not a diagram: no signal list
+d9ce5fa538f11cb3957f475d3f5c9be0e6d5c274	jeff4444/pipelined_rv32_processor	testbench/out.json	029
+c59f2b039b4bc4707abec9a376ad2b5b02388508	markup-carve/carve-js	data/conformance/extensions.json	not a diagram: no signal list
+8f4b5cec1240a5e71f6fe8aa32ab24622b13729b	aimuch/vscode-DrawNext	snippets/wavedrom.json	not a diagram: no signal list
+6b26287d462499a23f5cd09f90004863da03d15a	xlihub/KiBuddy	packages/desktop/src/renderer/services/i18n/locales/es-ES/preview.json	not a diagram: no signal list
+170eb24086359f6f78bc4bafc64c3b818c153142	jbirky/parallax-presentations	client/src/i18n/locales/fr/graphs.json	not a diagram: no signal list
+db0d9498d8c39d96e1d8818cfa4d078dcd184002	Xtbreak/Paper2Talk	AionUi/packages/desktop/src/renderer/services/i18n/locales/de-DE/preview.json	not a diagram: no signal list
+6b127a05d3030d14b8d338c1d602537a2bf8f027	kzm784/vhdl_training	09_piso_shift_register/RISING_EDGE_DETECTOR.json5	030
+10b2e7836bc311d43c8d6fdd0605c0de82af92a3	qybaihe/mu	desktop/packages/desktop/src/renderer/services/i18n/locales/pt-BR/preview.json	not a diagram: no signal list
+5e4ed80d229657998c90945f9f2a6604f7d4688d	TYOCT-13/iverilog-ai-lab	docs/review/agent-new-holdout-prereg-review-2026-10-05/r2/fixtures/manifest-event_accumulator.cycle_budget.json	not a diagram: no signal list
+5925d1805e1da4bc6c4bc79f0d68db099a37956b	frankxaio/dv-interview-lab	data/manual/cn-verif-set.json	not a diagram: no signal list
+af3913111683a7096bf82bf3b84c40bd7a67f846	iwanconysetiadi/open-lecturer	packages/desktop/src/renderer/services/i18n/locales/uk-UA/preview.json	not a diagram: no signal list
+da5b91b396f47073ad9612d560c9563e898a2391	chenhuowei/AIBaton	src/renderer/services/i18n/locales/ru-RU/preview.json	not a diagram: no signal list
+8bbd06fc465f4ebfcdfa92df53f457b21aef24f8	gbatariwah/radmcqs	content/get-through-first-frcr/magnetic-resonance-imaging.json5	not a diagram: no signal list
+e51c9020489d9d647c50a2ffde031844ae909ca8	NilsBriggen/Logisim-Revolution	docs/qa/2026-09-24-fresh/findings.json	not a diagram: no signal list
+116d660a758c3d09cb7a4dc639c440e380becc02	gbatariwah/radmcqs	content/frcr-physics-mcqs-in-clinical-radiology/examination-4.json5	not a diagram: no signal list
+a3ce191e98d491daff9533ed7ffa0ee9ce978caa	benchflow-ai/skillsbench-trajectories	xiangyi-completed/withskills-gemini-cli/simpo-code-reproduction__ErV4GEs/agent/gemini-cli.trajectory.json	not a diagram: no signal list
+4401810d683d967f465a1a7f5e82d1b411dc0034	PirateKing44/Uriel-OSS	apps/aionui/packages/desktop/src/renderer/services/i18n/locales/zh-CN/preview.json	not a diagram: no signal list
+730cdab2d7b66546d9aaa1649ba6a14d070a34e5	Hyunddu/typoguardian	popular_packages.json	not a diagram: no signal list
+8bac5952e5d0ba3089962226136884f01468cda4	FelineStateMachine/diagramzip	examples/diagrams/wavedrom.json5	031
+f6146273681572753fea2e62fddf04ae2aeea132	PirateKing44/Uriel-OSS	apps/aionui/packages/desktop/src/renderer/services/i18n/locales/es-ES/preview.json	not a diagram: no signal list
+811c36c95703f1aabef933bbd7d99e36d6cf1987	DaLongZhuaZi/airwavefootprints	build-profile.json5	not a diagram: no signal list
+928b31490883e98db3c7d135b4d6663cf354344c	ChuijkYahus/TranslationRepositories	Minecraft/hexcasting-1.21/en_us.flatten.json5	not a diagram: no signal list
+4e7de3685095387324c55a053effda851ed60895	PirateKing44/Uriel-OSS	apps/aionui/packages/desktop/src/renderer/services/i18n/locales/fr-FR/preview.json	not a diagram: no signal list
+c3cf0fe89f4579b25282a5194f824acce3a266c7	GOLDi2/goldi2	frontend-services/edge_devices/ti-lab-ecp/package-lock.json	not a diagram: no signal list
+3452fcf273f4f5b6ccde3f4f359e5570464ac188	pavankumar1921/Global-EDA-Tools-Explorer	data/raw/repository_search_2026-10-22.json	not a diagram: no signal list
+4dce1af43f9be17cc79176c26d21b33cbb928e18	iwanconysetiadi/open-lecturer	packages/desktop/src/renderer/services/i18n/locales/ja-JP/preview.json	not a diagram: no signal list
+6a95aabe8968fe0fc4c9d817046d4d675dce8599	ThalesMMS/Logisim-Evolution-Mobile	docs/parity-evidence/product-recheck-434c72f2/visual-export/run-results.json	not a diagram: no signal list
+4159ab7fa024edacca53243cbc39f9548e35571d	TYOCT-13/iverilog-ai-lab	docs/review/agent-new-holdout-prereg-review-2026-10-05/r2/fixtures/manifest-extra_member.json	not a diagram: no signal list
+1ddeb5cfc0ec39a562276a65bd29b7654229afcb	qybaihe/mu	desktop/packages/desktop/src/renderer/services/i18n/locales/uk-UA/preview.json	not a diagram: no signal list
+dd1506a0e9011592908f54386ea99dfd9f70c248	TYOCT-13/iverilog-ai-lab	docs/review/agent-new-holdout-prereg-review-2026-10-05/r2/fixtures/manifest-missing_member.json	not a diagram: no signal list
+eef0980e4b0f495f028866ead70592018639834e	gbatariwah/radmcqs	content/final-frcr-2a/test-paper-3.json5	not a diagram: no signal list
+e8327d1be722b41a93d26b9ee5e4b9e99a33eced	William-An/CPU-X	docs/mini-bus-read-write-waveform.json5	032
+e2ce91afb4417e744f232fba100d57622095a5eb	handochan/aelix-studio	packages/desktop/src/renderer/services/i18n/locales/zh-CN/preview.json	not a diagram: no signal list
+714f195500f82a647ce9d2f768c9e075cc8dccbc	qybaihe/mu	desktop/packages/desktop/src/renderer/services/i18n/locales/ko-KR/preview.json	not a diagram: no signal list
+9e1d95b07c14e8ab00a41fb55de39186257b6a30	ItsOnlyValerie/Cobblemon-Wild-Catch	config/cobblemon_fight_them_all_server.json5	not a diagram: no signal list
+1be3d8cca29caf2de771e2cb654e47998aa51efc	xlihub/KiBuddy	packages/desktop/src/renderer/services/i18n/locales/de-DE/preview.json	not a diagram: no signal list
+1040cf8b2123e8b36f59a060cbca8571bb7a8aa1	ThalesMMS/Logisim-Evolution-Mobile	localization/translations/it.json	not a diagram: no signal list
+b6db76b793ba8340bc88d24c215637dddff018d1	BrendanJamesLynskey/FPGA_Design_Agent	results/218_coverage_sva/partA/as_run/p2_bram_rom_a_evidence.json	not a diagram: no signal list
+2354c1a99f207152b3face42652c234c4408913e	PandeCode/hermes	snippets/markdown.json	not a diagram: no signal list
+5d43a5f8dc7798448edbfc825ef1592f20a9adbe	PandeCode/hermes	snippets/zig.json	not a diagram: no signal list
+cb277468e5f3ac7071d3e8bc54a8c4de2ff0e599	winterbang/wavedrom-studio	package-lock.json	not a diagram: no signal list
+946956b4b3253330a85cddad3ac04e8c62458018	THVKhang/NNC_Pipeline	designs/c_pcpi_mul/work/rules_riscv_m_extension.json	not a diagram: no signal list
+fadb71c5d91fdd086e0660c2ad1fdcc80c4f6c55	MameMame777/WaveRenderSVA	tests/pat/comprehensive_test.json	033
+4f67ae69230569135a58e24c105f64b4dfd8949b	handochan/aelix-studio	packages/desktop/src/renderer/services/i18n/locales/uk-UA/preview.json	not a diagram: no signal list
+bfb5593d910eeaff8e621c00bebfa7b4925744cc	YangObscurity/Interactive-Lecture-Engine	templates/demo-content/charts/LOG-L01.json	not a diagram: no signal list
+d367711fd77947ea26457ee4aca2af600cef1c1d	sskrc/RAG-System-2	apps/frontend-web/src/locales/en/viewers.json	not a diagram: no signal list
+8fb6b4e1b3e8bffbd4ee61b04669505ea72f341f	chenhuowei/AIBaton	src/renderer/services/i18n/locales/es-ES/preview.json	not a diagram: no signal list
+571adfacebb9818a514456fda0619a93538834a3	arnavsacheti/PeakRDL-BusDecoder	docs/diagrams/src/axi4lite_response_order.json5	034
+83f5bb9669825f6a22c662a73ff722d5e202944f	wl223600/Dovecote	package-lock.json	not a diagram: no signal list
+259063648f8c996fcf0d99948bf4a883a4d89295	ruucm/ComfyUI-Workflow-Modules	ComfyUI-Manager/snapshots/harbor-school.json	not a diagram: no signal list
+b83d0e50071809c667e19179ca72307c741a302d	pku-liang/hwe-bench-artifacts	jobs/cva6/gpt5.4/pr-2844/agent/trajectory.json	not a diagram: no signal list
+3e00bd3f022f93da2312929425ab5b02cadf2173	fischermoseley/manta	doc/assets/write_transaction.json5	035
+f3a5874573f07073df3b228ef808972e25b4f6e5	XuanTongYao/XT_RISC-V_Soc	assets/waveform/inst_remap.json5	036
+dd3d90dd32e421dcb7baadfb2f6935d2ef941025	bitwise-media-group/renovate-config	default.json5	not a diagram: no signal list
+f6a27f100867bc6cfc19f6f7c433ba37aaa0e631	TYOCT-13/iverilog-ai-lab	spec/waveforms/simple_alu_basic.json5	037
+b9bf144380352bc8b19f66f3f3136ec33870e2f5	vxj9800/bareMetalRP2040	misc/figs/chap2/commonSpiWrite.json5	038
+4021d8be87fee084c59d579c5876cb8286219a9f	frankxaio/dv-interview-lab	data/solutions/codex-sv-sva.json	not a diagram: no signal list
+1a2f2dcf032eea94168aa2d93f1542f8d51f7f10	Wilsman/cultist-circle	config/i18n/ja.json5	not a diagram: no signal list
+d5fb829bafcee959fe1832b5bbd1676f73c3773c	qybaihe/mu	desktop/packages/desktop/src/renderer/services/i18n/locales/zh-TW/preview.json	not a diagram: no signal list
+7aec0d755f4ce2cf06f78a2c78d9e1e579f0f447	aaaloser/VLMwork2	environments/qig-observed-20261008.json	not a diagram: no signal list
+43f290c9c4c604ea9b42d7851774d5783920036d	qybaihe/mu	desktop/packages/desktop/src/renderer/services/i18n/locales/es-ES/preview.json	not a diagram: no signal list
+c29036de6d0ceb43f34b47110b09e613dc05a433	CatVinci-Studio/textus-plugins	plugins/catvinci.wavedrom/textus-plugin.json	not a diagram: no signal list
+14492a2ec40ad11c4ac86c33260d96b6ac622cb5	chenhuowei/AIBaton	src/renderer/services/i18n/locales/fr-FR/preview.json	not a diagram: no signal list
+ba1629d5c525afb5680cd4c92786a7d8530f2336	Arvern-Silicon/arvern-silicon.github.io	docs/ips/arv_dtm/img/cjtag_act_forms.json	039
+2095d24c3d183daccf296217abca62d981a59053	mezivillager/hacer	scripts/fixtures/mission-control/snapshot.json	not a diagram: no signal list
+c60d9f0e55b091d7e0811a261d66fb84f02e88a3	truhlikfredy/neopixel-hw-controller-hardware	package.json	not a diagram: no signal list
+ffdc44f5f9abfb14acfe373b56e29d27b6badfa3	ETOH6O3/SNN_accelerator	srcs/modules/submodules_doc/images/aer_inf.json5	040
+5319c8a21eeb60e120db1224773adc88f302d6ff	xlihub/KiBuddy	packages/desktop/src/renderer/services/i18n/locales/pt-BR/preview.json	not a diagram: no signal list
+7ab8f7e52cab8c8f210df14b024849db04fe65f9	fvmformal/fvm	test/drom2psl/tutorial/step7_head_foot_fixed.json	041
+5da532b326f582e8e25da5088d385916ab43b3e0	gbatariwah/radmcqs	content/review-of-radiologic-physics/practice-examination-a.json5	not a diagram: no signal list
+462c5de9aeb7b3724785d2948043b43386b457d1	mcsaver/oscpu	.github/task-runs/2026-07-28-rv64core-study-manual/subagent-contracts/frontend-decode-study-review.json	not a diagram: no signal list
+de4422d7d9282f62bd2eaf14ad31786848ad7727	DeepBuha06/ES335	results/splits_repos.json	not a diagram: no signal list
+bf7ea8aebb560ffc9f05367c3fbd0b3bf374205a	ThalesMMS/Logisim-Evolution-Mobile	docs/parity-evidence/jvm-331-e6a238ad/visual-export/results.json	not a diagram: no signal list
+fb971b72d2ad39bd5a4365045858428b34a2d855	mystorm-org/BlackIce-II	examples/sram/waveforms.json	042
+0f3eecacc3d9c375d4829c183b18c371c7641762	vibeic/vibe-ic	vibe-ic-marketplace/plugins/vibe-ic/agents/ic_expert_db/ic_expert_db.json	not a diagram: no signal list
+91d69e0bbaaccc23fd253a6c55189b8f8664381a	Natsummerance/rust-ReadMD	assets/i18n/fr.json	not a diagram: no signal list
+cf66ca5344dcb06582a9c83a3aab7fef79912780	newdigate/teensy-audio-ad5754-ad7606	wavedrom.json5	043
+4366c8eb530a6cb89ae414f3ed4f49a077b1f7cb	gbatariwah/radmcqs	content/grainger-&-allisons-diagnostic-radiology/gastrointestinal.json5	not a diagram: no signal list
+bb5d6a09ba63a7feef277fa11428e5bd93e2c596	gbatariwah/radmcqs	content/frcr-physics-mcqs-in-clinical-radiology/examination-7.json5	not a diagram: no signal list
+deade1ea0707f4d277174c661ef9a8f5fe0dc9e8	iwanconysetiadi/open-lecturer	packages/desktop/src/renderer/services/i18n/locales/zh-CN/preview.json	not a diagram: no signal list
+fb0022cc381b16ccf9c7b0258a0e983ca550eb42	dualeai/exec-sandbox	src/exec_sandbox/resources/pypi_top_10k.json	not a diagram: no signal list
+817a71bcbb863253aa457adb66ac519d56e39626	handochan/aelix-studio	packages/desktop/src/renderer/services/i18n/locales/fr-FR/preview.json	not a diagram: no signal list
+bb80ebbacec74195aab15674f7337487cd5bd80e	Xtbreak/Paper2Talk	AionUi/packages/desktop/src/renderer/services/i18n/locales/ru-RU/preview.json	not a diagram: no signal list
+87329516be28c5ac23fcd6a90aae3f77a457c9c7	gbatariwah/radmcqs	content/grainger-&-allisons-diagnostic-radiology/genitourinary-adrenal-obstetric-gynaecology-and-breast.json5	not a diagram: no signal list
+c601ba2610822602bb505aea200c25d585e59cc2	LamplightMachines/engines	doc/loop_contract_v0.9.json5	not a diagram: no signal list
+5a0087c10f1a59e1e6cad2842b54f0b77d06258c	k3r1lll/HexCastingNeo-main	Common/src/main/resources/assets/hexcasting/lang/en_us.flatten.json5	not a diagram: no signal list
+5f6ae7762461eb0a5e6cb22145d17ddd19218345	handochan/aelix-studio	packages/desktop/src/renderer/services/i18n/locales/en-US/preview.json	not a diagram: no signal list
+eaa18c27c4c037320f289cce876617bd9fb95fc0	zhaixin244-wq/fnw	.claude/settings.local.json	not a diagram: no signal list
+40c1c7d628faefcbf98d3c4803fe72471efcd08a	handochan/aelix-studio	packages/desktop/src/renderer/services/i18n/locales/ko-KR/preview.json	not a diagram: no signal list
+62b217a140d9c952d8c6bb520b0d291ed96737c3	15r31687415/saumitrasj	waveforms/roce-read-handshake.json5	044
+9609584b671f663461368e1c30045a796bf58f31	Frieve-A/effetune	features/measurement/locales/en.json5	not a diagram: no signal list
+b4c4c6cc98a48e2226192ea9f3d55c1ccdc1f2bb	Xtbreak/Paper2Talk	AionUi/packages/desktop/src/renderer/services/i18n/locales/pt-BR/preview.json	not a diagram: no signal list
+a1e6dc89b4a38c6bc228bb1f74201c20f10ae2f6	Xtbreak/Paper2Talk	AionUi/packages/desktop/src/renderer/services/i18n/locales/zh-CN/preview.json	not a diagram: no signal list
+cae0510f92e10f5d6f11b5372607e9478c973bbd	paulocampos-dev/OpenSilicioWebsite	openSilicioWebsite/package-lock.json	not a diagram: no signal list
+50b63a70e0a7a9e31baec1417fc01228e08cdae4	chenhuowei/AIBaton	src/renderer/services/i18n/locales/zh-TW/preview.json	not a diagram: no signal list
+a0506cba91b4601f327678b5879757a6601bad2b	Didericis/twitter-rumor-spreader	api/server/data/izsh1911.json	not a diagram: no signal list
+1f7f074502fc1696c9792076daa86a71b73f51e9	Ernest-CM/Rindaps	data/graph/node_index.json	not a diagram: no signal list
+4845ca58ae10b71307d00422859fffd031aa1f11	qybaihe/mu	desktop/packages/desktop/src/renderer/services/i18n/locales/ja-JP/preview.json	not a diagram: no signal list
+cf8c19585d3b4aff544d4a1bc177ff543122c5af	frankxaio/dv-interview-lab	data/manual/fifo-depth.json	not a diagram: no signal list
+e88d1247f02aedbf871184b40ab57881c7063e31	voyager-crew/voyager	src/locales/en/messages.json	not a diagram: no signal list
+64e65b485091ae0d16bb1eefd6f2edfe720d77d1	PirateKing44/Uriel-OSS	apps/aionui/packages/desktop/src/renderer/services/i18n/locales/ru-RU/preview.json	not a diagram: no signal list
+b518ac3a55a8fe32bb90283269fe8e55924a4648	Rerurate514/riebeckite	release-artifacts.json	not a diagram: no signal list
+3935b505e91d1a65acd903d26904a94d58798845	confused-Techie/atom-package-collection	out/packages/c51cf1b8-33b0-4339-8ea6-901dc926b6e3.json	not a diagram: no signal list
+0a06fb39eccf960f268a5be5f0e93967ca7aac05	raytroop/raytroop.github.io	source/_posts/tx/quarter-rate-mux-4-latches.wavedrom.json	045
+9e35b63faf24e55763eeedcfdd6e6ee674af502f	vibeic/vibe-ic	vibe-ic-marketplace/plugins/vibe-ic/programs/prose_polarity_baseline.json	not a diagram: no signal list
+f587762fd9e74b1f37dd4f6dd0b9eb5d2bdb6b4c	ThalesMMS/Logisim-Evolution-Mobile	parity/matrix.json	not a diagram: no signal list
+e5442880be5bbc655b7724b9c9b8505b1ef7c340	majiayu000/claude-skill-registry-data	development/vlsit-wavedrom-waveform/metadata.json	not a diagram: no signal list
+60f3387b569214ed448c7094c879bd08957c401e	AllTheMods/ATM-11	config/ftbquests/quests/lang/en_us/chapters/building_tips.json5	not a diagram: no signal list
+a3b89979b95392010aa9eda9d2107ac922ed301a	Lramseyer/vaporview	package.json	not a diagram: no signal list
+05f1397c34f69e88de9b4d2f787b501dbfc5bf34	frankxaio/dv-interview-lab	data/manual/tw-digital-ic.json	not a diagram: no signal list
+a73df4b1524b3921d266a4fd01a4810504d8dfac	GitterHubberJack/Data-Streaming-Encoder	wavedrom/wavedrom2.json	046
+853991fbd1503eb0409b745e64b47b34a72f6a1f	kocean9-freedom/voyager-chatgpt-personal	src/locales/en/messages.json	not a diagram: no signal list
+f98595ffc3da0ca7baa5406310fb3c3f7e1fae8b	gbatariwah/radmcqs	content/get-through-first-frcr/mock-examination.json5	not a diagram: no signal list
+1f6ab5e1424b9a76b7df18866f306f2f1648dd10	pku-liang/hwe-bench-artifacts	jobs/ibex/gpt5.4/pr-282/agent/trajectory.json	not a diagram: no signal list
+df35c3c6db2faf577e727952d9a9ea0580bbdf0a	vdhict/vdhinfra	.renovaterc.json5	not a diagram: no signal list
+c16c5c137b5e7065f0bd71ae449d27f345ad95cf	ferralon-ai/vulnerability-corpus	2026/06/CVE-2026-50733.json	not a diagram: no signal list
+dbc134f635f794b8c457bab50f252bd314db98c0	crarch/voj-web	src/problems_build/1001/problem.json	not a diagram: no signal list
+1cc6981add0b0beb3c62c4e85b37bfc876f3cad0	lcapossio/vtpgZero	docs/wavedrom/tdata_stream.json5	047
+acb5c866a8c51883492c3b86e4df1e7d478c6444	gbatariwah/radmcqs	content/frcr-physics-mcqs-in-clinical-radiology/examination-9.json5	not a diagram: no signal list
+f0dab5b152120d021b3da6470a5d4853215a56f9	tonykipkemboi/ai-news-curator	data/raw/2026/01/29/hn_payload.json	not a diagram: no signal list
+2d69c3c98f8715724227ff57a6f8f32139a18d02	lodigic/WavePaint	app/test/io/wavedrom_samples/wavedrom08_head_foot.json	048
+32ae7e46ce2036ff58947ec1c3978f8ab4839947	gbatariwah/radmcqs	content/frcr-physics-mcqs-in-clinical-radiology/examination-2.json5	not a diagram: no signal list
+0598ee07afbfc4e1ea944482ec1e3c60e45ce8ff	gbatariwah/radmcqs	content/final-frcr-self-assessment/paper-4.json5	not a diagram: no signal list
+4bb481bb3a24b9e5208ecd3c4115ba7341c34269	PirateKing44/Uriel-OSS	apps/aionui/packages/desktop/src/renderer/services/i18n/locales/uk-UA/preview.json	not a diagram: no signal list
+950b326c5a6d5b3f3602e695dcc12335dd1a2a1b	cjoakim/data	datasets/python_libs/pip/fschat.json	not a diagram: no signal list
+83f38d020c512c4e14af6ab3716cfe73ba6ff584	OpenTRFoundation/state-of-oss-contribution	200-focus-project-extract/2024-09-18-11-22-03/focus-organizations.json	not a diagram: no signal list
+70607673c8cb71d87193c48084ec51164b904f82	ncchen99/pickfit	data/software/kroki.json	not a diagram: no signal list
+6149b69ee7bda85cd62cfb16fc173944f6e75d85	a1exrom/hex_cast_NEOFORGED	Common/src/main/resources/assets/hexcasting/lang/en_us.flatten.json5	not a diagram: no signal list
+9ff40f2151abee0afd98fb6920151b92e69405f6	majiayu000/claude-skill-registry-data	documents/vlsit-asic-ip-microspec/metadata.json	not a diagram: no signal list
+cc063168af45e0778cfb98c2f2641c7603e307b4	BrendanJamesLynskey/FPGA_Design_Agent	results/218_coverage_sva/partA/post_hoc_replay/p3_crc_engine_b_evidence.json	not a diagram: no signal list
+60842037e72b1a3e6662beab0cc69b7366322d5c	ericrohloff/EE98-LaserStabilization	docs/image/dac_adc.json5	049
+f299394fd5c0464c4a2ec2bafee9e5b1468704a8	imihajlow/ethernet-to-spi	waveforms/encoder.json	050
+0d9ff487905cdfaec6182268f54eb4bdff6f3df2	IharKharytanovich/foundation	packages/core/templates/skills/found-render-wavedrom/skill.json	not a diagram: no signal list
+5b3195c0e1c3568ee8ad44166a44e5a21c10ecb7	UTMIST/humerusdecks	server/decks/humerusdecks.deck.json5	not a diagram: no signal list
+4112f049e9fd797c1d278a49e68eb40643b07836	tenstorrent/tt-oca-harness	hw/ip/system_timer_octs/doc/assets/octs-load-guard-credit-inside.json5	051
+95c924ccae6a1c74cb42982953359b4195ddfe2d	evansm7/MR-hw	docs/emi_mic_interface.json	052
+e3fc66dc1ad95b301938556fa049f91e25f5020f	Lamagraph/intro-to-fpga-with-clash	src/06-sequential-logic/drom/clk.json5	not a diagram: fewer than two waves
+9db959a027a8434588b4dc651a17190c360bc3f8	synogate/gatery	doc/HyperRAM planning 2.json	053
+7e35a0341399751e54588f758fe70e6e75d146e7	cyberskill-official/umlimator	tools/gallery.json	not a diagram: no signal list
+ffd49e440a17d92a6fc64344866c15ac44f7815a	danielsimonjr/SciengJS	test/mutation/wavedrom-draw-mutants.json	not a diagram: no signal list
+9b2c6c89f1a7fa02b00a1d867a238c9eb1aaed80	ciniml/fpga_samples	chisel/src/main/scala/sound/timing.json5	054
+dbec32cdb69113ebbf7b54cb29b19eacffc11a3c	StroopwafelCFW/wii_u_modchip	docs/nrst_waveform.json	not a diagram: fewer than two waves
+b3f0826c23a731d55ad233a2996c415d007b4879	subev/awesome-stars	data/index/repos/51.json	not a diagram: no signal list
+9525151c2a8697ecb955a2a13d9945ecc14cad1d	ThalesMMS/Logisim-Evolution-Mobile	docs/parity-evidence/visual-export-a4e57de9/results.json	not a diagram: no signal list
+af610bd129a5a7f80e3030125bd374e775475c70	NatLabRockies/COMPASS	compass/extraction/transmission/transmission_schema.json5	not a diagram: no signal list
+9448ed84a12b68ecea7833f8bbb6bae78c0109f0	unipi-dii-compressedarith/ppu	docs/ppu2_fma.json5	055
+00e8178a65598fb08609557bbc71438cfb1c5f16	YangObscurity/Interactive-Lecture-Engine	site/package-lock.json	not a diagram: no signal list
+ded8a0616f57be435899bcc7bad50c24ef84d80b	Wilsman/cultist-circle	config/i18n/cs.json5	not a diagram: no signal list
+a4cad04f2f34a1db68ed1dbd4053338954af62e6	jbirky/parallax-presentations	client/src/i18n/locales/ko/graphs.json	not a diagram: no signal list
+2597856f98d5c7a3e748e6f7445841ee426e7f67	iwanconysetiadi/open-lecturer	packages/desktop/src/renderer/services/i18n/locales/fr-FR/preview.json	not a diagram: no signal list
+48b4a395a362dcfd6d5c69927f58f88cf584b0d7	Xtbreak/Paper2Talk	AionUi/packages/desktop/src/renderer/services/i18n/locales/en-US/preview.json	not a diagram: no signal list
+037e7d2ca5a99768e8a3107ff996d941147a163f	YangObscurity/Interactive-Lecture-Engine	templates/demo-content/charts/MEA-L05.json	not a diagram: no signal list
+abab5f37e7af3da27f868d128fa24e3b33b137f1	handochan/aelix-studio	packages/desktop/src/renderer/services/i18n/locales/ja-JP/preview.json	not a diagram: no signal list
+a6e25f60e3c79c0c341e03a1d31256710d5a7174	SparshKaushik/trackawesomelist	2023/6/feed.json	not a diagram: no signal list
+5542e2e7ee1ea139dd2ef41a86d360cfba1cc91d	BrendanJamesLynskey/FPGA_Design_Agent	results/218_coverage_sva/partA/post_hoc_replay/p1_clkmeter_a_evidence.json	not a diagram: no signal list
+504f63c923dd84cdfd07902cabe85ffa4ec1e791	lmy666888/snow-mate	hardware/motion-pod/timing/sampling.json5	056
+552d791ecb52838e9746fb619bcf459d271ad4e9	Wilsman/cultist-circle	config/i18n/hu.json5	not a diagram: no signal list
+a8c3076ca72a707d15fb58f39812b61a3323d017	iwanconysetiadi/open-lecturer	packages/desktop/src/renderer/services/i18n/locales/es-ES/preview.json	not a diagram: no signal list
+77295da33e66991e32f6394d159b176b69edf70a	softmentor/kroki-rs	tests/fixtures/test.json5	not a diagram: fewer than two waves
+d334bd1229be31d9bb2438afa7dcf0b74ddd4f79	danielsimonjr/SciengJS	test/mutation/vcd-sample-mutants.json	not a diagram: no signal list
+789ba71c62ed44a4fafc7462f37259963fa71c15	gbatariwah/radmcqs	content/frcr-physics-mcqs-in-clinical-radiology/examination-5.json5	not a diagram: no signal list
+32840eb25685c8c5b46359766c48ef495e2b787c	ssccsorg/ssccs	poc/visuals/wavedrom/xif_handshake.json5	057
+e1ea7dd0f3c27b67004101a4e2ca8256d1cdf081	CST-Cat/typora_plugin-macos-beta	plugin/global/locales/en.json	not a diagram: no signal list
+5afff3357cc38060cf1fef5f819f665cef3b29e2	gbatariwah/radmcqs	content/final-frcr-self-assessment/paper-2.json5	not a diagram: no signal list
+6f3903be5b7adfd1eef5591ed697bd97121a3069	chenhuowei/AIBaton	src/renderer/services/i18n/locales/en-US/preview.json	not a diagram: no signal list
+e85943cfafa6917468927967d329f0685e251159	vitsalis/PyCG	evaluation/macro-benchmark/dynamic/markdown2.json	not a diagram: no signal list
+3f67d1b9d5dbeb4b468853eb8b7214949d54cccb	frankxaio/dv-interview-lab	data/solutions/gemini-uvm.json	not a diagram: no signal list
+50872c10331ff62a0b95fb956be9c058e472450e	yggdyy/HexMob	common/src/main/resources/assets/hexmob/lang/en_us.flatten.json5	not a diagram: no signal list
+5ad9edaac4c2d58347aab0e37ab0fa71c9f5be4b	gbatariwah/radmcqs	content/final-frcr-2a/test-paper-7.json5	not a diagram: no signal list
+84efeec30b90045dcae4292cc35279224a15d153	POPO-so/material-counter	data/results/standalone-20261031-g4-deployment-preparation/offline-runtime-snapshot.json	not a diagram: no signal list
+412d0c6133b6452a1982617c4d6a4bbe941566d7	ThalesMMS/Logisim-Evolution-Mobile	parity/evolution-d58a61e0.json	not a diagram: no signal list
+1cd717282b80571b455293d4d695811e71e1e6d6	MikeyBeez/CodeWriter	output.json	not a diagram: no signal list
+676deca03fd24ca6aa2fee0322e20b0d7b3f54ca	xlihub/KiBuddy	packages/desktop/src/renderer/services/i18n/locales/zh-TW/preview.json	not a diagram: no signal list
+ae3da1ce6885280942edc6c34aaab4e275638611	jbirky/parallax-presentations	client/src/i18n/locales/es/graphs.json	not a diagram: no signal list
+04084952173c82f4dd3c5bcbd173b90837ff7e43	AzureCosmosDB/CosmosAIGraph	data/entities/entities_doc.json	not a diagram: no signal list
+154b44191289a325a30a5793d5820a3ac691fce4	bhodgens/meept	config/meept.json5	not a diagram: no signal list
+2f6a9532c2a9831f2f0f0838f7199e3ecafc5638	frankxaio/dv-interview-lab	data/solutions/misc.json	not a diagram: no signal list
+b0607e2616015dcb69faf3ce44b47bb62a72f720	sepiabrown/haskell-onboarding	custom_path/pkgs/development/tools/poetry2nix/poetry2nix/overrides/build-systems.json	not a diagram: no signal list
+7622f5d7878c7b540155e3444373a6bc6368013b	TinyTapeout/tinytapeout-ihp-25a-sources	tt10-hdl/tt_um_branch_pred/wavedrom/test/signal-arcs.json5	058
+fd0954204e2f54ecaf5fc16f2e587bd945d655fe	jbirky/parallax-presentations	client/src/i18n/locales/ru/graphs.json	not a diagram: no signal list
+5cda5453b2ebd86488e24f60b2d2e831bd8320d5	velella-sh/ebb	tools/importers/selection/pypi-top.json	not a diagram: no signal list
+3361c7d1cc835df28fa257299a5d7452ec58ad5a	gbatariwah/radmcqs	content/sbas-for-the-frcr-part-2a/genitourinary-adrenal-obstetric-gynaecology-and-breast.json5	not a diagram: no signal list
+e3a7b794e98597b7266afd17909dd250192bf34a	Naivedya-sahu/Sutra	src/sutra-desktop/src-sutra/references.json	not a diagram: no signal list
+ef9728f60735820adafbaa40a9554be19cfd1843	apparatica/apparatica	web/src/mocks/problem-versions.json	not a diagram: no signal list
+a6cdd3625593d5eacd2962b048e6a82ea139ffab	gbatariwah/radmcqs	content/frcr-physics-mcqs-in-clinical-radiology/examination-8.json5	not a diagram: no signal list
+b82053d2d7621569177ccf3ad4bc81dc38c1f34d	iwanconysetiadi/open-lecturer	packages/desktop/src/renderer/services/i18n/locales/en-US/preview.json	not a diagram: no signal list
+0a1de3565a16326220763699609bd20e44e6d63d	TyberiusPrime/poetry2nix_override_bruteforcer	input/nixpkgs.json	not a diagram: no signal list
+15fb654491401e66afa8a39d89e591a8a2751f48	onon1101/dotfiles	vscode-extensions/extensions/sterben.fpga-support-0.3.2/syntaxes/verilog.json	not a diagram: no signal list
+db59c3834ea8e0d61fe5d5ea23fb2e90cbcb06f4	michaelliao/gitsite-cli	package-lock.json	not a diagram: no signal list
+4701179ca6ab8bf53712485d27ed140922af98fd	Wilsman/cultist-circle	config/i18n/sk.json5	not a diagram: no signal list
+2df435f4db667ca39b368becab5aa73b079ddffd	Wilsman/cultist-circle	config/i18n/pt.json5	not a diagram: no signal list
+4972981a3a68a538eb4328e608f5c522c1712f75	Johnlon/spam-1	docs/regfile-timing.json5	059
+915a62178fa4cf0fe4227ab41714402ac7608f17	bailleul-dev/greybound	knowledge/models/pedals/modulation/diagrams/dartford.diagram.json5	not a diagram: no signal list
+d07dbf01142b0718807bea18d38b08715981e040	handochan/aelix-studio	packages/desktop/src/renderer/services/i18n/locales/es-ES/preview.json	not a diagram: no signal list
+26747ac2005392047b7bb7c4c1c280d4e748e8b8	Patrick-Pucp/demogit	docs/spi-eink.json5	060

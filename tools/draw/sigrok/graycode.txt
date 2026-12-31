@@ -1,0 +1,5 @@
+# incremental rotary encoder: one full quadrature cycle of A and B, 00 01 11 10 00; bit a is the direction (one: A leads, zero: B leads)
+# 500 lines a turn at 3000 rpm: 25 kHz, each of the four states lasts 10 us (optical encoders such as HEDS-5500 allow 100 kHz)
+cell 250
+out   0 enc_a  __a-A__
+out   1 enc_b  __A-a__

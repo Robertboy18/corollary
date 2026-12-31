@@ -1,0 +1,4 @@
+# DCF77 receiver output, seconds 20 to 35 of a minute: start bit 1, minute a..g and parity h, hour i..n and parity o, BCD, least significant bit first.
+# One bit a second: high 100 ms for a zero, 200 ms for a one (PTB). Cell 100 ms.
+cell 2500000
+out   0 data __--________-a________-b________-c________-d________-e________-f________-g________-h________-i________-j________-k________-l________-m________-n________-o________

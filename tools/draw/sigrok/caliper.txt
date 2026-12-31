@@ -1,0 +1,5 @@
+# Digital caliper as the sender: 24 bits, least significant first: number a..t (1/100 mm or 1/2000 inch), sign u, two zeros, inch flag v. Read at the rising clock edge.
+# No standard: 360 us a bit, about 9 ms a packet as on common calipers; the clock rests high for more than 0.5 ms between packets. Cell 60 us.
+cell 1500
+out   0 clk  ----------___---___---___---___---___---___---___---___---___---___---___---___---___---___---___---___---___---___---___---___---___---___---___---___-------------
+out   1 data ????????????aaaaa?bbbbb?ccccc?ddddd?eeeee?fffff?ggggg?hhhhh?iiiii?jjjjj?kkkkk?lllll?mmmmm?nnnnn?ooooo?ppppp?qqqqq?rrrrr?sssss?ttttt?uuuuu?_____?_____?vvvvv?????????

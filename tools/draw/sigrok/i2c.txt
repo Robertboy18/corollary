@@ -1,0 +1,6 @@
+# I2C, read one byte: start, seven address bits and a one for read, the acknowledge bit of the device (p), eight bits from the device (o to h), no acknowledge, stop.
+# Standard mode: 63 clocks are 2.52 us, SCL 5.04 us low and 5.04 us high, 99 kHz; start hold and stop setup 5.04 us (NXP UM10204: at least 4.7, 4.0, 4.0 and 4.0 us).
+cell 63
+pull  3 scl    ----__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__----
+pull  2 sda    --__?ggg?fff?eee?ddd?ccc?bbb?aaa?---?---------------------------------------?___--
+in    2 sda_in ------------------------------------??pp??oo??nn??mm??ll??kk??jj??ii??hh??--------

@@ -1,0 +1,4 @@
+# tx_7e1: picture 4 of test/test_uart.ml in janestreet/hardcaml_hobby_boards_kernel (MIT License, see THIRD_PARTY_NOTICES.md), without its reset clock
+# for two chips and one wire, eight clocks for a bit
+cell 8
+out 1 txd -_abcdefgh--

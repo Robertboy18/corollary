@@ -1,0 +1,4 @@
+# SSI position encoder: 13 clock pulses; the encoder puts out its next bit when the clock rises
+cell 6
+out 0 clk  ---_-_-_-_-_-_-_-_-_-_-_-_-_-----
+in  6 data ---??m?l?k?j?i?h?g?f?e?d?c?b?a???

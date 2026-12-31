@@ -1,0 +1,18 @@
+; usb_edge
+00 c022  eop:        irq wait 2
+01 00c1  start:      jmp pin start
+02 c103              irq 3 [1]
+03 c104  pin_still_low:irq 4 [1]
+04 00cc  pin_low:    jmp pin pin_went_high
+05 00cc              jmp pin pin_went_high
+06 00cc  pin_went_low:jmp pin pin_went_high
+07 00cc              jmp pin pin_went_high
+08 00cc              jmp pin pin_went_high
+09 00cc  wrap_end:   jmp pin pin_went_high
+10 a126  pin_still_high:mov x, isr [1]
+11 0040              jmp x-- eop
+12 a1c3  pin_went_high:mov isr, null [1]
+13 c004              irq 4
+14 4001              in pins, 1
+15 00ca              jmp pin pin_still_high
+16 0006              jmp pin_went_low

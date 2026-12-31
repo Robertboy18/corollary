@@ -1,0 +1,3 @@
+# one RGB LED: 24 bits, each a high third, a data third and a low third of 8 clocks
+cell 8
+out 1 din  _-x_-w_-v_-u_-t_-s_-r_-q_-p_-o_-n_-m_-l_-k_-j_-i_-h_-g_-f_-e_-d_-c_-b_-a___

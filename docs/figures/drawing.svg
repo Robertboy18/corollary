@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 476" width="960" height="476" role="img" aria-labelledby="t d">
+<title id="t">A drawing, the program for it, and the theorem</title>
+<desc id="d">The drawing is one line of text, --_____________-_-_-_-_-_-_abcdefgh----, a break of 13 bits, the sync byte 0x55 and an identifier. The planner finds a program of 13 instructions. The theorem says that the netlists of the Verilog show the drawing for each of the 256 payloads, if the other inputs are high. Another one says that any number of words with such payloads, sent once the machine is on, give it again and again, if the other inputs are high and no word is lost, each time all 313 clocks if the session goes on for that long.</desc>
+<style>
+.card{fill:#fff}.box{fill:#f3f3f3;stroke:#c2c2c2}.key{fill:#e9f2fc;stroke:#257de0}.slot{fill:#fff;stroke:#c2c2c2}.edge{fill:none;stroke:#c2c2c2;stroke-width:1.5}
+.wire{fill:none;stroke:#666;stroke-width:1.3}.tip{fill:#666}.bus{fill:none;stroke:#dedede;stroke-width:9}.chip{fill:none;stroke:#257de0;stroke-width:2}.thin{stroke-width:1.3}.zoom{fill:#257de0;fill-opacity:.05;stroke:#c2c2c2}
+.bar{fill:#257de0}.axis{fill:none;stroke:#c2c2c2}
+text{font:12px system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#191919}
+.name{font-size:13px;font-weight:600}.small{font-size:11px}.soft{fill:#666}.mid{text-anchor:middle}.end{text-anchor:end}
+.data{fill:#e9f2fc;stroke:#257de0;stroke-width:2;stroke-linejoin:round}
+.code{font-family:"DejaVu Sans Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.5px}.big{font-size:15px}
+@media (prefers-color-scheme:dark){
+.card{fill:#191919}.box{fill:#262626;stroke:#474747}.key{fill:#1c2b3b;stroke:#338ced}.slot{fill:#191919;stroke:#474747}.edge{stroke:#474747}
+.wire{stroke:#9c9c9c}.tip{fill:#9c9c9c}.bus{stroke:#363636}.chip{stroke:#338ced}.zoom{fill:#338ced;fill-opacity:.07;stroke:#474747}.data{fill:#1c2b3b;stroke:#338ced}
+.bar{fill:#338ced}.axis{stroke:#474747}text{fill:#efefef}.soft{fill:#9c9c9c}}
+</style>
+<rect class="card" width="960" height="476" rx="6"/>
+<text class="name" x="16" y="28">a drawing</text>
+<text class="soft" x="96" y="28">LIN: a break of 13 bits, the sync byte 0x55 and an identifier. One character is 8 clocks, the first one 9.</text>
+<text class="code big" x="16" y="62">out 1 lin</text>
+<text class="code big mid" x="122.4" y="62">-</text>
+<text class="code big mid" x="143.2" y="62">-</text>
+<text class="code big mid" x="164" y="62">_</text>
+<text class="code big mid" x="184.8" y="62">_</text>
+<text class="code big mid" x="205.6" y="62">_</text>
+<text class="code big mid" x="226.4" y="62">_</text>
+<text class="code big mid" x="247.2" y="62">_</text>
+<text class="code big mid" x="268" y="62">_</text>
+<text class="code big mid" x="288.8" y="62">_</text>
+<text class="code big mid" x="309.6" y="62">_</text>
+<text class="code big mid" x="330.4" y="62">_</text>
+<text class="code big mid" x="351.2" y="62">_</text>
+<text class="code big mid" x="372" y="62">_</text>
+<text class="code big mid" x="392.8" y="62">_</text>
+<text class="code big mid" x="413.6" y="62">_</text>
+<text class="code big mid" x="434.4" y="62">-</text>
+<text class="code big mid" x="455.2" y="62">_</text>
+<text class="code big mid" x="476" y="62">-</text>
+<text class="code big mid" x="496.8" y="62">_</text>
+<text class="code big mid" x="517.6" y="62">-</text>
+<text class="code big mid" x="538.4" y="62">_</text>
+<text class="code big mid" x="559.2" y="62">-</text>
+<text class="code big mid" x="580" y="62">_</text>
+<text class="code big mid" x="600.8" y="62">-</text>
+<text class="code big mid" x="621.6" y="62">_</text>
+<text class="code big mid" x="642.4" y="62">-</text>
+<text class="code big mid" x="663.2" y="62">_</text>
+<text class="code big mid" x="684" y="62">a</text>
+<path class="data" d="M673.6 92.0l3 -12h14.8l3 12l-3 12h-14.8Z"/>
+<text class="code big mid" x="704.8" y="62">b</text>
+<path class="data" d="M694.4 92.0l3 -12h14.8l3 12l-3 12h-14.8Z"/>
+<text class="code big mid" x="725.6" y="62">c</text>
+<path class="data" d="M715.2 92.0l3 -12h14.8l3 12l-3 12h-14.8Z"/>
+<text class="code big mid" x="746.4" y="62">d</text>
+<path class="data" d="M736.0 92.0l3 -12h14.8l3 12l-3 12h-14.8Z"/>
+<text class="code big mid" x="767.2" y="62">e</text>
+<path class="data" d="M756.8 92.0l3 -12h14.8l3 12l-3 12h-14.8Z"/>
+<text class="code big mid" x="788" y="62">f</text>
+<path class="data" d="M777.6 92.0l3 -12h14.8l3 12l-3 12h-14.8Z"/>
+<text class="code big mid" x="808.8" y="62">g</text>
+<path class="data" d="M798.4 92.0l3 -12h14.8l3 12l-3 12h-14.8Z"/>
+<text class="code big mid" x="829.6" y="62">h</text>
+<path class="data" d="M819.2 92.0l3 -12h14.8l3 12l-3 12h-14.8Z"/>
+<text class="code big mid" x="850.4" y="62">-</text>
+<text class="code big mid" x="871.2" y="62">-</text>
+<text class="code big mid" x="892" y="62">-</text>
+<text class="code big mid" x="912.8" y="62">-</text>
+<path class="chip" d="M112.0 80H132.8H132.8V80H153.6H153.6V104H174.4H174.4V104H195.2H195.2V104H216.0H216.0V104H236.8H236.8V104H257.6H257.6V104H278.4H278.4V104H299.2H299.2V104H320.0H320.0V104H340.8H340.8V104H361.6H361.6V104H382.4H382.4V104H403.2H403.2V104H424.0H424.0V80H444.8H444.8V104H465.6H465.6V80H486.4H486.4V104H507.2H507.2V80H528.0H528.0V104H548.8H548.8V80H569.6H569.6V104H590.4H590.4V80H611.2H611.2V104H632.0H632.0V80H652.8H652.8V104H673.6M840.0 80H860.8H860.8V80H881.6H881.6V80H902.4H902.4V80H923.2"/>
+<path class="wire" d="M200 116L200 140"/>
+<path class="tip" d="M200 146L204 139L196 139Z"/>
+<text class="small soft" x="210" y="135">the planner looks for a program</text>
+<path class="wire" d="M640 116L640 140"/>
+<path class="tip" d="M640 146L644 139L636 139Z"/>
+<text class="small soft" x="650" y="135">the statement is about the same file</text>
+<rect class="box" x="16" y="148" width="368" height="312" rx="4"/>
+<text class="name" x="32" y="172">a program</text>
+<text class="end soft" x="368" y="172">13 of 32 words</text>
+<text class="code soft" x="32" y="199">00</text>
+<text class="code soft" x="60" y="199">8fa0</text>
+<text class="code" x="104" y="199"></text>
+<text class="code" x="168" y="199">pull [15]</text>
+<text class="code soft" x="32" y="216">01</text>
+<text class="code soft" x="60" y="216">e000</text>
+<text class="code" x="104" y="216"></text>
+<text class="code" x="168" y="216">set pins, 0</text>
+<text class="code soft" x="32" y="233">02</text>
+<text class="code soft" x="60" y="233">ff45</text>
+<text class="code" x="104" y="233"></text>
+<text class="code" x="168" y="233">set y, 5 [31]</text>
+<text class="code soft" x="32" y="250">03</text>
+<text class="code soft" x="60" y="250">e021</text>
+<text class="code" x="104" y="250"></text>
+<text class="code" x="168" y="250">set x, 1</text>
+<text class="code soft" x="32" y="267">04</text>
+<text class="code soft" x="60" y="267">1f44</text>
+<text class="code" x="104" y="267">wait4:</text>
+<text class="code" x="168" y="267">jmp x-- wait4 [31]</text>
+<text class="code soft" x="32" y="284">05</text>
+<text class="code soft" x="60" y="284">a542</text>
+<text class="code" x="104" y="284">loop5:</text>
+<text class="code" x="168" y="284">nop [5]</text>
+<text class="code soft" x="32" y="301">06</text>
+<text class="code soft" x="60" y="301">e701</text>
+<text class="code" x="104" y="301"></text>
+<text class="code" x="168" y="301">set pins, 1 [7]</text>
+<text class="code soft" x="32" y="318">07</text>
+<text class="code soft" x="60" y="318">e000</text>
+<text class="code" x="104" y="318"></text>
+<text class="code" x="168" y="318">set pins, 0</text>
+<text class="code soft" x="32" y="335">08</text>
+<text class="code soft" x="60" y="335">0085</text>
+<text class="code" x="104" y="335"></text>
+<text class="code" x="168" y="335">jmp y-- loop5</text>
+<text class="code soft" x="32" y="352">09</text>
+<text class="code soft" x="60" y="352">e547</text>
+<text class="code" x="104" y="352"></text>
+<text class="code" x="168" y="352">set y, 7 [5]</text>
+<text class="code soft" x="32" y="369">10</text>
+<text class="code soft" x="60" y="369">6601</text>
+<text class="code" x="104" y="369">loop10:</text>
+<text class="code" x="168" y="369">out pins, 1 [6]</text>
+<text class="code soft" x="32" y="386">11</text>
+<text class="code soft" x="60" y="386">008a</text>
+<text class="code" x="104" y="386"></text>
+<text class="code" x="168" y="386">jmp y-- loop10</text>
+<text class="code soft" x="32" y="403">12</text>
+<text class="code soft" x="60" y="403">e001</text>
+<text class="code" x="104" y="403"></text>
+<text class="code" x="168" y="403">set pins, 1</text>
+<path class="wire" d="M386 286L424 286"/>
+<path class="tip" d="M430 286L423 290L423 282Z"/>
+<rect class="key" x="432" y="148" width="512" height="312" rx="4"/>
+<text class="name" x="448" y="172">a theorem</text>
+<text class="end soft" x="928" y="172">checked by Lean</text>
+<text class="code" x="448" y="200">on_pins</text>
+<text x="448" y="221">From reset, the host loads this program over the SPI pins, sends a</text>
+<text x="448" y="239">word and switches the machine on. From then on the netlists of src/</text>
+<text x="448" y="257">show the drawing for all 256 values of its letters, if the other</text>
+<text x="448" y="275">inputs are high.</text>
+<text x="448" y="303">9 runs of the model decide all 256: one with every letter 0, and</text>
+<text x="448" y="321">one for each letter. Every other run is an XOR of these.</text>
+<text class="code" x="448" y="350">frames</text>
+<text x="448" y="371">Once the machine is on, the host may send any number of such words at</text>
+<text x="448" y="389">any times. If none is lost, and the other inputs are high, each gives</text>
+<text x="448" y="407">the whole drawing, all 313 clocks, if the session goes on for that</text>
+<text x="448" y="425">long. Over SPI the next frame begins 326 clocks later at the earliest,</text>
+<text x="448" y="443">so it cuts nothing off. In between the pin is high.</text>
+</svg>

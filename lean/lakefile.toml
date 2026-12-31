@@ -1,0 +1,34 @@
+name = "corollary"
+version = "0.1.0"
+defaultTargets = ["Corollary", "corollary"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[lean_lib]]
+name = "Corollary"
+globs = ["Corollary.+"]
+
+[[lean_lib]]
+name = "KernelProofs"
+
+[[lean_lib]]
+name = "Rtl"
+
+[[lean_lib]]
+name = "RtlPins"
+
+[[lean_lib]]
+name = "Wave"
+
+[[lean_lib]]
+name = "Pio"
+
+[[lean_exe]]
+name = "corollary"
+root = "Main"
+
+[[lean_exe]]
+name = "draw"
+root = "Draw"

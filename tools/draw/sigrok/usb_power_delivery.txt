@@ -1,0 +1,4 @@
+# USB Power Delivery: Hard Reset on CC: preamble of 64 bits 0 1 0 1 .., then RST-1 RST-1 RST-1 RST-2 (00111, 11001, lowest bit first); BMC, an edge starts every bit, a one has a second edge in its middle; low at the end, then released
+# 300 kbit/s (270 to 330 allowed): half a bit is 42 clocks = 1.68 us; the wire is held low for 3.4 us after the last edge (1 to 23 us); fixed, because a message with header and CRC has 48 bits or more that vary
+cell 42
+out   1 cc  ...__-_--_-__-_--_-__-_--_-__-_--_-__-_--_-__-_--_-__-_--_-__-_--_-__-_--_-__-_--_-__-_--_-__-_--_-__-_--_-__-_--_-__-_--_-__-_--_-_-_-_-__--_-_-_-__--_-_-_-__--_-__--_-_-__...

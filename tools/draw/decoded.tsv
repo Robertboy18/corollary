@@ -1,0 +1,45 @@
+drawing	values read	of	remark
+aud	100	100	
+avr_pdi	100	100	
+caliper	100	100	the decoder takes 16 bits as the number and the drawing has 20, so the upper four are kept at zero (up to 655.35 mm)
+can	100	100	
+dali	100	100	
+dcf77	100	100	the drawing has seconds 20 to 35 and the decoder waits for the start of a minute, so seconds 59 to 19 were put in front; only times that a day has
+dsi	100	100	
+em4100	100	100	read with the polarity that sigrok calls active-low, while the comment in the drawing says active-high; the drawing ends after the version number, so the rest of the tag was put behind it (data 12345678)
+em4305	0	100	not read: the decoder only takes commands of 50 or 57 bits apart, log in and write a word, and this one reads a word
+flexray	100	100	
+graycode	100	100	played twice, because the decoder shows a count when the next one comes
+i2c	100	100	addresses 0x08 to 0x77; the others are reserved, and after 0x78 to 0x7b the decoder expects a second address byte
+i2s	100	100	
+ir_irmp	100	100	IRMP calls the protocol NOKIA; its address is the four address bits and the four subcode bits
+ir_nec	100	100	
+ir_rc5	100	100	
+ir_rc6	100	100	
+ir_sirc	100	100	
+jtag	100	100	
+lfast	100	100	data channels only, because the decoder shows some control words by name; frames with ten equal bits in a row are left out, there the decoder gives up
+lpc	0	100	not read: the decoder counts one clock too many for START when LFRAME# is low for one clock, whatever the timing of the lines
+mdio	100	100	
+miller	100	100	
+morse	100	100	
+onewire_link	100	100	the line of the device is only drawn where the chip looks; it got a pulse from 30 to 195 us after the release
+ook	100	100	if the last bit is a zero, the decoder adds a one at the end, because the carrier goes off there
+parallel	100	100	
+pjdl	100	100	
+ps2	100	100	
+pwm	100	100	played twice, because the decoder measures from one rising edge to the next; the 31 widths that the comment in the drawing names
+qi	100	100	all headers up to 0x1f, which have a message of one byte, but for 0x06, where the decoder breaks down with an error of its own
+rc_encode	100	100	
+rgb_led_ws281x	0	100	not read: a one is high for half of the bit, and the decoder wants more than half; the data sheet allows it. The drawing in decode/corrected has other times and is read
+sdq	100	100	
+seven_segment	100	100	the ten digits, with and without the point
+sle44xx	100	100	
+spdif	100	100	the drawing is a left subframe; it was played twice with the same right one behind each, because a stream has both; only samples that are marked as valid
+spi	100	100	
+st7735	100	100	
+stepper_motor	100	100	
+tdm_audio	100	100	
+tlc5620	100	100	
+uart	100	100	
+usb_signalling	100	100	the three handshakes that the comment in the drawing names, ACK, NAK and STALL

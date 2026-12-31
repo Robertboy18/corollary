@@ -1,0 +1,5 @@
+; uart_tx
+00 9fa0              pull side 1 [7]
+01 f727              set x, 7 side 0 [7]
+02 6001  bitloop:    out pins, 1
+03 0642              jmp x-- bitloop [6]

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 318" width="960" height="318" role="img" aria-labelledby="t d">
+<title id="t">From the Verilog to the wire</title>
+<desc id="d">Yosys reads the Verilog and a script writes its netlists as Lean definitions, which Z3 checks. A theorem says that from reset and for every input they are equal to the Lean model on 23 of 24 output signals in every clock, with the register operations that the SPI port decodes. Another one says what a host reads on MISO, for one exact SPI waveform and for sessions without a single read of GPIO_IN: with one such read in a session, it says nothing about the session&#x27;s other reads either. Lean&#x27;s kernel runs each program on the model and proves what it does. What it does on the wire follows. The steps trust Yosys, Z3, Lean&#x27;s kernel and compiled code that checks 258 SAT certificates in all.</desc>
+<style>
+.card{fill:#fff}.box{fill:#f3f3f3;stroke:#c2c2c2}.key{fill:#e9f2fc;stroke:#257de0}.slot{fill:#fff;stroke:#c2c2c2}.edge{fill:none;stroke:#c2c2c2;stroke-width:1.5}
+.wire{fill:none;stroke:#666;stroke-width:1.3}.tip{fill:#666}.bus{fill:none;stroke:#dedede;stroke-width:9}.chip{fill:none;stroke:#257de0;stroke-width:2}.thin{stroke-width:1.3}.zoom{fill:#257de0;fill-opacity:.05;stroke:#c2c2c2}
+.bar{fill:#257de0}.axis{fill:none;stroke:#c2c2c2}
+text{font:12px system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#191919}
+.name{font-size:13px;font-weight:600}.small{font-size:11px}.soft{fill:#666}.mid{text-anchor:middle}.end{text-anchor:end}
+.data{fill:#e9f2fc;stroke:#257de0;stroke-width:2;stroke-linejoin:round}
+.code{font-family:"DejaVu Sans Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.5px}.big{font-size:15px}
+@media (prefers-color-scheme:dark){
+.card{fill:#191919}.box{fill:#262626;stroke:#474747}.key{fill:#1c2b3b;stroke:#338ced}.slot{fill:#191919;stroke:#474747}.edge{stroke:#474747}
+.wire{stroke:#9c9c9c}.tip{fill:#9c9c9c}.bus{stroke:#363636}.chip{stroke:#338ced}.zoom{fill:#338ced;fill-opacity:.07;stroke:#474747}.data{fill:#1c2b3b;stroke:#338ced}
+.bar{fill:#338ced}.axis{stroke:#474747}text{fill:#efefef}.soft{fill:#9c9c9c}}
+</style>
+<rect class="card" width="960" height="318" rx="6"/>
+<rect class="box" x="17" y="66" width="150" height="74" rx="4"/>
+<text class="mid name" x="92" y="89">Verilog</text>
+<text class="mid small soft" x="92" y="107">the 4 files in src/</text>
+<text class="mid small soft" x="92" y="122">that make the chip</text>
+<rect class="box" x="211" y="66" width="150" height="74" rx="4"/>
+<text class="mid name" x="286" y="89">netlists in Lean</text>
+<text class="mid small soft" x="286" y="107">bit vectors, with one</text>
+<text class="mid small soft" x="286" y="122">definition for each cell</text>
+<rect class="box" x="405" y="66" width="150" height="74" rx="4"/>
+<text class="mid name" x="480" y="89">Lean model</text>
+<text class="mid small soft" x="480" y="107">one clock of the chip</text>
+<text class="mid small soft" x="480" y="122">as a function</text>
+<rect class="box" x="599" y="66" width="150" height="74" rx="4"/>
+<text class="mid name" x="674" y="89">protocol theorem</text>
+<text class="mid small soft" x="674" y="107">a program on the model,</text>
+<text class="mid small soft" x="674" y="122">e.g. for every byte</text>
+<rect class="key" x="793" y="66" width="150" height="74" rx="4"/>
+<text class="mid name" x="868" y="89">the wire</text>
+<path class="chip" d="M808 104H818V124H828V104H838V104H848V124H858V124H868V124H878V104H888V124H898V104H908V104H918V104H928"/>
+<text class="mid" x="189" y="28">read by Yosys</text>
+<text class="mid small soft" x="189" y="46">tools/rtl/regen.sh</text>
+<path class="wire" d="M171 103L201 103"/>
+<path class="tip" d="M207 103L200 107L200 99Z"/>
+<path class="axis" d="M189 118V172"/>
+<text class="mid small soft" x="189" y="190">trusts</text>
+<text class="mid" x="189" y="208">Yosys's reading of the</text>
+<text class="mid" x="189" y="225">Verilog, and Z3, which</text>
+<text class="mid" x="189" y="242">checks the translation</text>
+<text class="mid" x="383" y="28">proved equal, once</text>
+<text class="mid small soft" x="383" y="46">full_run_reset, session_run</text>
+<path class="wire" d="M371 103L395 103"/>
+<path class="tip" d="M401 103L394 107L394 99Z"/>
+<path class="tip" d="M365 103L372 107L372 99Z"/>
+<path class="axis" d="M383 118V172"/>
+<text class="mid small soft" x="383" y="190">trusts</text>
+<text class="mid" x="383" y="208">Lean's kernel, and</text>
+<text class="mid" x="383" y="225">compiled code that checks</text>
+<text class="mid" x="383" y="242">258 SAT certificates in all</text>
+<text class="mid" x="577" y="28">run in Lean's kernel</text>
+<text class="mid small soft" x="577" y="46">lean/Corollary/Lanes</text>
+<path class="wire" d="M559 103L589 103"/>
+<path class="tip" d="M595 103L588 107L588 99Z"/>
+<path class="axis" d="M577 118V172"/>
+<text class="mid small soft" x="577" y="190">trusts</text>
+<text class="mid" x="577" y="208">Lean's kernel</text>
+<text class="mid" x="771" y="28">follows</text>
+<text class="mid small soft" x="771" y="46">onPins_run</text>
+<path class="wire" d="M753 103L783 103"/>
+<path class="tip" d="M789 103L782 107L782 99Z"/>
+<path class="axis" d="M771 118V172"/>
+<text class="mid small soft" x="771" y="190">trusts</text>
+<text class="mid" x="771" y="208">nothing more</text>
+<text class="small soft" x="17" y="274">full_run_reset is about 23 of the 24 output signals, for every input, with the register operations that the SPI port decodes.</text>
+<text class="small soft" x="17" y="290">session_run is about MISO, the 24th, for one exact SPI waveform and for sessions without a single read of GPIO_IN.</text>
+<text class="small soft" x="17" y="306">With one such read in a session, it says nothing about the session's other reads either.</text>
+</svg>

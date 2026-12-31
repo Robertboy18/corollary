@@ -1,0 +1,351 @@
+repository	path	picture	signals	steps	verdict
+janestreet/hardcaml	README.md	1	2	6	the same text
+janestreet/hardcaml	docs/binary_search.md	1	5	7	the same text
+janestreet/hardcaml	docs/cylon_eye.md	1	6	0	not played: printed too small to see every edge
+janestreet/hardcaml	docs/fft.md	1	4	9	the same text
+janestreet/hardcaml	docs/fibonacci_example.md	1	3	9	the same text
+janestreet/hardcaml	docs/lib/binary_search.ml	1	5	7	the same text
+janestreet/hardcaml	docs/lib/binary_search.ml	2	5	8	the same text
+janestreet/hardcaml	docs/lib/cylon.ml	1	6	0	not played: printed too small to see every edge
+janestreet/hardcaml	docs/lib/double_dabble.ml	1	2	21	the same text
+janestreet/hardcaml	docs/lib/fft.ml	1	4	9	the same text
+janestreet/hardcaml	docs/lib/quicksort.ml	1	10	0	not played: more than eight signals of one bit
+janestreet/hardcaml	docs/lib/sequential_examples.ml	1	3	5	the same text
+janestreet/hardcaml	docs/lib/sequential_examples.ml	2	3	5	the same text
+janestreet/hardcaml	docs/lib/sequential_examples.ml	3	3	7	the same text
+janestreet/hardcaml	docs/lib/sequential_examples.ml	4	3	7	the same text
+janestreet/hardcaml	docs/lib/sequential_examples.ml	5	1	7	the same text
+janestreet/hardcaml	docs/lib/sequential_examples.ml	6	1	12	the same text
+janestreet/hardcaml	docs/lib/sequential_examples.ml	7	2	31	the same text
+janestreet/hardcaml	docs/lib/sequential_examples.ml	8	2	31	the same text
+janestreet/hardcaml	docs/lib/sequential_examples.ml	9	1	17	the same text
+janestreet/hardcaml	docs/lib/sequential_examples.ml	10	1	17	the same text
+janestreet/hardcaml	docs/lib/sequential_examples.ml	11	4	11	the same text
+janestreet/hardcaml	docs/lib/sequential_examples.ml	12	4	11	the same text
+janestreet/hardcaml	docs/sequence_detector.md	1	3	4	the same text
+janestreet/hardcaml	docs/sequence_detector.md	2	3	5	the same text
+janestreet/hardcaml	docs/sequence_detector.md	3	3	5	the same text
+janestreet/hardcaml	docs/serial_multiplier_example.md	1	3	4	the same text
+janestreet/hardcaml	docs/waveforms.md	1	2	6	the same text
+janestreet/hardcaml	docs/waveforms.md	2	2	6	the same text
+janestreet/hardcaml	docs/waveforms.md	3	1	6	the same text
+janestreet/hardcaml	test/lib/test_always.ml	1	4	7	the same text
+janestreet/hardcaml	test/lib/test_always.ml	2	4	6	the same text
+janestreet/hardcaml	test/lib/test_always.ml	3	4	5	the same text
+janestreet/hardcaml	test/lib/test_always.ml	4	4	6	the same text
+janestreet/hardcaml	test/lib/test_async_fifo.ml	1	8	32	the same text
+janestreet/hardcaml	test/lib/test_async_fifo.ml	2	5	26	the same text
+janestreet/hardcaml	test/lib/test_async_fifo.ml	3	5	26	the same text
+janestreet/hardcaml	test/lib/test_async_fifo.ml	4	5	26	the same text
+janestreet/hardcaml	test/lib/test_async_fifo.ml	5	5	26	the same text
+janestreet/hardcaml	test/lib/test_async_fifo_optimized_always_reading.ml	1	3	14	the same text
+janestreet/hardcaml	test/lib/test_async_fifo_optimized_always_reading.ml	2	3	17	the same text
+janestreet/hardcaml	test/lib/test_counter.ml	1	1	11	the same text
+janestreet/hardcaml	test/lib/test_counter.ml	2	1	11	the same text
+janestreet/hardcaml	test/lib/test_counter.ml	3	1	11	the same text
+janestreet/hardcaml	test/lib/test_counter.ml	4	2	11	the same text
+janestreet/hardcaml	test/lib/test_counter.ml	5	2	11	the same text
+janestreet/hardcaml	test/lib/test_cut_through_regs.ml	1	2	7	the same text
+janestreet/hardcaml	test/lib/test_cyclesim.ml	1	2	8	the same text
+janestreet/hardcaml	test/lib/test_cyclesim.ml	2	2	8	the same text
+janestreet/hardcaml	test/lib/test_cyclesim.ml	3	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml	test/lib/test_fifo.ml	1	7	12	the same text
+janestreet/hardcaml	test/lib/test_fifo.ml	2	7	14	the same text
+janestreet/hardcaml	test/lib/test_fifo.ml	3	7	16	the same text
+janestreet/hardcaml	test/lib/test_fifo.ml	4	7	14	the same text
+janestreet/hardcaml	test/lib/test_fifo.ml	5	7	12	the same text
+janestreet/hardcaml	test/lib/test_fifo.ml	6	7	12	the same text
+janestreet/hardcaml	test/lib/test_fifo.ml	7	7	14	the same text
+janestreet/hardcaml	test/lib/test_fifo.ml	8	7	23	the same text
+janestreet/hardcaml	test/lib/test_fifo.ml	9	10	0	not played: more than eight signals of one bit
+janestreet/hardcaml	test/lib/test_fifo.ml	10	10	0	not played: more than eight signals of one bit
+janestreet/hardcaml	test/lib/test_fifo.ml	11	10	0	not played: more than eight signals of one bit
+janestreet/hardcaml	test/lib/test_fifo.ml	12	10	0	not played: more than eight signals of one bit
+janestreet/hardcaml	test/lib/test_multiport_memory.ml	1	4	9	the same text
+janestreet/hardcaml	test/lib/test_multiport_memory.ml	2	4	5	the same text
+janestreet/hardcaml	test/lib/test_multiport_memory.ml	3	4	4	the same text
+janestreet/hardcaml	test/lib/test_multiport_memory.ml	4	4	4	the same text
+janestreet/hardcaml	test/lib/test_multiport_memory.ml	5	1	12	the same text
+janestreet/hardcaml	test/lib/test_multiport_memory.ml	6	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml	test/lib/test_multiport_memory.ml	7	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml	test/lib/test_multiport_memory_with_enables.ml	1	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml	test/lib/test_multiport_memory_with_enables.ml	2	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml	test/lib/test_ram.ml	1	4	7	the same text
+janestreet/hardcaml	test/lib/test_random_sim.ml	1	1	3	the same text
+janestreet/hardcaml	test/lib/test_random_sim.ml	2	1	3	the same text
+janestreet/hardcaml	test/lib/test_random_sim.ml	3	1	3	the same text
+janestreet/hardcaml	test/lib/test_random_sim.ml	4	1	3	the same text
+janestreet/hardcaml	test/lib/test_random_sim.ml	5	1	3	the same text
+janestreet/hardcaml	test/lib/test_vcd.ml	1	1	9	the same text
+janestreet/hardcaml	test/lib/test_vcd.ml	2	1	9	the same text
+janestreet/hardcaml	test/lib/test_wave_formats.ml	1	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml	test/lib/test_wave_formats.ml	2	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml	test/lib/test_wave_formats.ml	3	1	3	the same text
+janestreet/hardcaml	test/lib/test_with_valid.ml	1	7	8	the same text
+janestreet/hardcaml	test/multi_clock_domain_examples/async_fifo.ml	1	11	0	not played: more than eight signals of one bit
+janestreet/hardcaml	test/multi_clock_domain_examples/async_fifo.ml	2	11	0	not played: more than eight signals of one bit
+janestreet/hardcaml	test/multi_clock_domain_examples/async_fifo.ml	3	11	0	not played: more than eight signals of one bit
+janestreet/hardcaml	test/multi_clock_domain_examples/counters_with_different_clocks.ml	1	1	8	the same text
+janestreet/hardcaml	test/multi_clock_domain_examples/counters_with_different_clocks.ml	2	1	8	the same text
+janestreet/hardcaml	test/multi_clock_domain_examples/counters_with_different_clocks.ml	3	1	8	the same text
+janestreet/hardcaml	test/multi_clock_domain_examples/counters_with_different_clocks.ml	4	1	8	the same text
+janestreet/hardcaml	test/multi_clock_domain_examples/counters_with_different_clocks.ml	5	2	8	the same text
+janestreet/hardcaml	test/multi_clock_domain_examples/counters_with_different_clocks.ml	6	1	8	the same text
+janestreet/hardcaml	test/multi_clock_domain_examples/counters_with_different_clocks.ml	7	2	8	the same text
+janestreet/hardcaml	test/multi_clock_domain_examples/counters_with_different_clocks.ml	8	1	8	the same text
+janestreet/hardcaml	test/multi_clock_domain_examples/counters_with_different_clocks.ml	9	1	8	the same text
+janestreet/hardcaml	test/multi_clock_domain_examples/counters_with_different_clocks.ml	10	2	15	the same text
+janestreet/hardcaml	test/multi_clock_domain_examples/hierarchical_pass_through_example.ml	1	4	20	the same text
+janestreet/hardcaml	test/multi_clock_domain_examples/hierarchical_pass_through_example.ml	2	4	20	the same text
+janestreet/hardcaml	test/multi_clock_domain_examples/hierarchical_pass_through_example.ml	3	4	13	the same text
+janestreet/hardcaml	test/multi_clock_domain_examples/synchronous_clock_crossing_counter.ml	1	2	20	the same text
+janestreet/hardcaml	test/multi_clock_domain_examples/synchronous_clock_crossing_counter.ml	2	2	20	the same text
+janestreet/hardcaml	test/multi_clock_domain_examples/synchronous_clock_crossing_counter.ml	3	2	13	the same text
+janestreet/hardcaml	test/multi_clock_domain_examples/synchronous_clock_crossing_pulse_fast_to_slow.ml	1	2	8	the same text
+janestreet/hardcaml	test/multi_clock_domain_examples/synchronous_clock_crossing_pulse_fast_to_slow.ml	2	2	9	the same text
+janestreet/hardcaml	test/multi_clock_domain_examples/synchronous_clock_crossing_pulse_fast_to_slow.ml	3	2	7	the same text
+janestreet/hardcaml	test/multi_clock_domain_examples/synchronous_clock_crossing_pulse_fast_to_slow.ml	4	2	8	the same text
+janestreet/hardcaml	test/multi_clock_domain_examples/synchronous_clock_crossing_pulse_fast_to_slow.ml	5	2	7	the same text
+janestreet/hardcaml	test/multi_clock_domain_examples/synchronous_clock_crossing_pulse_fast_to_slow.ml	6	2	8	the same text
+janestreet/hardcaml	test/multi_clock_domain_examples/synchronous_clock_crossing_pulse_slow_to_fast.ml	1	2	14	the same text
+janestreet/hardcaml	test/multi_clock_domain_examples/synchronous_clock_crossing_pulse_slow_to_fast.ml	2	2	13	the same text
+janestreet/hardcaml	test/multi_clock_domain_examples/synchronous_clock_crossing_pulse_slow_to_fast.ml	3	2	10	the same text
+janestreet/hardcaml_c	test/tests.ml	1	2	8	the same text
+janestreet/hardcaml_c	test/tests.ml	2	1	9	the same text
+janestreet/hardcaml_c	test/tests.ml	3	1	9	the same text
+janestreet/hardcaml_circuits	test/test_arbiters.ml	1	5	10	the same text
+janestreet/hardcaml_circuits	test/test_arbiters.ml	2	5	10	the same text
+janestreet/hardcaml_circuits	test/test_counter_div_mod.ml	1	3	11	the same text
+janestreet/hardcaml_circuits	test/test_counter_div_mod.ml	2	5	11	the same text
+janestreet/hardcaml_circuits	test/test_counter_div_mod.ml	3	5	8	the same text
+janestreet/hardcaml_circuits	test/test_divider.ml	1	2	11	the same text
+janestreet/hardcaml_circuits	test/test_divider.ml	2	2	11	the same text
+janestreet/hardcaml_circuits	test/test_divider.ml	3	3	11	the same text
+janestreet/hardcaml_circuits	test/test_divider.ml	4	3	13	the same text
+janestreet/hardcaml_circuits	test/test_divider.ml	5	3	15	the same text
+janestreet/hardcaml_circuits	test/test_divider.ml	6	3	15	the same text
+janestreet/hardcaml_circuits	test/test_divider.ml	7	3	14	the same text
+janestreet/hardcaml_circuits	test/test_divider.ml	8	3	9	the same text
+janestreet/hardcaml_circuits	test/test_fast_fifo.ml	1	6	3	the same text
+janestreet/hardcaml_circuits	test/test_fast_fifo.ml	2	6	4	the same text
+janestreet/hardcaml_circuits	test/test_fast_fifo.ml	3	6	6	the same text
+janestreet/hardcaml_circuits	test/test_fast_fifo.ml	4	6	6	the same text
+janestreet/hardcaml_circuits	test/test_fast_fifo.ml	5	6	11	the same text
+janestreet/hardcaml_circuits	test/test_fast_fifo.ml	6	6	6	the same text
+janestreet/hardcaml_circuits	test/test_index_vec.ml	1	4	9	the same text
+janestreet/hardcaml_circuits	test/test_index_vec.ml	2	4	9	the same text
+janestreet/hardcaml_circuits	test/test_index_vec.ml	3	4	9	the same text
+janestreet/hardcaml_circuits	test/test_index_vec.ml	4	4	9	the same text
+janestreet/hardcaml_circuits	test/test_index_vec.ml	5	6	10	the same text
+janestreet/hardcaml_circuits	test/test_integer_rac.ml	1	4	12	the same text
+janestreet/hardcaml_circuits	test/test_pipelined_incrementer.ml	1	2	31	the same text
+janestreet/hardcaml_circuits	test/test_pipelined_incrementer.ml	2	2	31	the same text
+janestreet/hardcaml_circuits	test/test_pipelined_incrementer.ml	3	2	31	the same text
+janestreet/hardcaml_circuits	test/test_pipelined_incrementer.ml	4	2	29	the same text
+janestreet/hardcaml_circuits	test/test_pipelined_incrementer.ml	5	2	31	the same text
+janestreet/hardcaml_circuits	test/test_pipelined_tree_mux.ml	1	1	5	the same text
+janestreet/hardcaml_circuits	test/test_pipelined_tree_mux.ml	2	1	6	the same text
+janestreet/hardcaml_circuits	test/test_pipelined_tree_mux.ml	3	2	6	the same text
+janestreet/hardcaml_circuits	test/test_pipelined_tree_mux.ml	4	1	13	the same text
+janestreet/hardcaml_circuits	test/test_pipelined_tree_priority_select.ml	1	2	3	the same text
+janestreet/hardcaml_circuits	test/test_pipelined_tree_priority_select.ml	2	4	5	the same text
+janestreet/hardcaml_circuits	test/test_pipelined_tree_priority_select.ml	3	3	4	the same text
+janestreet/hardcaml_circuits	test/test_pipelined_tree_priority_select.ml	4	5	6	the same text
+janestreet/hardcaml_circuits	test/test_pipelined_tree_priority_select.ml	5	3	5	the same text
+janestreet/hardcaml_circuits	test/test_pipelined_tree_priority_select.ml	6	5	7	the same text
+janestreet/hardcaml_circuits	test/test_pipelined_tree_priority_select.ml	7	15	0	not played: more than eight signals of one bit
+janestreet/hardcaml_circuits	test/test_pipelined_tree_priority_select.ml	8	15	0	not played: more than eight signals of one bit
+janestreet/hardcaml_circuits	test/test_pipelined_tree_priority_select.ml	9	15	0	not played: more than eight signals of one bit
+janestreet/hardcaml_circuits	test/test_pipelined_tree_priority_select.ml	10	9	0	not played: more than eight signals of one bit
+janestreet/hardcaml_circuits	test/test_pipelined_tree_reduce.ml	1	2	8	the same text
+janestreet/hardcaml_circuits	test/test_pipelined_tree_reduce.ml	2	2	8	the same text
+janestreet/hardcaml_circuits	test/test_pipelined_tree_reduce.ml	3	2	8	the same text
+janestreet/hardcaml_circuits	test/test_stack.ml	1	7	9	the same text
+janestreet/hardcaml_circuits	test/test_stack.ml	2	7	20	the same text
+janestreet/hardcaml_circuits	test/test_stack.ml	3	7	20	the same text
+janestreet/hardcaml_circuits	test/test_stack.ml	4	7	20	the same text
+janestreet/hardcaml_circuits	test/test_stages.ml	1	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_circuits	test/test_stages.ml	2	2	8	the same text
+janestreet/hardcaml_event_driven_sim	test/adder.ml	1	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_event_driven_sim	test/adder.ml	2	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_event_driven_sim	test/async_delay_edge_cases.ml	1	3	5	the same text
+janestreet/hardcaml_event_driven_sim	test/async_delay_edge_cases.ml	2	3	9	the same text
+janestreet/hardcaml_event_driven_sim	test/async_delay_edge_cases.ml	3	2	5	the same text
+janestreet/hardcaml_event_driven_sim	test/async_delay_edge_cases.ml	4	2	5	the same text
+janestreet/hardcaml_event_driven_sim	test/test_async_fifo.ml	1	6	108	the same text
+janestreet/hardcaml_event_driven_sim	test/test_async_fifo.ml	2	6	108	the same text
+janestreet/hardcaml_event_driven_sim	test/test_async_fifo_optimized_for_always_reading.ml	1	2	34	the same text
+janestreet/hardcaml_event_driven_sim	test/test_async_fifo_optimized_for_always_reading.ml	2	2	17	the same text
+janestreet/hardcaml_event_driven_sim	test/test_async_fifo_optimized_for_always_reading.ml	3	3	34	the same text
+janestreet/hardcaml_event_driven_sim	test/test_async_fifo_optimized_for_always_reading.ml	4	3	34	the same text
+janestreet/hardcaml_event_driven_sim	test/test_async_fifo_optimized_for_always_reading.ml	5	3	34	the same text
+janestreet/hardcaml_event_driven_sim	test/test_async_fifo_optimized_for_always_reading.ml	6	3	39	the same text
+janestreet/hardcaml_event_driven_sim	test/test_async_fifo_optimized_for_always_reading.ml	7	3	39	the same text
+janestreet/hardcaml_event_driven_sim	test/test_async_fifo_optimized_for_always_reading.ml	8	2	17	the same text
+janestreet/hardcaml_event_driven_sim	test/test_async_fifo_optimized_for_always_reading.ml	9	2	34	the same text
+janestreet/hardcaml_event_driven_sim	test/test_async_fifo_optimized_for_always_reading.ml	10	2	17	the same text
+janestreet/hardcaml_event_driven_sim	test/test_async_fifo_optimized_for_always_reading.ml	11	3	34	the same text
+janestreet/hardcaml_event_driven_sim	test/test_async_fifo_optimized_for_always_reading.ml	12	3	34	the same text
+janestreet/hardcaml_event_driven_sim	test/test_async_fifo_optimized_for_always_reading.ml	13	3	34	the same text
+janestreet/hardcaml_event_driven_sim	test/test_async_fifo_optimized_for_always_reading.ml	14	3	39	the same text
+janestreet/hardcaml_event_driven_sim	test/test_async_fifo_optimized_for_always_reading.ml	15	3	39	the same text
+janestreet/hardcaml_event_driven_sim	test/test_async_fifo_optimized_for_always_reading.ml	16	2	17	the same text
+janestreet/hardcaml_event_driven_sim	test/test_simulator_with_cyclesim.ml	1	5	28	the same text
+janestreet/hardcaml_event_driven_sim	test/test_simulator_with_cyclesim.ml	2	2	5	the same text
+janestreet/hardcaml_event_driven_sim	test/test_simulator_with_cyclesim.ml	3	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_event_driven_sim	test/test_simulator_with_cyclesim.ml	4	1	5	the same text
+janestreet/hardcaml_event_driven_sim	test/test_simulator_with_cyclesim.ml	5	1	10	the same text
+janestreet/hardcaml_event_driven_sim	test/test_simulator_with_cyclesim.ml	6	2	10	the same text
+janestreet/hardcaml_event_driven_sim	test/test_simulator_with_cyclesim.ml	7	2	10	the same text
+janestreet/hardcaml_event_driven_sim	test/test_simulator_with_cyclesim.ml	8	2	10	the same text
+janestreet/hardcaml_event_driven_sim	test/test_simulator_with_cyclesim.ml	9	11	0	not played: more than eight signals of one bit
+janestreet/hardcaml_event_driven_sim	test/test_simulator_with_cyclesim.ml	10	5	10	the same text
+janestreet/hardcaml_event_driven_sim	test/test_simulator_with_cyclesim.ml	11	5	10	the same text
+janestreet/hardcaml_event_driven_sim	test/test_simulator_with_cyclesim.ml	12	5	10	the same text
+janestreet/hardcaml_event_driven_sim	test/test_simulator_with_cyclesim.ml	13	3	10	the same text
+janestreet/hardcaml_event_driven_sim	test/test_simulator_with_cyclesim.ml	14	4	10	the same text
+janestreet/hardcaml_event_driven_sim	test/test_waveterm_four_state.ml	1	1	0	not played: a signal with X or Z
+janestreet/hardcaml_event_driven_sim	test/test_waveterm_start_at.ml	1	1	1	the same text
+janestreet/hardcaml_event_driven_sim	test/test_waveterm_start_at.ml	2	1	1	the same text
+janestreet/hardcaml_event_driven_sim	test/test_waveterm_start_at.ml	3	1	0	not played: a signal with X or Z
+janestreet/hardcaml_event_driven_sim	test/test_waveterm_start_at.ml	4	1	0	not played: a signal with X or Z
+janestreet/hardcaml_hobby_boards	demos/nexys-a7-100t/vga.ml	1	3	0	not played: printed too small to see every edge
+janestreet/hardcaml_hobby_boards	test/test_snakes.ml	1	1	0	not played: printed too small to see every edge
+janestreet/hardcaml_hobby_boards	test/test_uart.ml	1	2	10	the same text
+janestreet/hardcaml_hobby_boards	test/test_uart.ml	2	2	14	the same text
+janestreet/hardcaml_hobby_boards	test/test_uart.ml	3	2	12	the same text
+janestreet/hardcaml_hobby_boards	test/test_uart.ml	4	2	13	the same text
+janestreet/hardcaml_hobby_boards	test/test_uart.ml	5	2	13	the same text
+janestreet/hardcaml_hobby_boards	test/test_uart.ml	6	3	9	the same text
+janestreet/hardcaml_hobby_boards	test/test_uart.ml	7	4	20	the same text
+janestreet/hardcaml_hobby_boards	test/test_vga.ml	1	3	0	not played: printed too small to see every edge
+janestreet/hardcaml_hobby_boards_demos	nexys-a7-100t/vga.ml	1	6	0	not played: printed too small to see every edge
+janestreet/hardcaml_hobby_boards_kernel	test/test_snakes.ml	1	1	0	not played: printed too small to see every edge
+janestreet/hardcaml_hobby_boards_kernel	test/test_uart.ml	1	2	10	the same text
+janestreet/hardcaml_hobby_boards_kernel	test/test_uart.ml	2	2	14	the same text
+janestreet/hardcaml_hobby_boards_kernel	test/test_uart.ml	3	2	12	the same text
+janestreet/hardcaml_hobby_boards_kernel	test/test_uart.ml	4	2	13	the same text
+janestreet/hardcaml_hobby_boards_kernel	test/test_uart.ml	5	2	13	the same text
+janestreet/hardcaml_hobby_boards_kernel	test/test_uart.ml	6	3	9	the same text
+janestreet/hardcaml_hobby_boards_kernel	test/test_uart.ml	7	4	20	the same text
+janestreet/hardcaml_hobby_boards_kernel	test/test_vga.ml	1	6	0	not played: printed too small to see every edge
+janestreet/hardcaml_step_testbench	test/test_effectful.ml	1	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_step_testbench	test/test_effectful.ml	2	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_step_testbench	test/test_effectful_imperative.ml	1	1	8	the same text
+janestreet/hardcaml_step_testbench	test/test_effectful_imperative.ml	2	1	7	the same text
+janestreet/hardcaml_step_testbench	test/test_effectful_imperative.ml	3	1	5	the same text
+janestreet/hardcaml_step_testbench	test/test_effectful_spawn_timing.ml	1	4	7	the same text
+janestreet/hardcaml_step_testbench	test/test_effectful_wrap_testbench.ml	1	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_step_testbench	test/test_effectful_wrap_testbench.ml	2	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_step_testbench	test/test_spawn_periods.ml	1	2	7	the same text
+janestreet/hardcaml_template_project	test/test_range_finder.ml	1	5	15	the same text
+janestreet/hardcaml_test_harness	test/test_printing_waves.ml	1	3	5	the same text
+janestreet/hardcaml_verify	test/test_ebmc.ml	1	3	1	the same text
+janestreet/hardcaml_verify	test/test_ebmc.ml	2	1	1	the same text
+janestreet/hardcaml_verify	test/test_nusmv_counter_example.ml	1	2	3	the same text
+janestreet/hardcaml_verify	test/test_nusmv_counter_example.ml	2	2	3	the same text
+janestreet/hardcaml_verilator	test/test_extended_names.ml	1	3	2	the same text
+janestreet/hardcaml_verilator	test/test_extended_names.ml	2	3	2	the same text
+janestreet/hardcaml_verilator	test/test_extended_names.ml	3	3	2	the same text
+janestreet/hardcaml_verilator	test/test_extended_names.ml	4	3	2	the same text
+janestreet/hardcaml_verilator	test/test_initial_values.ml	1	1	9	the same text
+janestreet/hardcaml_verilator	test/test_waveform_with_internal_signals.ml	1	5	12	the same text
+janestreet/hardcaml_waveterm	test/test_clocking_naming.ml	1	1	5	the same text
+janestreet/hardcaml_waveterm	test/test_four_state_rendering.ml	1	1	0	not played: a signal with X or Z
+janestreet/hardcaml_waveterm	test/test_four_state_rendering.ml	2	1	0	not played: a signal with X or Z
+janestreet/hardcaml_waveterm	test/test_four_state_rendering.ml	3	1	0	not played: a signal with X or Z
+janestreet/hardcaml_waveterm	test/test_four_state_rendering.ml	4	4	0	not played: a signal with X or Z
+janestreet/hardcaml_waveterm	test/test_four_state_rendering.ml	5	4	0	not played: a signal with X or Z
+janestreet/hardcaml_waveterm	test/test_four_state_rendering.ml	6	2	0	not played: a signal with X or Z
+janestreet/hardcaml_waveterm	test/test_four_state_rendering.ml	7	2	0	not played: a signal with X or Z
+janestreet/hardcaml_waveterm	test/test_four_state_rendering.ml	8	1	0	not played: a signal with X or Z
+janestreet/hardcaml_waveterm	test/test_four_state_rendering.ml	9	4	0	not played: a signal with X or Z
+janestreet/hardcaml_waveterm	test/test_four_state_rendering.ml	10	2	0	not played: a signal with X or Z
+janestreet/hardcaml_waveterm	test/test_four_state_rendering.ml	11	0	0	not played: printed too small to see every edge
+janestreet/hardcaml_waveterm	test/test_four_state_rendering.ml	12	0	0	not played: printed too small to see every edge
+janestreet/hardcaml_waveterm	test/test_four_state_rendering.ml	13	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_waveterm	test/test_four_state_rendering.ml	14	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_waveterm	test/test_four_state_rendering.ml	15	1	0	not played: a signal with X or Z
+janestreet/hardcaml_waveterm	test/test_four_state_rendering.ml	16	1	0	not played: a signal with X or Z
+janestreet/hardcaml_waveterm	test/test_four_state_rendering.ml	17	1	0	not played: a signal with X or Z
+janestreet/hardcaml_waveterm	test/test_four_state_rendering.ml	18	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_waveterm	test/test_four_state_rendering.ml	19	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_waveterm	test/test_four_state_rendering.ml	20	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_waveterm	test/test_multiple_transitions.ml	1	6	0	not played: printed too small to see every edge
+janestreet/hardcaml_waveterm	test/test_multiple_transitions.ml	2	1	0	not played: printed too small to see every edge
+janestreet/hardcaml_waveterm	test/test_multiple_transitions.ml	3	2	0	not played: printed too small to see every edge
+janestreet/hardcaml_waveterm	test/test_multiple_transitions.ml	4	0	0	not played: printed too small to see every edge
+janestreet/hardcaml_waveterm	test/test_multiple_transitions.ml	5	3	34	the same text
+janestreet/hardcaml_waveterm	test/test_multiple_transitions.ml	6	1	0	not played: printed too small to see every edge
+janestreet/hardcaml_waveterm	test/test_multiple_transitions.ml	7	1	0	not played: printed too small to see every edge
+janestreet/hardcaml_waveterm	test/test_multiple_transitions.ml	8	1	0	not played: printed too small to see every edge
+janestreet/hardcaml_waveterm	test/test_notty_waveterm.ml	1	3	5	the same text
+janestreet/hardcaml_waveterm	test/test_rtl_names.ml	1	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_waveterm	test/test_scope_assertions.ml	1	8	3	the same text
+janestreet/hardcaml_waveterm	test/test_scope_assertions.ml	2	12	0	not played: more than eight signals of one bit
+janestreet/hardcaml_waveterm	test/test_sim.ml	1	2	5	the same text
+janestreet/hardcaml_waveterm	test/test_sim.ml	2	1	5	the same text
+janestreet/hardcaml_waveterm	test/test_sim.ml	3	2	4	the same text
+janestreet/hardcaml_waveterm	test/test_sim.ml	4	1	0	not played: printed too small to see every edge
+janestreet/hardcaml_waveterm	test/test_sim.ml	5	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_waveterm	test/test_sim.ml	6	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_waveterm	test/test_sim.ml	7	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_waveterm	test/test_sim.ml	8	1	5	the same text
+janestreet/hardcaml_waveterm	test/test_sim.ml	9	1	5	the same text
+janestreet/hardcaml_waveterm	test/test_sim.ml	10	1	5	the same text
+janestreet/hardcaml_waveterm	test/test_sim.ml	11	1	5	the same text
+janestreet/hardcaml_waveterm	test/test_sim.ml	12	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_waveterm	test/test_sim.ml	13	2	5	the same text
+janestreet/hardcaml_waveterm	test/test_sim.ml	14	2	5	the same text
+janestreet/hardcaml_waveterm	test/test_sim.ml	15	2	5	the same text
+janestreet/hardcaml_waveterm	test/test_sim.ml	16	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_waveterm	test/test_sim.ml	17	2	5	the same text
+janestreet/hardcaml_waveterm	test/test_sim.ml	18	1	1	the same text
+janestreet/hardcaml_waveterm	test/test_sim.ml	19	1	1	the same text
+janestreet/hardcaml_waveterm	test/test_sim.ml	20	1	1	the same text
+janestreet/hardcaml_xilinx	test/test_address_collition_model.ml	1	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_xilinx	test/test_address_collition_model.ml	2	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_xilinx	test/test_address_collition_model.ml	3	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_xilinx	test/test_address_collition_model.ml	4	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_xilinx	test/test_address_collition_model.ml	5	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_xilinx	test/test_address_collition_model.ml	6	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_xilinx	test/test_address_collition_model.ml	7	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_xilinx	test/test_address_collition_model.ml	8	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_xilinx	test/test_address_collition_model.ml	9	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_xilinx	test/test_behaviour.ml	1	4	8	the same text
+janestreet/hardcaml_xilinx	test/test_behaviour.ml	2	5	8	the same text
+janestreet/hardcaml_xilinx	test/test_behaviour.ml	3	5	6	the same text
+janestreet/hardcaml_xilinx	test/test_behaviour.ml	4	2	6	the same text
+janestreet/hardcaml_xilinx	test/test_behaviour.ml	5	3	7	the same text
+janestreet/hardcaml_xilinx	test/test_behaviour.ml	6	2	6	the same text
+janestreet/hardcaml_xilinx	test/test_behaviour.ml	7	2	7	the same text
+janestreet/hardcaml_xilinx	test/test_behaviour.ml	8	3	10	the same text
+janestreet/hardcaml_xilinx	test/test_collision.ml	1	2	4	the same text
+janestreet/hardcaml_xilinx	test/test_collision.ml	2	4	4	the same text
+janestreet/hardcaml_xilinx	test/test_collision.ml	3	4	9	the same text
+janestreet/hardcaml_xilinx	test/test_dual_port_ram.ml	1	4	10	the same text
+janestreet/hardcaml_xilinx	test/test_dual_port_ram.ml	2	5	10	the same text
+janestreet/hardcaml_xilinx	test/test_fifo_async.ml	1	9	0	not played: more than eight signals of one bit
+janestreet/hardcaml_xilinx	test/test_fifo_async.ml	2	9	0	not played: more than eight signals of one bit
+janestreet/hardcaml_xilinx	test/test_memory_builder_1d.ml	1	2	3	the same text
+janestreet/hardcaml_xilinx	test/test_memory_builder_1d.ml	2	2	3	the same text
+janestreet/hardcaml_xilinx	test/test_memory_builder_2d.ml	1	3	9	the same text
+janestreet/hardcaml_xilinx	test/test_ram_clear_to.ml	1	14	0	not played: more than eight signals of one bit
+janestreet/hardcaml_xilinx	test/test_ram_with_resizing.ml	1	2	17	the same text
+janestreet/hardcaml_xilinx	test/test_ram_with_resizing.ml	2	2	14	the same text
+janestreet/hardcaml_xilinx	test/test_ram_with_resizing.ml	3	3	12	the same text
+janestreet/hardcaml_xilinx	test/test_ram_with_resizing.ml	4	2	14	the same text
+janestreet/hardcaml_xilinx	test/test_ram_with_resizing.ml	5	3	12	the same text
+janestreet/hardcaml_xilinx	test/test_ram_with_resizing.ml	6	4	13	the same text
+janestreet/hardcaml_xilinx	test/test_ram_with_resizing.ml	7	1	14	the same text
+janestreet/hardcaml_xilinx	test/test_ram_with_resizing.ml	8	1	14	the same text
+janestreet/hardcaml_xilinx	test/test_simple_dual_port_ram.ml	1	2	11	the same text
+janestreet/hardcaml_xilinx	test/test_simple_dual_port_ram.ml	2	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_xilinx	test/test_simple_dual_port_ram.ml	3	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_xilinx	test/test_simple_dual_port_ram.ml	4	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_xilinx	test/test_simple_dual_port_ram.ml	5	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_xilinx	test/test_simple_dual_port_ram.ml	6	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_xilinx	test/test_simple_dual_port_ram.ml	7	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_xilinx	test/test_simple_dual_port_ram.ml	8	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_xilinx	test/test_simple_dual_port_ram.ml	9	0	0	not played: no signal of one bit besides its clocks
+janestreet/hardcaml_xilinx	test/test_simple_dual_port_ram.ml	10	0	0	not played: no signal of one bit besides its clocks

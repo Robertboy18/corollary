@@ -1,0 +1,14 @@
+picture	family	verdict	words	runs	covers	seconds	reason	frames
+rx_5n1_letters		pass	5	6	2^5	112		wires
+tx_5n1_letters		pass	6	6	2^5	38		word 1768/1954
+tx_5n1_printed		pass	5	1	2^0	28		word 37/37
+tx_6n2_letters		pass	6	7	2^6	33		word 1985/2388
+tx_6n2_printed		pass	5	1	2^0	26		word 45/45
+tx_7e1_letters		pass	6	9	2^8	29		word 2419/2605
+tx_7e1_printed		pass	7	1	2^0	23		word 49/49
+tx_7o1_letters		pass	6	9	2^8	26		word 2419/2605
+tx_7o1_printed		pass	7	1	2^0	20		word 49/49
+tx_9n1_letters		pass	6	10	2^9	26		word 2605/2605
+tx_9n1_printed		pass	7	1	2^0	22		word 49/49
+tx_two_6n1_letters		pass	11	13	2^12	21		
+tx_two_6n1_printed		pass	13	1	2^0	22		word 77/77

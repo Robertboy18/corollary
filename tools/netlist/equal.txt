@@ -1,0 +1,48 @@
+$ python3 tools/netlist/equal.py tt_um_robertboy18_corollary.v sg13cmos5l_stdcell_typ_1p20V_25C.lib --plant 40 --seed 40
+source: 69,713 gates, 2,702 registers, 20,221 bits left open, 0 nets without a driver
+layout: 59,244 gates, 2,584 registers, 0 bits left open, 0 nets without a driver
+registers in both: 2,584, paired by name 2,549, stored inverted and paired by what they do 35
+registers that only the source has, at their reset value for ever: 118
+comparisons: 7,894 (next value, reset and clock of 2,584 registers, 24 output pins, 118 registers that never change)
+equal: 7,894 of 7,894
+planted: swapped: next value of sm[0].u_sm.u_rx.mem[1][27] and next value of imem[25][8]	2 not equal, for example next value of imem[25][8]
+planted: the output of $_AND_ l223 is inverted	59 not equal, for example next value of pins_out[0]
+planted: swapped: next value of h_wdata[23] and next value of sm[1].u_sm.u_rx.mem[2][7]	2 not equal, for example next value of h_wdata[23]
+planted: input A of $_NOT_ l23121 comes from reg_1554 and not from l23120	1 not equal, for example next value of imem[20][14]
+planted: the output of $_AND_ l21800 is inverted	1 not equal, for example next value of sm[0].u_sm.y[20]
+planted: $_AND_ l12525 becomes $_OR_	1 not equal, for example next value of sm[1].u_sm.exec_pending[10]
+planted: $_OR_ l51620 becomes $_XOR_	0 not equal
+planted: $_AND_ l28947 becomes $_OR_	1 not equal, for example next value of u_spi.shift_out[13]
+planted: swapped: next value of sm[0].u_sm.u_rx.mem[1][23] and next value of sm[2].u_sm.y[1]	2 not equal, for example next value of sm[2].u_sm.y[1]
+planted: the output of $_NOT_ l13506 is inverted	1 not equal, for example next value of u_spi.shift_out[23]
+planted: input A of $_NOT_ l41981 comes from reg_1538 and not from l41980	231 not equal, for example next value of pins_out[0]
+planted: swapped: next value of sm[1].u_sm.isr[24] and next value of sm[1].u_sm.u_tx.mem[3][10]	2 not equal, for example next value of sm[1].u_sm.u_tx.mem[3][10]
+planted: input B of $_AND_ l43832 comes from reg_1279 and not from l43831	109 not equal, for example next value of pins_out[0]
+planted: $_OR_ l47650 becomes $_AND_	30 not equal, for example next value of pins_out[0]
+planted: the output of $_AND_ l13236 is inverted	1 not equal, for example next value of u_spi.shift_out[30]
+planted: the output of $_OR_ l1539 is inverted	32 not equal, for example next value of pins_out[0]
+planted: swapped: next value of u_spi.shift_in[21] and next value of imem[22][4]	2 not equal, for example next value of imem[22][4]
+planted: the output of $_NOT_ l40743 is inverted	708 not equal, for example next value of pins_out[0]
+planted: the output of $_NOT_ l49054 is inverted	6 not equal, for example next value of sm_osrcnt[0][0]
+planted: input B of $_OR_ l48483 comes from reg_1370 and not from l48479	55 not equal, for example next value of sm[1].u_sm.u_rx.mem[0][21]
+planted: the output of $_NOT_ l29083 is inverted	1 not equal, for example next value of u_spi.shift_out[10]
+planted: $_AND_ l27723 becomes $_XOR_	1 not equal, for example next value of h_addr[0]
+planted: swapped: next value of imem[4][4] and next value of cfg_pinctrl[0][26]	2 not equal, for example next value of imem[4][4]
+planted: swapped: next value of imem[12][7] and next value of sm[1].u_sm.u_rx.mem[0][11]	2 not equal, for example next value of imem[12][7]
+planted: the output of $_OR_ l33845 is inverted	4 not equal, for example next value of pins_out[0]
+planted: $_AND_ l56981 becomes $_XOR_	1 not equal, for example next value of sm[0].u_sm.div_count[15]
+planted: input A of $_NOT_ l42526 comes from reg_306 and not from l42525	402 not equal, for example next value of pins_out[0]
+planted: input A of $_AND_ l9672 comes from reg_2120 and not from l9671	1 not equal, for example next value of sm_crc[2][8]
+planted: the output of $_OR_ l38008 is inverted	1 not equal, for example next value of pins_out[19]
+planted: input B of $_OR_ l31156 comes from reg_1914 and not from l9379	1 not equal, for example next value of cfg_execctrl[1][2]
+planted: swapped: next value of sm[0].u_sm.u_rx.mem[0][3] and next value of imem[31][14]	2 not equal, for example next value of imem[31][14]
+planted: the output of $_NOT_ l9831 is inverted	1 not equal, for example next value of sm_crc[2][3]
+planted: input B of $_AND_ l17348 comes from reg_702 and not from l3274	1 not equal, for example next value of sm_crc[0][5]
+planted: input B of $_AND_ l35210 comes from reg_1437 and not from l20444	4 not equal, for example next value of pins_out[3]
+planted: the output of $_OR_ l36383 is inverted	1 not equal, for example next value of pins_out[6]
+planted: swapped: next value of sm[0].u_sm.isr[28] and next value of sm[1].u_sm.u_tx.mem[1][19]	2 not equal, for example next value of sm[1].u_sm.u_tx.mem[1][19]
+planted: swapped: next value of imem[21][15] and next value of sm[1].u_sm.u_tx.mem[3][1]	2 not equal, for example next value of imem[21][15]
+planted: $_AND_ l26183 becomes $_OR_	1 not equal, for example next value of sm[1].u_sm.u_rx.mem[2][25]
+planted: the output of $_AND_ l4134 is inverted	1 not equal, for example next value of sm[0].u_sm.osr[14]
+planted: input B of $_AND_ l25785 comes from reg_1896 and not from l4759	1 not equal, for example next value of sm[1].u_sm.y[0]
+planted faults noticed: 39 of 40

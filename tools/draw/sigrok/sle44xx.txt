@@ -1,0 +1,6 @@
+# SLE 4442 card reader: reset with one clock pulse while RST is high, then the answer to reset, 32 bits LSB first; the first bit comes when RST falls, the next ones when CLK falls; the last pulse releases I/O
+# cell 5 us, CLK 50 kHz, 10 us high and 10 us low (SLE 4432/4442 data sheet: 7 to 50 kHz, 9 us at least; data valid 2.5 us after the edge)
+cell 125
+out   0 clk  ___--___--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--__--____
+out   1 rst  __----____________________________________________________________________________________________________________________________________
+in    2 io   ???????aaa?bbb?ccc?ddd?eee?fff?ggg?hhh?iii?jjj?kkk?lll?mmm?nnn?ooo?ppp?qqq?rrr?sss?ttt?uuu?vvv?www?xxx?yyy?zzz?000?111?222?333?444?555?---

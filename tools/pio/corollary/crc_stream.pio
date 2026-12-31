@@ -1,0 +1,11 @@
+; Example for the CRC options in tools/pio2corollary.py.
+; See lean/Corollary/Programs/Crc.lean for the Corollary program.
+; Each TX FIFO byte goes through the machine's CRC register; the host reads SMn_CRC.
+;
+;   tools/pio2corollary.py tools/pio/corollary/crc_stream.pio --out-shift right auto 8 \
+;       --crc-out --crc-right --crc-poly 0xEDB88320 --set-pins 0 5
+; (--set-pins 0 5 only reproduces the shipped image, which leaves PINCTRL's reset value there)
+.pio_version 0
+
+.program crc_stream
+    out null, 1

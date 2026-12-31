@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 410" width="960" height="410" role="img" aria-labelledby="t d">
+<title id="t">13 register writes on the SPI pins, then the UART frame of 0xA3 on TX</title>
+<desc id="d">A simulated run of 4,358 clocks from reset. CS_n frames 13 writes: 4 program words, 4 configuration registers, 2 init instructions, 1 start address, 1 byte, 1 enable. The chip does not drive TX for the first 3,258 clocks. Then TX is high until clock 4,244, and carries the start bit, the bits of 0xA3 from the lowest, and the stop bit, 8 clocks each.</desc>
+<style>
+.card{fill:#fff}.box{fill:#f3f3f3;stroke:#c2c2c2}.key{fill:#e9f2fc;stroke:#257de0}.slot{fill:#fff;stroke:#c2c2c2}.edge{fill:none;stroke:#c2c2c2;stroke-width:1.5}
+.wire{fill:none;stroke:#666;stroke-width:1.3}.tip{fill:#666}.bus{fill:none;stroke:#dedede;stroke-width:9}.chip{fill:none;stroke:#257de0;stroke-width:2}.thin{stroke-width:1.3}.zoom{fill:#257de0;fill-opacity:.05;stroke:#c2c2c2}
+.bar{fill:#257de0}.axis{fill:none;stroke:#c2c2c2}
+text{font:12px system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#191919}
+.name{font-size:13px;font-weight:600}.small{font-size:11px}.soft{fill:#666}.mid{text-anchor:middle}.end{text-anchor:end}
+.data{fill:#e9f2fc;stroke:#257de0;stroke-width:2;stroke-linejoin:round}
+.code{font-family:"DejaVu Sans Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.5px}.big{font-size:15px}
+@media (prefers-color-scheme:dark){
+.card{fill:#191919}.box{fill:#262626;stroke:#474747}.key{fill:#1c2b3b;stroke:#338ced}.slot{fill:#191919;stroke:#474747}.edge{stroke:#474747}
+.wire{stroke:#9c9c9c}.tip{fill:#9c9c9c}.bus{stroke:#363636}.chip{stroke:#338ced}.zoom{fill:#338ced;fill-opacity:.07;stroke:#474747}.data{fill:#1c2b3b;stroke:#338ced}
+.bar{fill:#338ced}.axis{stroke:#474747}text{fill:#efefef}.soft{fill:#9c9c9c}}
+</style>
+<rect class="card" width="960" height="410" rx="6"/>
+<text class="soft" x="78" y="20">Clocks from reset. The host drives CS_n, SCK and MOSI (grey), the chip drives TX (blue).</text>
+<text class="end" x="68" y="50">CS_n</text>
+<path class="wire" d="M78.0 56H142.2V34H142.8V56H207.0V34H207.6V56H271.7V34H272.3V56H336.5V34H337.1V56H401.3V34H401.9V56H466.1V34H466.7V56H530.9V34H531.5V56H595.7V34H596.2V56H660.4V34H661.0V56H725.2V34H725.8V56H790.0V34H790.6V56H854.8V34H855.4V56H919.6V34H944.0"/>
+<text class="end" x="68" y="88">writes</text>
+<rect class="box" x="79" y="70" width="257.1" height="28" rx="3"/>
+<text class="mid small" x="207.6" y="88">4 program words</text>
+<rect class="box" x="338.1" y="70" width="257.1" height="28" rx="3"/>
+<text class="mid small" x="466.7" y="88">4 configuration registers</text>
+<rect class="box" x="597.2" y="70" width="127.6" height="28" rx="3"/>
+<text class="mid small" x="661" y="88">2 init instructions</text>
+<rect class="box" x="726.8" y="70" width="62.8" height="28" rx="3"/>
+<text class="mid small" x="758.2" y="82.5">start</text>
+<text class="mid small" x="758.2" y="93.5">address</text>
+<rect class="box" x="791.6" y="70" width="62.8" height="28" rx="3"/>
+<text class="mid small" x="823" y="88">byte</text>
+<rect class="box" x="856.4" y="70" width="62.8" height="28" rx="3"/>
+<text class="mid small" x="887.8" y="88">enable</text>
+<text class="end" x="68" y="130">TX</text>
+<path class="chip thin" d="M78.0 125H725.4V114H921.3V136H922.9V114H926.1V136H930.9V114H932.5V136H934.1V114H944.0"/>
+<text class="mid small soft" x="401.707" y="119">not driven for 3,258 clocks</text>
+<path class="axis" d="M78.0 148v5"/>
+<text class="mid small soft" x="78" y="166">0</text>
+<path class="axis" d="M177.4 148v5"/>
+<text class="mid small soft" x="177.4" y="166">500</text>
+<path class="axis" d="M276.7 148v5"/>
+<text class="mid small soft" x="276.7" y="166">1,000</text>
+<path class="axis" d="M376.1 148v5"/>
+<text class="mid small soft" x="376.1" y="166">1,500</text>
+<path class="axis" d="M475.4 148v5"/>
+<text class="mid small soft" x="475.4" y="166">2,000</text>
+<path class="axis" d="M574.8 148v5"/>
+<text class="mid small soft" x="574.8" y="166">2,500</text>
+<path class="axis" d="M674.1 148v5"/>
+<text class="mid small soft" x="674.1" y="166">3,000</text>
+<path class="axis" d="M773.5 148v5"/>
+<text class="mid small soft" x="773.5" y="166">3,500</text>
+<path class="axis" d="M872.9 148v5"/>
+<text class="mid small soft" x="872.9" y="166">4,000</text>
+<path class="zoom" d="M910.6 108V174L78 204V382H944V204L944.0 174V108Z"/>
+<path class="axis" d="M356.4 316V350"/>
+<text class="mid soft" x="377" y="362">start</text>
+<path class="axis" d="M397.6 316V350"/>
+<text class="mid soft" x="418.2" y="362">1</text>
+<path class="axis" d="M438.8 316V350"/>
+<text class="mid soft" x="459.5" y="362">1</text>
+<path class="axis" d="M480.1 316V350"/>
+<text class="mid soft" x="500.7" y="362">0</text>
+<path class="axis" d="M521.3 316V350"/>
+<text class="mid soft" x="541.9" y="362">0</text>
+<path class="axis" d="M562.5 316V350"/>
+<text class="mid soft" x="583.2" y="362">0</text>
+<path class="axis" d="M603.8 316V350"/>
+<text class="mid soft" x="624.4" y="362">1</text>
+<path class="axis" d="M645.0 316V350"/>
+<text class="mid soft" x="665.6" y="362">0</text>
+<path class="axis" d="M686.3 316V350"/>
+<text class="mid soft" x="706.9" y="362">1</text>
+<path class="axis" d="M727.5 316V350"/>
+<text class="mid soft" x="748.1" y="362">stop</text>
+<path class="axis" d="M768.7 316V350"/>
+<text class="end" x="68" y="230">CS_n</text>
+<path class="wire" d="M78.0 236H310.0V214H944.0"/>
+<text class="end" x="68" y="264">SCK</text>
+<path class="wire" d="M78.0 270H83.2V248H103.8V270H124.4V248H145.0V270H165.6V248H186.2V270H206.9V248H227.5V270H248.1V248H268.7V270H289.3V248H310.0V270H944.0"/>
+<text class="end" x="68" y="298">MOSI</text>
+<path class="wire" d="M78.0 304H268.7V282H310.0V304H944.0"/>
+<text class="end" x="68" y="338">TX</text>
+<path class="chip" d="M78.0 322H356.4V344H397.6V322H480.1V344H603.8V322H645.0V344H686.3V322H944.0"/>
+<path class="axis" d="M129.5 384v5"/>
+<text class="mid small soft" x="129.5" y="402">4,200</text>
+<path class="axis" d="M232.6 384v5"/>
+<text class="mid small soft" x="232.6" y="402">4,220</text>
+<path class="axis" d="M335.7 384v5"/>
+<text class="mid small soft" x="335.7" y="402">4,240</text>
+<path class="axis" d="M438.8 384v5"/>
+<text class="mid small soft" x="438.8" y="402">4,260</text>
+<path class="axis" d="M541.9 384v5"/>
+<text class="mid small soft" x="541.9" y="402">4,280</text>
+<path class="axis" d="M645.0 384v5"/>
+<text class="mid small soft" x="645" y="402">4,300</text>
+<path class="axis" d="M748.1 384v5"/>
+<text class="mid small soft" x="748.1" y="402">4,320</text>
+<path class="axis" d="M851.2 384v5"/>
+<text class="mid small soft" x="851.2" y="402">4,340</text>
+</svg>

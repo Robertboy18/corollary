@@ -1,0 +1,4 @@
+# EM4100 tag, demodulated: the last bit of the round before (stop bit 0), the header of nine ones, then the version number as two rows of four bits (j to g, e to b), each with its even parity bit (f, a)
+# Manchester, a one is low then high (sigrok: active-high); 64 periods of 125 kHz a bit = 512 us, half a bit is 6400 clocks
+cell 6400
+out   1 data  -__-_-_-_-_-_-_-_-_-JjIiHhGgFfEeDdCcBbAa

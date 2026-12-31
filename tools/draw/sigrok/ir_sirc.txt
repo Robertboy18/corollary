@@ -1,0 +1,4 @@
+# Sony SIRC remote control, 12 bits, line of the IR receiver (carrier removed, active low): command 21 (7 bits) and address 1 (5 bits), LSB first (TV, power key: A90)
+# cell 600 us = 15000 clocks: start 2.4 ms and 0.6 ms, one 1.2 ms and zero 0.6 ms low, 0.6 ms between; the picture is one repetition of 45 ms; fixed message, because the length of a bit depends on the bit
+cell 15000
+out   1 ir  --____-__-_-__-_-__-_-_-__-_-_-_-_-----------------------------------------

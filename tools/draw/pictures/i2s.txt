@@ -1,0 +1,5 @@
+# I2S: one stereo frame of 16 bits a side, most significant bit first, one bit clock after the word select
+cell 4
+out  0 bclk ___-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-__
+out  1 ws   --________________________________------------------------------------
+out  2 sd   ????554433221100zzyyxxwwvvuuttssrrqqppoonnmmllkkjjiihhggffeeddccbbaa??

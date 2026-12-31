@@ -1,0 +1,7 @@
+# HD44780 display on a 4-bit bus: one byte as two nibbles, each taken at the falling edge of E
+cell 12
+out  0 d4 ?eeeeaaaa?
+out  1 d5 ?ffffbbbb?
+out  2 d6 ?ggggcccc?
+out  3 d7 ?hhhhdddd?
+out  4 e  __--__--__

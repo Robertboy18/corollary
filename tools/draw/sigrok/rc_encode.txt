@@ -1,0 +1,4 @@
+# PT2262 code word: 12 code bits A0 to A11 of two pulses each (00 = 0, 11 = 1, first 0 then 1 = F), then the sync bit. Pulse: high 1 unit for a zero, 3 for a one, of 4.
+# Datasheet: 4 units a pulse, sync 1 unit high and 31 low. Unit = cell = 350 us, the usual oscillator setting. The same picture is 24 bits and sync of an EV1527.
+cell 8750
+out   0 dout __-aa_-bb_-cc_-dd_-ee_-ff_-gg_-hh_-ii_-jj_-kk_-ll_-mm_-nn_-oo_-pp_-qq_-rr_-ss_-tt_-uu_-vv_-ww_-xx_-_______________________________
